@@ -1,0 +1,72 @@
+---
+import Sheet from '../layouts/Sheet.astro';
+import sources from '../../data/sources.json';
+
+const sourceCount = Object.keys(sources).length;
+---
+<Sheet title="About" currentPath="/about/" showSpine={false}>
+  <h2>About this site <span class="sub">Its purpose, its methodology, and how to contact the author</span></h2>
+
+  <div class="card">
+    <h3>Purpose</h3>
+    <p>This site is a working reference for the pharmacological and device management of
+    heart failure, structured according to left ventricular ejection fraction band (HFrEF,
+    HFmrEF, and HFpEF) rather than by drug class or trial name, reflecting the manner in
+    which such decisions are made in clinical practice. Each recommendation is presented
+    with its Class and Level of evidence, the guideline document and section from which it
+    is derived, and the supporting trial evidence. The Gaps page is a deliberate exception
+    to this format: it sets out, in prose, those areas in which the guidelines are silent or
+    in which two societies' guidance diverges, rather than obscuring the absence of evidence.</p>
+  </div>
+
+  <div class="card">
+    <h3>Sourcing and provenance</h3>
+    <p>{sourceCount} source documents are recorded in this site's source registry, comprising
+    current ESC guidelines and their focused updates, NICE guidance, and the DVLA's
+    fitness-to-drive standards. No recommendation is included without a specific document
+    and section reference. Where a guideline is silent on a given question, that silence is
+    recorded as a finding in its own right, rather than inferred from an adjacent ejection
+    fraction band or a related drug class.</p>
+    <p>Every citation on this site has been verified directly against the wording of the
+    source document, rather than reconstructed from recollection or a secondary summary.
+    For the majority of recommendations, selecting the Class/Level indicator opens a panel
+    reproducing the guideline's own wording for that entry, allowing independent
+    verification without recourse to the original document.</p>
+  </div>
+
+  <div class="card">
+    <h3>Presentation of trial evidence</h3>
+    <p>Trial evidence is presented under the headings Population, Intervention, Control,
+    Outcome, and Result, with the result denoted by colour according to its direction of
+    effect: green for a statistically significant benefit, grey for a neutral result or a
+    missed primary endpoint, and red for harm. This is intended to avoid the ambiguity of an
+    unstructured effect-size description. Where the originating publication can be
+    identified, the trial name is linked to its DOI.</p>
+  </div>
+
+  <div class="card">
+    <h3>Maintenance</h3>
+    <p>When a new guideline supersedes or extends an existing one, every affected row is
+    re-verified against the new document before any change is made. Proposed amendments —
+    whether a corrected section reference, a revised class or level, or a new indication —
+    are first set out for review; the underlying data are not altered without that review
+    having taken place. A dated changelog records what was amended and when.</p>
+  </div>
+
+  <div class="card">
+    <h3>Construction</h3>
+    <p>This site was constructed with the assistance of Claude Code (Anthropic), working
+    directly from the source guideline documents to extract text, verify each class, level,
+    and section reference against the original, and draft both the underlying data and the
+    site itself, under the author's direction and review throughout. It is a static site
+    (built with Astro), in which the clinical content is held as structured data separate
+    from the code responsible for its presentation, so that the former may be revised
+    without recourse to the latter.</p>
+  </div>
+
+  <div class="card">
+    <h3>Correspondence</h3>
+    <p>Nicholas Sunderland<br />
+    <a href="mailto:nicholas.sunderland@bristol.ac.uk">nicholas.sunderland@bristol.ac.uk</a></p>
+  </div>
+</Sheet>

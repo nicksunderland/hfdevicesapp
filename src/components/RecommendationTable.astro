@@ -9,9 +9,9 @@ const EF_COLS = [
   { key: 'hfpef',  label: 'HFpEF ≥50%' }
 ];
 
-const cols = dataset.axis === 'single'
+const cols = dataset.columns || (dataset.axis === 'single'
   ? [{ key: 'hfref', label: 'HFrEF ≤40%' }]
-  : EF_COLS;
+  : EF_COLS);
 ---
 
 <h2>
@@ -24,7 +24,7 @@ const cols = dataset.axis === 'single'
     <thead>
       <tr>
         <th class="th-therapy">Therapy</th>
-        <th class="th-drug">Drug · start → target</th>
+        <th class="th-drug">{dataset.drugColumnLabel || 'Drug · start → target'}</th>
         {cols.map(c => <th class="th-ef">{c.label}</th>)}
       </tr>
     </thead>
@@ -63,12 +63,26 @@ const cols = dataset.axis === 'single'
 </div>
 
 <div class="legend">
-  <b>Class</b>
-  <span><span class="chip k1">I</span> is recommended</span>
-  <span><span class="chip k2a">IIa</span> should be considered</span>
-  <span><span class="chip k2b">IIb</span> may be considered</span>
-  <span><span class="chip k3">III</span> not recommended / harm</span>
-  <span><span class="chip k0">none</span> no recommendation</span>
-  <b style="margin-left:8px">Level</b>
-  <span>A multiple RCTs or meta-analysis · B single RCT or large non-randomised · C consensus, small or retrospective studies</span>
+  <div class="legend-row">
+    <b>Class</b>
+    <span><span class="chip k1">I</span> is recommended</span>
+    <span><span class="chip k2a">IIa</span> should be considered</span>
+    <span><span class="chip k2b">IIb</span> may be considered</span>
+    <span><span class="chip k3">III</span> not recommended / harm</span>
+    <span><span class="chip k0">none</span> no recommendation</span>
+  </div>
+  <div class="legend-row">
+    <b>Level</b>
+    <span><span class="chip k0">A</span> multiple RCTs or meta-analysis</span>
+    <span><span class="chip k0">B</span> single RCT or large non-randomised</span>
+    <span><span class="chip k0">C</span> consensus, small or retrospective studies</span>
+  </div>
+  {dataset.mixedGrading && (
+    <div class="legend-row">
+      <span>Chips from non-ESC sources carry that society's own grading verbatim rather than
+      a translated Class/Level — KDIGO uses 1/2 (strength) + A–D (evidence quality); NICE uses
+      plain-language strength ("Offer", "Consider") with no letter grade. Colour still follows
+      strong/green, weaker/amber, against/red.</span>
+    </div>
+  )}
 </div>

@@ -6,27 +6,54 @@
   "rows": [
     {
       "therapy": "IV iron",
-      "therapy_note": "Symptoms and quality of life",
       "criteria": ["Ferritin <100 µg/L, or 100-299 µg/L with TSAT <20%"],
       "drugs": [{ "name": "Ferric carboxymaltose" }, { "name": "Ferric derisomaltose" }],
       "recommendations": {
-        "hfref": { "class": "I", "level": "A", "notes": "Alleviates HF symptoms and improves quality of life.", "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 5" }, "verified": "2026-08-26" },
-        "hfmref": { "class": "I", "level": "A", "caveat": "Guideline footnote: most of the evidence refers to patients with LVEF ≤45%.", "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 5" }, "verified": "2026-08-26" },
-        "hfpef": { "class": null, "level": null, "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 5" }, "verified": "2026-08-26" }
-      }
-    },
-    {
-      "therapy": "IV iron",
-      "therapy_note": "Reduce hospitalisation",
-      "criteria": ["Ferric carboxymaltose or ferric derisomaltose specifically"],
-      "recommendations": {
         "hfref": {
-          "class": "IIa", "level": "A",
-          "trials": [{ "name": "AFFIRM-AHF / IRONMAN + meta-analyses", "endpoint": "Recurrent HF hospitalisation", "effect": "reduced", "endpoint_met": null, "quoted_in_guideline": false }],
-          "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 5" }, "verified": "2026-08-26"
+          "class": "I", "level": "A",
+          "qualifier": "symptoms and quality of life",
+          "verbatim": "Intravenous iron supplementation is recommended in symptomatic patients with HFrEF and HFmrEF, and iron deficiency, to alleviate HF symptoms and improve quality of life.",
+          "verbatim_refs": "12,41,47-49",
+          "notes": "Alleviates HF symptoms and improves quality of life.",
+          "alternatives": [
+            {
+              "class": "IIa", "level": "A",
+              "qualifier": "reduce hospitalisation (ferric carboxymaltose or ferric derisomaltose specifically)",
+              "verbatim": "Intravenous iron supplementation with ferric carboxymaltose or ferric derisomaltose should be considered in symptomatic patients with HFrEF and HFmrEF, and iron deficiency, to reduce the risk of HF hospitalization.",
+              "verbatim_refs": "12,41,43-46",
+              "trials": [{
+                "name": "AFFIRM-AHF / IRONMAN + meta-analyses",
+                "doi": "10.1016/S0140-6736(20)32339-4",
+                "population": "Iron deficiency, recent HF hospitalisation (AFFIRM-AHF) or chronic HFrEF (IRONMAN)",
+                "intervention": "Ferric carboxymaltose (AFFIRM-AHF) or ferric derisomaltose (IRONMAN)",
+                "control": "Placebo",
+                "outcome": "Recurrent HF hospitalisation and CV death",
+                "result": "Reduced — consistent across pooled meta-analyses of IV iron trials",
+                "direction": "improvement",
+                "quoted_in_guideline": false
+              }]
+            }
+          ],
+          "source": { "doc": "esc-hf-2023-update", "section": "Table 5" }, "verified": "2026-08-26"
         },
-        "hfmref": { "class": "IIa", "level": "A", "caveat": "Same LVEF ≤45% evidence caveat.", "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 5" }, "verified": "2026-08-26" },
-        "hfpef": { "class": null, "level": null, "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 5" }, "verified": "2026-08-26" }
+        "hfmref": {
+          "class": "I", "level": "A",
+          "qualifier": "symptoms and quality of life",
+          "verbatim": "Intravenous iron supplementation is recommended in symptomatic patients with HFrEF and HFmrEF, and iron deficiency, to alleviate HF symptoms and improve quality of life.",
+          "verbatim_refs": "12,41,47-49",
+          "caveat": "Guideline footnote: most of the evidence refers to patients with LVEF ≤45%.",
+          "alternatives": [
+            {
+              "class": "IIa", "level": "A",
+              "qualifier": "reduce hospitalisation (ferric carboxymaltose or ferric derisomaltose specifically)",
+              "verbatim": "Intravenous iron supplementation with ferric carboxymaltose or ferric derisomaltose should be considered in symptomatic patients with HFrEF and HFmrEF, and iron deficiency, to reduce the risk of HF hospitalization.",
+              "verbatim_refs": "12,41,43-46",
+              "caveat": "Same LVEF ≤45% evidence caveat."
+            }
+          ],
+          "source": { "doc": "esc-hf-2023-update", "section": "Table 5" }, "verified": "2026-08-26"
+        },
+        "hfpef": { "class": null, "level": null, "source": { "doc": "esc-hf-2023-update", "section": "Table 5" }, "verified": "2026-08-26" }
       }
     },
     {
@@ -35,16 +62,38 @@
       "recommendations": {
         "hfref": {
           "class": "I", "level": "A",
-          "trials": [{ "name": "ExTraMATCH II / Cochrane", "endpoint": "Exercise capacity and QoL improved; all-cause and HF hospitalisation reduced", "effect": "mortality effect uncertain", "endpoint_met": true, "quoted_in_guideline": false }],
+          "trials": [{
+            "name": "ExTraMATCH II / Cochrane",
+            "doi": "10.1002/ejhf.1311",
+            "population": "Chronic HFrEF, mixed NYHA class",
+            "intervention": "Structured exercise training programme",
+            "control": "Usual care, no structured exercise",
+            "outcome": "Exercise capacity, QoL, all-cause and HF hospitalisation",
+            "result": "Improved exercise capacity and QoL; reduced all-cause and HF hospitalisation; mortality effect uncertain",
+            "direction": "improvement",
+            "quoted_in_guideline": false
+          }],
+          "verbatim": "Exercise is recommended for all patients who are able in order to improve exercise capacity and QOL, and reduce HF hospitalization.",
           "source": { "doc": "esc-hf-2021", "section": "9.4" }, "verified": "2026-08-26"
         },
         "hfmref": {
           "class": "I", "level": "A",
           "quote": "No data on HFmrEF are available",
           "notes": "ESC states benefits observed in other HF groups should apply to this group.",
+          "verbatim": "Exercise is recommended for all patients who are able in order to improve exercise capacity and QOL, and reduce HF hospitalization.",
           "source": { "doc": "esc-hf-2021", "section": "9.4" }, "verified": "2026-08-26"
         },
-        "hfpef": { "class": "I", "level": "A", "trials": [{ "name": "Ex-DHF", "endpoint": "Exercise capacity and diastolic function", "effect": "improved", "endpoint_met": true, "quoted_in_guideline": false }], "source": { "doc": "esc-hf-2021", "section": "9.4" }, "verified": "2026-08-26" }
+        "hfpef": { "class": "I", "level": "A", "verbatim": "Exercise is recommended for all patients who are able in order to improve exercise capacity and QOL, and reduce HF hospitalization.", "trials": [{
+          "name": "Ex-DHF",
+          "doi": "10.1016/j.jacc.2011.06.054",
+          "population": "HFpEF",
+          "intervention": "Supervised exercise training",
+          "control": "Usual care",
+          "outcome": "Exercise capacity and diastolic function",
+          "result": "Improved",
+          "direction": "improvement",
+          "quoted_in_guideline": false
+        }], "source": { "doc": "esc-hf-2021", "section": "9.4" }, "verified": "2026-08-26" }
       }
     },
     {
@@ -53,11 +102,22 @@
       "recommendations": {
         "hfref": {
           "class": "I", "level": "A",
-          "trials": [{ "name": "Network meta-analysis, 53 RCTs", "endpoint": "All-cause mortality", "effect": "reduced by disease-management clinics and nurse home visits", "endpoint_met": true, "quoted_in_guideline": false }],
+          "trials": [{
+            "name": "Network meta-analysis, 53 RCTs",
+            "doi": "10.1002/ejhf.765",
+            "population": "Chronic HF, mixed EF, 53 pooled RCTs",
+            "intervention": "Disease-management clinics or nurse home visits",
+            "control": "Usual care",
+            "outcome": "All-cause mortality",
+            "result": "Reduced by disease-management clinics and nurse home visits",
+            "direction": "improvement",
+            "quoted_in_guideline": false
+          }],
+          "verbatim": "It is recommended that HF patients are enrolled in a multidisciplinary HF management programme to reduce the risk of HF hospitalization and mortality.",
           "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26"
         },
-        "hfmref": { "class": "I", "level": "A", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" },
-        "hfpef": { "class": "I", "level": "A", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" }
+        "hfmref": { "class": "I", "level": "A", "verbatim": "It is recommended that HF patients are enrolled in a multidisciplinary HF management programme to reduce the risk of HF hospitalization and mortality.", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" },
+        "hfpef": { "class": "I", "level": "A", "verbatim": "It is recommended that HF patients are enrolled in a multidisciplinary HF management programme to reduce the risk of HF hospitalization and mortality.", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" }
       }
     },
     {
@@ -67,20 +127,32 @@
       "recommendations": {
         "hfref": {
           "class": "I", "level": "B",
-          "trials": [{ "name": "STRONG-HF", "endpoint": "All-cause death or HF readmission", "effect": "reduced; trial stopped early for benefit", "endpoint_met": true, "quoted_in_guideline": false }],
-          "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 3" }, "verified": "2026-08-26"
+          "trials": [{
+            "name": "STRONG-HF",
+            "doi": "10.1016/S0140-6736(22)02076-1",
+            "population": "Recent acute HF hospitalisation, across HFrEF/HFmrEF/HFpEF",
+            "intervention": "High-intensity care — rapid up-titration of GDMT before discharge plus frequent follow-up",
+            "control": "Usual care (slower up-titration)",
+            "outcome": "All-cause death or HF readmission",
+            "result": "Reduced; trial stopped early for benefit",
+            "direction": "improvement",
+            "quoted_in_guideline": false
+          }],
+          "verbatim": "An intensive strategy of initiation and rapid up-titration of evidence-based treatment before discharge and during frequent and careful follow-up visits in the first 6 weeks following a HF hospitalization is recommended to reduce the risk of HF rehospitalization or death.",
+          "verbatim_refs": "16",
+          "source": { "doc": "esc-hf-2023-update", "section": "Table 3" }, "verified": "2026-08-26"
         },
-        "hfmref": { "class": "I", "level": "B", "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 3" }, "verified": "2026-08-26" },
-        "hfpef": { "class": "I", "level": "B", "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 3" }, "verified": "2026-08-26" }
+        "hfmref": { "class": "I", "level": "B", "verbatim": "An intensive strategy of initiation and rapid up-titration of evidence-based treatment before discharge and during frequent and careful follow-up visits in the first 6 weeks following a HF hospitalization is recommended to reduce the risk of HF rehospitalization or death.", "verbatim_refs": "16", "source": { "doc": "esc-hf-2023-update", "section": "Table 3" }, "verified": "2026-08-26" },
+        "hfpef": { "class": "I", "level": "B", "verbatim": "An intensive strategy of initiation and rapid up-titration of evidence-based treatment before discharge and during frequent and careful follow-up visits in the first 6 weeks following a HF hospitalization is recommended to reduce the risk of HF rehospitalization or death.", "verbatim_refs": "16", "source": { "doc": "esc-hf-2023-update", "section": "Table 3" }, "verified": "2026-08-26" }
       }
     },
     {
       "therapy": "Vaccination",
       "criteria": ["Influenza", "Pneumococcal"],
       "recommendations": {
-        "hfref": { "class": "IIa", "level": "B", "notes": "To prevent HF hospitalisations.", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" },
-        "hfmref": { "class": "IIa", "level": "B", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" },
-        "hfpef": { "class": "IIa", "level": "B", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" }
+        "hfref": { "class": "IIa", "level": "B", "verbatim": "Influenza and pneumococcal vaccinations should be considered in order to prevent HF hospitalizations.", "verbatim_refs": "315,316", "notes": "To prevent HF hospitalisations.", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" },
+        "hfmref": { "class": "IIa", "level": "B", "verbatim": "Influenza and pneumococcal vaccinations should be considered in order to prevent HF hospitalizations.", "verbatim_refs": "315,316", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" },
+        "hfpef": { "class": "IIa", "level": "B", "verbatim": "Influenza and pneumococcal vaccinations should be considered in order to prevent HF hospitalizations.", "verbatim_refs": "315,316", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" }
       }
     },
     {
@@ -103,12 +175,26 @@
         "hfref": {
           "class": "I", "level": "B",
           "qualifier": "high probability of tachycardia-induced cardiomyopathy",
+          "verbatim": "Atrial fibrillation catheter ablation is recommended in patients with AF and HFrEF with high probability of tachycardia-induced cardiomyopathy to reverse left ventricular dysfunction.",
+          "verbatim_refs": "604,611",
           "notes": "To reverse left ventricular dysfunction — a reversible-cause indication, distinct from ablation for prognostic benefit alone.",
           "alternatives": [
             {
               "class": "IIa", "level": "B",
               "qualifier": "selected patients, without a tachycardia-induced component",
-              "trials": [{ "name": "CASTLE-AF (and pooled analyses)", "endpoint": "HF hospitalisation and survival", "effect": "reduced hospitalisation, prolonged survival", "endpoint_met": true, "quoted_in_guideline": false }]
+              "verbatim": "AF catheter ablation should be considered in selected AF patients with HFrEF to reduce HF hospitalization and prolong survival.",
+              "verbatim_refs": "4,513,514,604,610,612",
+              "trials": [{
+                "name": "CASTLE-AF (and pooled analyses)",
+                "doi": "10.1056/NEJMoa1707855",
+                "population": "AF + HFrEF, without a tachycardia-induced component",
+                "intervention": "AF catheter ablation",
+                "control": "Medical rate/rhythm control",
+                "outcome": "HF hospitalisation and survival",
+                "result": "Reduced hospitalisation, prolonged survival",
+                "direction": "improvement",
+                "quoted_in_guideline": false
+              }]
             }
           ],
           "source": { "doc": "esc-af-2024", "section": "\"Patients with heart failure\" recommendation table" },
@@ -128,13 +214,25 @@
       "recommendations": {
         "hfref": {
           "class": "I", "level": "A",
-          "trials": [{ "name": "Pooled COAPT / MITRA-FR / RESHAPE-HF-2", "endpoint": "HF rehospitalisation at 24 months", "effect": "HR 0.63 (0.50-0.80)", "endpoint_met": true, "quoted_in_guideline": true }],
+          "trials": [{
+            "name": "Pooled COAPT / MITRA-FR / RESHAPE-HF-2",
+            "doi": "10.1056/NEJMoa1806640",
+            "population": "Severe ventricular secondary MR, LVEF <50%, symptomatic despite optimised GDMT",
+            "intervention": "TEER (MitraClip)",
+            "control": "Optimised GDMT alone",
+            "outcome": "HF rehospitalisation at 24 months",
+            "result": "HR 0.63 (0.50-0.80)",
+            "direction": "improvement",
+            "quoted_in_guideline": true
+          }],
+          "verbatim": "TEER is recommended to reduce HF hospitalizations and improve quality of life in haemodynamically stable, symptomatic patients with impaired LVEF (<50%) and persistent severe ventricular SMR, despite optimized GDMT and CRT (if indicated), fulfilling specific clinical and echocardiographic criteria.",
           "caveat": "The three trials pooled here were discordant individually: COAPT and RESHAPE-HF-2 were positive, MITRA-FR showed no difference in its combined primary endpoint. No significant reduction in all-cause or CV mortality at 24 months in the pooled analysis.",
           "source": { "doc": "esc-valve-2025", "section": "9.2" },
           "verified": "2026-08-26"
         },
         "hfmref": {
           "class": "I", "level": "A",
+          "verbatim": "TEER is recommended to reduce HF hospitalizations and improve quality of life in haemodynamically stable, symptomatic patients with impaired LVEF (<50%) and persistent severe ventricular SMR, despite optimized GDMT and CRT (if indicated), fulfilling specific clinical and echocardiographic criteria.",
           "caveat": "Same evidence base and caveats as HFrEF; the guideline's LVEF <50% threshold spans both bands without a separate HFmrEF-specific statement.",
           "source": { "doc": "esc-valve-2025", "section": "9.2" },
           "verified": "2026-08-26"

@@ -9,6 +9,7 @@ const DATA = 'data';
 const sources = JSON.parse(readFileSync(join(DATA, 'sources.json'), 'utf8'));
 const VALID_CLASS = ['I', 'IIa', 'IIb', 'III', null];
 const VALID_LEVEL = ['A', 'B', 'C', null];
+const VALID_CHIP_STYLE = ['k1', 'k2a', 'k2b', 'k3', 'k0'];
 const STALE_DAYS = 365;
 
 let errors = 0, warnings = 0;
@@ -26,9 +27,16 @@ function checkRec(file, therapy, key, rec, parent = null) {
     rec.verified ??= parent.verified;
   }
 
-  if (!VALID_CLASS.includes(rec.class ?? null)) err(`${where}: invalid class "${rec.class}"`);
-  if (!VALID_LEVEL.includes(rec.level ?? null)) err(`${where}: invalid level "${rec.level}"`);
-  if (rec.class && !rec.level) err(`${where}: class "${rec.class}" with no level`);
+  // chip_label carries a non-ESC guideline's own grading verbatim (KDIGO "1A", NICE
+  // "Offer") — those systems don't map onto Class I-III / Level A-C, so skip that check
+  // and instead require an explicit chip_style so the chip still gets a real colour.
+  if (rec.chip_label) {
+    if (!VALID_CHIP_STYLE.includes(rec.chip_style)) err(`${where}: chip_label "${rec.chip_label}" needs a valid chip_style`);
+  } else {
+    if (!VALID_CLASS.includes(rec.class ?? null)) err(`${where}: invalid class "${rec.class}"`);
+    if (!VALID_LEVEL.includes(rec.level ?? null)) err(`${where}: invalid level "${rec.level}"`);
+    if (rec.class && !rec.level) err(`${where}: class "${rec.class}" with no level`);
+  }
 
   if (!rec.source?.doc) err(`${where}: no source.doc`);
   else if (!sources[rec.source.doc]) err(`${where}: unknown source "${rec.source.doc}"`);

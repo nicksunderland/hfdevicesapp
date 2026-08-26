@@ -16,17 +16,43 @@
         "hfref": {
           "class": "I", "level": "A",
           "qualifier": "ischaemic aetiology",
-          "trials": [{ "name": "MADIT-II / SCD-HeFT", "endpoint": "All-cause mortality (SCD-HeFT)", "effect": "-23%", "endpoint_met": true, "quoted_in_guideline": false }],
+          "trials": [{
+            "name": "MADIT-II / SCD-HeFT",
+            "doi": "10.1056/NEJMoa013474",
+            "population": "MADIT-II: post-MI, LVEF ≤30%. SCD-HeFT: NYHA II-III, LVEF ≤35%, ischaemic and non-ischaemic combined",
+            "intervention": "ICD implantation",
+            "control": "Conventional medical therapy, no ICD",
+            "outcome": "All-cause mortality",
+            "result": "-23% (SCD-HeFT); MADIT-II also showed a mortality reduction",
+            "direction": "improvement",
+            "quoted_in_guideline": false
+          }],
+          "verbatim": "An ICD is recommended to reduce the risk of sudden death and all-cause mortality in patients with symptomatic HF (NYHA class II-III) of an ischaemic aetiology (unless they have had a MI in the prior 40 days), and an LVEF ≤35% despite ≥3 months of OMT, provided they are expected to survive substantially longer than 1 year with good functional status.",
+          "verbatim_refs": "161,165",
           "alternatives": [
             {
               "class": "IIa", "level": "A",
               "qualifier": "non-ischaemic aetiology",
-              "trials": [{ "name": "DANISH", "endpoint": "All-cause mortality", "effect": "HR 0.87, not significant", "endpoint_met": false, "quoted_in_guideline": false }]
+              "verbatim": "An ICD should be considered to reduce the risk of sudden death and all-cause mortality in patients with symptomatic HF (NYHA class II-III) of a non-ischaemic aetiology, and an LVEF ≤35% despite ≥3 months of OMT, provided they are expected to survive substantially longer than 1 year with good functional status.",
+              "verbatim_refs": "161,166,167",
+              "trials": [{
+                "name": "DANISH",
+                "doi": "10.1056/NEJMoa1608029",
+                "population": "Non-ischaemic cardiomyopathy, NYHA II-III, LVEF ≤35%",
+                "intervention": "ICD implantation + OMT",
+                "control": "OMT alone",
+                "outcome": "All-cause mortality",
+                "result": "HR 0.87 (0.68-1.12), not significant — reduced sudden death but no overall mortality benefit",
+                "direction": "neutral",
+                "quoted_in_guideline": false
+              }]
             },
             {
               "class": "IIa", "level": "B",
               "qualifier": "ischaemic aetiology, asymptomatic (NYHA I), LVEF ≤30% despite ≥3 months OMT",
-              "source": { "doc": "esc-va-2022", "section": "Recommendation Table 24" }
+              "verbatim": "ICD therapy should be considered in patients with CAD, NYHA class I, and LVEF ≤30% despite ≥3 months of OMT.",
+              "verbatim_refs": "354",
+              "source": { "doc": "esc-va-2022", "section": "Table 24" }
             }
           ],
           "source": { "doc": "esc-hf-2021", "section": "6.1.2" },
@@ -53,15 +79,37 @@
         "hfref": {
           "class": "I", "level": "A",
           "qualifier": "LBBB ≥150 ms",
-          "trials": [{ "name": "CARE-HF", "endpoint": "Death or unplanned CV hospitalisation", "effect": "-37%", "endpoint_met": true, "quoted_in_guideline": false }],
+          "trials": [{
+            "name": "CARE-HF",
+            "doi": "10.1056/NEJMoa050496",
+            "population": "NYHA III-IV, LVEF ≤35%, QRS ≥150 ms (or 120-149 ms with mechanical dyssynchrony)",
+            "intervention": "CRT-P + OMT",
+            "control": "OMT alone",
+            "outcome": "Death or unplanned CV hospitalisation",
+            "result": "-37%",
+            "direction": "improvement",
+            "quoted_in_guideline": false
+          }],
+          "verbatim": "CRT is recommended for symptomatic patients with HF in SR with a QRS duration ≥150 ms and LBBB QRS morphology and with LVEF ≤35% despite OMT in order to improve symptoms and reduce morbidity and mortality.",
+          "verbatim_refs": "205-215",
           "alternatives": [
-            { "class": "IIa", "level": "B", "qualifier": "LBBB 130-149 ms", "trials": [{ "name": "MADIT-CRT / RAFT", "endpoint": "Death or HF event", "effect": "reduced", "endpoint_met": true, "quoted_in_guideline": false }] },
-            { "class": "IIa", "level": "B", "qualifier": "non-LBBB ≥150 ms" },
-            { "class": "IIb", "level": "B", "qualifier": "non-LBBB 130-149 ms", "source": { "doc": "esc-pace-2021", "section": "6.2" } },
-            { "class": "III", "level": "A", "qualifier": "QRS <130 ms, no indication for RV pacing — not indicated", "source": { "doc": "esc-pace-2021", "section": "6.2" } },
-            { "class": "IIa", "level": "C", "qualifier": "permanent AF, NYHA III-IV, intrinsic QRS ≥130 ms, biventricular capture assured (add AVJ ablation, IIa B, if capture <90-95%)", "source": { "doc": "esc-pace-2021", "section": "6.3.1" } },
-            { "class": "I", "level": "B", "qualifier": "symptomatic AF with uncontrolled rate, AVJ ablation candidate", "source": { "doc": "esc-pace-2021", "section": "6.3.2" } },
-            { "class": "IIa", "level": "B", "qualifier": "LVEF ≤35%, conventional pacemaker/ICD with significant RV pacing burden and new symptomatic HF despite OMT — CRT upgrade", "source": { "doc": "esc-hf-2021", "section": "6.2" } }
+            { "class": "IIa", "level": "B", "qualifier": "LBBB 130-149 ms", "verbatim": "CRT should be considered for symptomatic patients with HF in SR with a QRS duration of 130-149 ms and LBBB QRS morphology and with LVEF ≤35% despite OMT in order to improve symptoms and reduce morbidity and mortality.", "verbatim_refs": "211,220", "trials": [{
+              "name": "MADIT-CRT / RAFT",
+              "doi": "10.1056/NEJMoa0906431",
+              "population": "NYHA I-II (MADIT-CRT) or II-III (RAFT), LVEF ≤30%",
+              "intervention": "CRT-D",
+              "control": "ICD alone",
+              "outcome": "Death or HF event",
+              "result": "Reduced",
+              "direction": "improvement",
+              "quoted_in_guideline": false
+            }] },
+            { "class": "IIa", "level": "B", "qualifier": "non-LBBB ≥150 ms", "verbatim": "CRT should be considered for symptomatic patients with HF in SR with a QRS duration ≥150 ms and non-LBBB QRS morphology and with LVEF ≤35% despite OMT in order to improve symptoms and reduce morbidity and mortality.", "verbatim_refs": "205-215" },
+            { "class": "IIb", "level": "B", "qualifier": "non-LBBB 130-149 ms", "verbatim": "CRT may be considered for symptomatic patients with HF in SR with LVEF ≤35%, QRS duration 130-149 ms, and non-LBBB QRS morphology despite OMT, in order to improve symptoms and reduce morbidity.", "verbatim_refs": "273-278,281", "source": { "doc": "esc-pace-2021", "section": "6.2" } },
+            { "class": "III", "level": "A", "qualifier": "QRS <130 ms, no indication for RV pacing — not indicated", "verbatim": "CRT is not indicated in patients with HF and QRS duration <130 ms without an indication for RV pacing.", "verbatim_refs": "264,282", "source": { "doc": "esc-pace-2021", "section": "6.2" } },
+            { "class": "IIa", "level": "C", "qualifier": "permanent AF, NYHA III-IV, intrinsic QRS ≥130 ms, biventricular capture assured (add AVJ ablation, IIa B, if capture <90-95%)", "verbatim": "CRT should be considered for patients with HF and LVEF ≤35% in NYHA class III or IV despite OMT if they are in AF and have intrinsic QRS ≥130 ms, provided a strategy to ensure biventricular capture is in place, in order to improve symptoms and reduce morbidity and mortality.", "verbatim_refs": "302,306,307,322", "source": { "doc": "esc-pace-2021", "section": "6.3.1" } },
+            { "class": "I", "level": "B", "qualifier": "symptomatic AF with uncontrolled rate, AVJ ablation candidate", "verbatim": "CRT is recommended in patients with HFrEF.", "verbatim_refs": "196,197,306,308", "source": { "doc": "esc-pace-2021", "section": "6.3.2" } },
+            { "class": "IIa", "level": "B", "qualifier": "LVEF ≤35%, conventional pacemaker/ICD with significant RV pacing burden and new symptomatic HF despite OMT — CRT upgrade", "verbatim": "Patients with an LVEF ≤35% who have received a conventional pacemaker or an ICD and subsequently develop worsening HF despite OMT and who have a significant proportion of RV pacing should be considered for 'upgrade' to CRT.", "verbatim_refs": "221", "source": { "doc": "esc-hf-2021", "section": "6.2" } }
           ],
           "source": { "doc": "esc-hf-2021", "section": "6.2" },
           "verified": "2026-08-26"
@@ -70,7 +118,7 @@
           "class": null, "level": null,
           "notes": "Insufficient evidence in sinus rhythm. Post hoc analyses of landmark CRT trials suggest possible benefit above LVEF 35%, but dedicated trials of CRT in HFmrEF were abandoned due to poor recruitment.",
           "alternatives": [
-            { "class": "IIa", "level": "C", "qualifier": "symptomatic AF with uncontrolled rate, AVJ ablation candidate — CRT preferred over RV pacing", "source": { "doc": "esc-pace-2021", "section": "6.3.2" } }
+            { "class": "IIa", "level": "C", "qualifier": "symptomatic AF with uncontrolled rate, AVJ ablation candidate — CRT preferred over RV pacing", "verbatim": "CRT rather than standard RV pacing should be considered in patients with HFmrEF.", "source": { "doc": "esc-pace-2021", "section": "6.3.2" } }
           ],
           "source": { "doc": "esc-hf-2021", "section": "7.3.7" },
           "verified": "2026-08-26"
@@ -79,8 +127,8 @@
           "class": null, "level": null,
           "notes": "Not indicated in sinus rhythm.",
           "alternatives": [
-            { "class": "IIa", "level": "B", "qualifier": "symptomatic AF with uncontrolled rate, AVJ ablation candidate — RV pacing preferred over CRT", "source": { "doc": "esc-pace-2021", "section": "6.3.2" } },
-            { "class": "IIb", "level": "C", "qualifier": "symptomatic AF with uncontrolled rate, AVJ ablation candidate — CRT may be considered", "source": { "doc": "esc-pace-2021", "section": "6.3.2" } }
+            { "class": "IIa", "level": "B", "qualifier": "symptomatic AF with uncontrolled rate, AVJ ablation candidate — RV pacing preferred over CRT", "verbatim": "RV pacing should be considered in patients with HFpEF.", "verbatim_refs": "188,196,323", "source": { "doc": "esc-pace-2021", "section": "6.3.2" } },
+            { "class": "IIb", "level": "C", "qualifier": "symptomatic AF with uncontrolled rate, AVJ ablation candidate — CRT may be considered", "verbatim": "CRT may be considered in patients with HFpEF.", "source": { "doc": "esc-pace-2021", "section": "6.3.2" } }
           ],
           "source": { "doc": "esc-hf-2021", "section": "8.4" },
           "verified": "2026-08-26"

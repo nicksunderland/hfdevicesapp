@@ -4,18 +4,21 @@ import sources from '../../data/sources.json';
 const { rec } = Astro.props;
 
 const CLASS_STYLE = { 'I': 'k1', 'IIa': 'k2a', 'IIb': 'k2b', 'III': 'k3' };
+const DIR_STYLE = { 'improvement': 'dir-improve', 'neutral': 'dir-neutral', 'detrimental': 'dir-detriment' };
 const STALE_DAYS = 365;
 
-function chipClass(cls) {
-  return CLASS_STYLE[cls] || 'k0';
+function chipClass(b) {
+  return b.chip_style || CLASS_STYLE[b.class] || 'k0';
 }
 function chipLabel(rec) {
+  // chip_label carries a non-ESC guideline's own grading verbatim (e.g. KDIGO "1A",
+  // NICE "Offer") — never translate it into ESC's I/IIa/IIb/III notation.
+  if (rec.chip_label) return rec.chip_label;
   if (!rec.class) return 'no recommendation';
   return rec.level ? `${rec.class} ${rec.level}` : rec.class;
 }
-function effectClass(effect) {
-  if (!effect) return '';
-  return /neutral|not significant|\bNS\b/i.test(effect) ? 'eff-flat' : 'eff-down';
+function dirClass(direction) {
+  return DIR_STYLE[direction] || 'dir-neutral';
 }
 function sourceLabel(src) {
   if (!src?.doc) return null;
@@ -30,6 +33,7 @@ function isStale(d) {
 
 // A recommendation block may carry alternatives — e.g. CRT stratified by QRS.
 const blocks = rec ? [rec, ...(rec.alternatives || [])] : [];
+let popoutSeq = 0;
 ---
 
 {!rec ? (
@@ -39,17 +43,34 @@ const blocks = rec ? [rec, ...(rec.alternatives || [])] : [];
     {blocks.map(b => {
       const src = b.source || rec.source;
       const verified = b.verified || rec.verified;
+      const popoutId = b.verbatim ? `popout-${Math.random().toString(36).slice(2)}-${popoutSeq++}` : null;
       return (
-      <div>
-        <span class={`chip ${chipClass(b.class)}`}>{chipLabel(b)}</span>
+      <div class="rec-block">
+        {popoutId ? (
+          <span class="chip-wrap">
+            <button type="button" class={`chip chip-btn ${chipClass(b)}`} aria-expanded="false" data-popout-target={popoutId}>{chipLabel(b)}</button>
+            <div class="popout" id={popoutId} hidden>
+              <div class="popout-hd">As it appears in the source</div>
+              <table class="popout-table">
+                {b.chip_label ? (
+                  <>
+                    <thead><tr><th>Recommendation</th><th class="popout-grade">Grade</th></tr></thead>
+                    <tbody><tr><td>{b.verbatim}{b.verbatim_refs && <sup class="popout-refs">{b.verbatim_refs}</sup>}</td><td class="popout-grade">{b.chip_label}</td></tr></tbody>
+                  </>
+                ) : (
+                  <>
+                    <thead><tr><th>Recommendations</th><th class="popout-grade">Class<sup>a</sup></th><th class="popout-grade">Level<sup>b</sup></th></tr></thead>
+                    <tbody><tr><td>{b.verbatim}{b.verbatim_refs && <sup class="popout-refs">{b.verbatim_refs}</sup>}</td><td class="popout-grade">{b.class}</td><td class="popout-grade">{b.level}</td></tr></tbody>
+                  </>
+                )}
+              </table>
+              {!b.chip_label && <div class="popout-ft"><sup>a</sup> Class of recommendation. <sup>b</sup> Level of evidence.</div>}
+            </div>
+          </span>
+        ) : (
+          <span class={`chip ${chipClass(b)}`}>{chipLabel(b)}</span>
+        )}
         {b.qualifier && <span class="qual">{b.qualifier}</span>}
-
-        {b.trials?.map(t => (
-          <>
-            <span class="trial">{t.name}{t.n ? ` · n=${t.n}` : ''}</span>
-            <span class="ep">{t.endpoint}{t.effect && <> <span class={`effect ${effectClass(t.effect)} ${t.quoted_in_guideline === false ? 'unquoted' : ''}`}>{t.effect}</span></>}{t.absolute && <> · {t.absolute}</>}{t.endpoint_met === false && <> · <span class="eff-flat">primary endpoint not met</span></>}</span>
-          </>
-        ))}
 
         {sourceLabel(src) && (
           <span class="src">
@@ -58,12 +79,36 @@ const blocks = rec ? [rec, ...(rec.alternatives || [])] : [];
             {!verified && <> · <span class="stale">unverified</span></>}
           </span>
         )}
+
+        {b.trials?.map(t => (
+          <div class="trial-block">
+            <span class="trial">{t.name}{t.n ? ` · n=${t.n}` : ''}{t.doi && <a class="doi" href={`https://doi.org/${t.doi}`} target="_blank" rel="noopener noreferrer" title={`DOI: ${t.doi}`}>↗</a>}</span>
+            {t.population && <div class="pico"><b>P</b>{t.population}</div>}
+            <div class="pico"><b>I</b>{t.intervention}</div>
+            <div class="pico"><b>C</b>{t.control}</div>
+            <div class="pico"><b>O</b>{t.outcome}</div>
+            <div class="pico"><b>R</b><span class={`result ${dirClass(t.direction)} ${t.quoted_in_guideline === false ? 'unquoted' : ''}`}>{t.result}</span></div>
+          </div>
+        ))}
+
+        {b.quote && <span class="ep"><i>“{b.quote}”</i></span>}
+        {b.notes && <span class="ep">{b.notes}</span>}
+        {b.caveat && <span class="caveat">{b.caveat}</span>}
       </div>
       );
     })}
-
-    {rec.quote && <span class="ep"><i>“{rec.quote}”</i></span>}
-    {rec.notes && <span class="ep">{rec.notes}</span>}
-    {rec.caveat && <span class="caveat">{rec.caveat}</span>}
   </>
 )}
+
+<script>
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-popout-target]');
+    const targetId = btn?.dataset.popoutTarget;
+    const targetEl = targetId ? document.getElementById(targetId) : null;
+    const openId = btn && targetEl?.hidden ? targetId : null;
+    document.querySelectorAll('.popout').forEach(p => { p.hidden = p.id !== openId; });
+    document.querySelectorAll('[data-popout-target]').forEach(b => {
+      b.setAttribute('aria-expanded', String(b.dataset.popoutTarget === openId));
+    });
+  });
+</script>

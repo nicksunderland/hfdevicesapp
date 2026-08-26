@@ -1,5 +1,10 @@
 ---
 const { dataset } = Astro.props;
+
+const DIR_STYLE = { 'improvement': 'dir-improve', 'neutral': 'dir-neutral', 'detrimental': 'dir-detriment' };
+function dirClass(direction) {
+  return DIR_STYLE[direction] || 'dir-neutral';
+}
 ---
 <h2>
   {dataset.title}
@@ -36,14 +41,14 @@ const { dataset } = Astro.props;
           <td><span class="nil">{row.target_population}</span></td>
           <td>
             {row.trials?.map(t => (
-              <>
-                <span class="trial">{t.name}{t.n ? ` · n=${t.n}` : ''}</span>
-                <span class="ep">
-                  {t.endpoint}
-                  {t.effect && <> <span class="effect eff-down">{t.effect}</span></>}
-                  {t.absolute && <> · {t.absolute}</>}
-                </span>
-              </>
+              <div class="trial-block">
+                <span class="trial">{t.name}{t.n ? ` · n=${t.n}` : ''}{t.doi && <a class="doi" href={`https://doi.org/${t.doi}`} target="_blank" rel="noopener noreferrer" title={`DOI: ${t.doi}`}>↗</a>}</span>
+                {t.population && <div class="pico"><b>P</b>{t.population}</div>}
+                <div class="pico"><b>I</b>{t.intervention}</div>
+                <div class="pico"><b>C</b>{t.control}</div>
+                <div class="pico"><b>O</b>{t.outcome}</div>
+                <div class="pico"><b>R</b><span class={`result ${dirClass(t.direction)}`}>{t.result}</span></div>
+              </div>
             ))}
             {row.notes && <span class="ep" style="margin-top:4px">{row.notes}</span>}
           </td>

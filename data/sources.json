@@ -12,7 +12,7 @@
     "title": "2023 Focused Update of the 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure",
     "society": "ESC",
     "year": 2023,
-    "short": "HF Focused Update",
+    "short": "HF update",
     "file": "guidelines/esc-hf-2023.pdf",
     "status": "current"
   },
@@ -118,6 +118,38 @@
     "year": 2025,
     "short": "Driving",
     "file": "guidelines/dvla-driving-2025.pdf",
+    "status": "current"
+  },
+  "esc-dmvcd-2023": {
+    "title": "2023 ESC Guidelines for the management of cardiovascular disease in patients with diabetes",
+    "society": "ESC",
+    "year": 2023,
+    "short": "Diabetes & CVD",
+    "file": "guidelines/esc-dmvcd-2023.pdf",
+    "status": "current"
+  },
+  "kdigo-ckd-2024": {
+    "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+    "society": "KDIGO",
+    "year": 2024,
+    "short": "CKD",
+    "file": "guidelines/kdigo-ckd-2024.pdf",
+    "status": "current"
+  },
+  "nice-ckd-2021": {
+    "title": "Chronic kidney disease: assessment and management",
+    "society": "NICE",
+    "year": 2021,
+    "short": "CKD",
+    "file": "guidelines/nice-ckd-2021.pdf",
+    "status": "current"
+  },
+  "nice-t2dm-2026": {
+    "title": "Type 2 diabetes in adults: management",
+    "society": "NICE",
+    "year": 2026,
+    "short": "Type 2 Diabetes",
+    "file": "guidelines/nice-t2dm-2026.pdf",
     "status": "current"
   }
 }
