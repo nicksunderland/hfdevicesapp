@@ -23,14 +23,24 @@
       "source": { "doc": "esc-hf-2021", "section": "7.2" }
     },
     {
-      "heading": "Pacing-induced cardiomyopathy has a research definition, not a guideline trigger",
-      "body": "A ≥10-point EF drop with EF <50% and high RV pacing burden is a literature construct. It is not a codified society indication for CRT upgrade, and the HFmrEF band sits exactly in the resulting gap.",
-      "source": { "doc": "esc-pacing-2021", "section": "—" }
+      "heading": "The codified CRT-upgrade trigger for pacing-induced HF stops at LVEF 35%",
+      "body": "ESC gives a IIa B recommendation to upgrade to CRT in patients who develop symptomatic HF with LVEF ≤35% and a significant RV pacing burden (~20% by observational data, not a hard cutoff per the guideline's own footnote). What's still uncovered: a patient whose EF falls into the 36–49% band under high-burden RV pacing has no codified trigger at all — the guideline's own line stops exactly at the HFrEF/HFmrEF boundary.",
+      "source": { "doc": "esc-pace-2021", "section": "6.4" }
     },
     {
       "heading": "Finerenone is licensed for this population and absent from ESC",
       "body": "FINEARTS-HF is the first dedicated positive MRA trial in EF ≥40%, and worked on a background of SGLT2 inhibition. Watch the next ESC update before finalising any local protocol.",
       "source": null
+    },
+    {
+      "heading": "NICE and ESC disagree on MRA in HFpEF",
+      "body": "NICE's 2025 update recommends considering an MRA for HFpEF outright. ESC's position, unchanged since TOPCAT was reported neutral overall, is no recommendation either way. Neither society has revised this since — the disagreement is current, not stale.",
+      "source": { "doc": "nice-hf-2025", "section": "1.5.4" }
+    },
+    {
+      "heading": "NICE and ESC use different QRS floors for CRT",
+      "body": "NICE's 2014 technology appraisal offers CRT-D from a QRS of 120ms with LBBB, and offers no CRT at all — ICD only — for non-LBBB QRS 120–149ms outside NYHA IV. ESC's floor is 130ms throughout, and allows CRT (IIb B) for non-LBBB 130–149ms. The NICE document predates ESC's current pacing guideline by seven years; whether it reflects current UK practice is a separate question from what it says on paper.",
+      "source": { "doc": "nice-crt-2014", "section": "Table 1" }
     }
   ]
 }

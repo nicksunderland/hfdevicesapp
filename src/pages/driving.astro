@@ -1,0 +1,8 @@
+---
+import Sheet from '../layouts/Sheet.astro';
+import DrivingTable from '../components/DrivingTable.astro';
+import data from '../../data/dvla-driving.json';
+---
+<Sheet title="Driving" currentPath="/driving/" showSpine={false}>
+  <DrivingTable dataset={data} />
+</Sheet>

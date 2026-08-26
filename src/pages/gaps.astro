@@ -6,7 +6,7 @@ import data from '../../data/gaps.json';
 function label(src) {
   if (!src?.doc) return null;
   const s = sources[src.doc];
-  const name = s ? `${s.society} ${s.year}` : src.doc;
+  const name = s ? `${s.society} ${s.year}${s.short ? ` ${s.short}` : ''}` : src.doc;
   return src.section && src.section !== '—' ? `${name} §${src.section}` : name;
 }
 ---

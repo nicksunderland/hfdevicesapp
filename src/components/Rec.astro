@@ -20,7 +20,7 @@ function effectClass(effect) {
 function sourceLabel(src) {
   if (!src?.doc) return null;
   const s = sources[src.doc];
-  const name = s ? `${s.society} ${s.year}` : src.doc;
+  const name = s ? `${s.society} ${s.year}${s.short ? ` ${s.short}` : ''}` : src.doc;
   return src.section ? `${name} §${src.section}` : name;
 }
 function isStale(d) {
@@ -36,7 +36,10 @@ const blocks = rec ? [rec, ...(rec.alternatives || [])] : [];
   <span class="nil">—</span>
 ) : (
   <>
-    {blocks.map(b => (
+    {blocks.map(b => {
+      const src = b.source || rec.source;
+      const verified = b.verified || rec.verified;
+      return (
       <div>
         <span class={`chip ${chipClass(b.class)}`}>{chipLabel(b)}</span>
         {b.qualifier && <span class="qual">{b.qualifier}</span>}
@@ -44,29 +47,23 @@ const blocks = rec ? [rec, ...(rec.alternatives || [])] : [];
         {b.trials?.map(t => (
           <>
             <span class="trial">{t.name}{t.n ? ` · n=${t.n}` : ''}</span>
-            <span class="ep">
-              {t.endpoint}
-              {t.effect && (
-                <> <span class={`effect ${effectClass(t.effect)} ${t.quoted_in_guideline === false ? 'unquoted' : ''}`}>{t.effect}</span></>
-              )}
-              {t.absolute && <> · {t.absolute}</>}
-              {t.endpoint_met === false && <> · <span class="eff-flat">primary endpoint not met</span></>}
-            </span>
+            <span class="ep">{t.endpoint}{t.effect && <> <span class={`effect ${effectClass(t.effect)} ${t.quoted_in_guideline === false ? 'unquoted' : ''}`}>{t.effect}</span></>}{t.absolute && <> · {t.absolute}</>}{t.endpoint_met === false && <> · <span class="eff-flat">primary endpoint not met</span></>}</span>
           </>
         ))}
+
+        {sourceLabel(src) && (
+          <span class="src">
+            {sourceLabel(src)}
+            {verified && <> · verified <span class={isStale(verified) ? 'stale' : ''}>{verified}</span></>}
+            {!verified && <> · <span class="stale">unverified</span></>}
+          </span>
+        )}
       </div>
-    ))}
+      );
+    })}
 
     {rec.quote && <span class="ep"><i>“{rec.quote}”</i></span>}
     {rec.notes && <span class="ep">{rec.notes}</span>}
     {rec.caveat && <span class="caveat">{rec.caveat}</span>}
-
-    {sourceLabel(rec.source) && (
-      <span class="src">
-        {sourceLabel(rec.source)}
-        {rec.verified && <> · verified <span class={isStale(rec.verified) ? 'stale' : ''}>{rec.verified}</span></>}
-        {!rec.verified && <> · <span class="stale">unverified</span></>}
-      </span>
-    )}
   </>
 )}

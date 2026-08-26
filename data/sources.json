@@ -3,6 +3,7 @@
     "title": "2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure",
     "society": "ESC",
     "year": 2021,
+    "short": "HF",
     "file": "guidelines/esc-hf-2021.pdf",
     "status": "current",
     "partially_superseded_by": ["esc-hf-2023-update"]
@@ -11,20 +12,39 @@
     "title": "2023 Focused Update of the 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure",
     "society": "ESC",
     "year": 2023,
-    "file": "guidelines/esc-hf-2023-update.pdf",
+    "short": "HF Focused Update",
+    "file": "guidelines/esc-hf-2023.pdf",
     "status": "current"
   },
-  "esc-pacing-2021": {
+  "esc-pace-2021": {
     "title": "2021 ESC Guidelines on cardiac pacing and cardiac resynchronization therapy",
     "society": "ESC",
     "year": 2021,
-    "file": "guidelines/esc-pacing-2021.pdf",
+    "short": "Pacing",
+    "file": "guidelines/esc-pace-2021.pdf",
+    "status": "current"
+  },
+  "esc-csp-2023": {
+    "title": "EHRA clinical consensus statement on conduction system pacing implantation",
+    "society": "EHRA",
+    "year": 2023,
+    "short": "Conduction System Pacing",
+    "file": "guidelines/esc-csp-2023.pdf",
+    "status": "current"
+  },
+  "esc-af-2024": {
+    "title": "2024 ESC Guidelines for the management of atrial fibrillation developed in collaboration with the European Association for Cardio-Thoracic Surgery (EACTS)",
+    "society": "ESC",
+    "year": 2024,
+    "short": "AF",
+    "file": "guidelines/esc-af-2024.pdf",
     "status": "current"
   },
   "esc-va-2022": {
     "title": "2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death",
     "society": "ESC",
     "year": 2022,
+    "short": "Ventricular Arrhythmias",
     "file": "guidelines/esc-va-2022.pdf",
     "status": "current"
   },
@@ -32,7 +52,72 @@
     "title": "2023 ESC Guidelines for the management of cardiomyopathies",
     "society": "ESC",
     "year": 2023,
+    "short": "Cardiomyopathies",
     "file": "guidelines/esc-cm-2023.pdf",
+    "status": "current"
+  },
+  "esc-myocarditis-2025": {
+    "title": "2025 ESC Guidelines for the management of myocarditis and pericarditis",
+    "society": "ESC",
+    "year": 2025,
+    "short": "Myocarditis",
+    "file": "guidelines/esc-myocarditis-2025.pdf",
+    "status": "current"
+  },
+  "esc-syncope-2018": {
+    "title": "2018 ESC Guidelines for the diagnosis and management of syncope",
+    "society": "ESC",
+    "year": 2018,
+    "short": "Syncope",
+    "file": "guidelines/esc-syncope-2018.pdf",
+    "status": "current"
+  },
+  "esc-valve-2025": {
+    "title": "2025 ESC/EACTS Guidelines for the management of valvular heart disease",
+    "society": "ESC",
+    "year": 2025,
+    "short": "Valve",
+    "file": "guidelines/esc-valve-2025.pdf",
+    "status": "current"
+  },
+  "nice-hf-2025": {
+    "title": "Chronic heart failure in adults: diagnosis and management",
+    "society": "NICE",
+    "year": 2025,
+    "short": "Chronic HF",
+    "file": "guidelines/nice-hf-2025.pdf",
+    "status": "current"
+  },
+  "nice-crt-2014": {
+    "title": "Implantable cardioverter defibrillators and cardiac resynchronisation therapy for arrhythmias and heart failure",
+    "society": "NICE",
+    "year": 2014,
+    "short": "ICD/CRT TA314",
+    "file": "guidelines/nice-crt-2014.pdf",
+    "status": "current"
+  },
+  "nice-ahf-2021": {
+    "title": "Acute heart failure: diagnosis and management",
+    "society": "NICE",
+    "year": 2021,
+    "short": "Acute HF",
+    "file": "guidelines/nice-ahf-2021.pdf",
+    "status": "current"
+  },
+  "nice-af-2021": {
+    "title": "Atrial fibrillation: diagnosis and management",
+    "society": "NICE",
+    "year": 2021,
+    "short": "AF",
+    "file": "guidelines/nice-af-2021.pdf",
+    "status": "current"
+  },
+  "dvla-driving-2025": {
+    "title": "Assessing fitness to drive – a guide for medical professionals",
+    "society": "DVLA",
+    "year": 2025,
+    "short": "Driving",
+    "file": "guidelines/dvla-driving-2025.pdf",
     "status": "current"
   }
 }

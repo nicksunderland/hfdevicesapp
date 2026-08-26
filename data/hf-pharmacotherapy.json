@@ -109,7 +109,7 @@
         "hfref": {
           "class": "I", "level": "B",
           "trials": [{ "name": "CHARM-Alternative / Val-HeFT", "endpoint": "HF hospitalisation and CV death", "effect": "reduced", "endpoint_met": true, "quoted_in_guideline": false }],
-          "source": { "doc": "esc-hf-2021", "section": "5.4.1" },
+          "source": { "doc": "esc-hf-2021", "section": "5.4.2" },
           "verified": "2026-08-26"
         },
         "hfmref": {
@@ -193,7 +193,7 @@
       ],
       "drug_note": "Lowest effective dose",
       "recommendations": {
-        "hfref": { "class": "I", "level": "C", "notes": "Congestion — to relieve symptoms and signs. No mortality claim at any EF.", "source": { "doc": "esc-hf-2021", "section": "5.2" }, "verified": "2026-08-26" },
+        "hfref": { "class": "I", "level": "C", "notes": "Congestion — to relieve symptoms and signs. No mortality claim at any EF.", "source": { "doc": "esc-hf-2021", "section": "5.4.1" }, "verified": "2026-08-26" },
         "hfmref": { "class": "I", "level": "C", "notes": "Same indication and same limitation.", "source": { "doc": "esc-hf-2021", "section": "7.3" }, "verified": "2026-08-26" },
         "hfpef": { "class": "I", "level": "C", "notes": "Same indication and same limitation.", "source": { "doc": "esc-hf-2021", "section": "8.4" }, "verified": "2026-08-26" }
       }

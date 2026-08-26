@@ -1,0 +1,75 @@
+{
+  "id": "dvla-driving",
+  "title": "Driving restrictions",
+  "subtitle": "DVLA \"Assessing fitness to drive\" — cardiac devices, not a graded recommendation",
+  "note": "Group 2 (bus/lorry) licensing is barred outright whenever LVEF is below 40%, independent of device status.",
+  "rows": [
+    {
+      "device": "Pacemaker",
+      "device_note": "Implant, including box change",
+      "group1": {
+        "restriction": "Must not drive for at least 1 week after implant.",
+        "notify": "Must notify DVLA of implantation. Box change alone need not be notified.",
+        "resume": "After 1 week, provided there is no other disqualifying condition."
+      },
+      "group2": {
+        "restriction": "Must not drive for at least 6 weeks and must notify DVLA of implantation.",
+        "notify": "Box change alone need not be notified.",
+        "resume": "After 6 weeks, provided there is no other disqualifying condition. Regular device checks required."
+      },
+      "source": { "doc": "dvla-driving-2025", "section": "Pacemaker implant – including box change" }
+    },
+    {
+      "device": "ICD",
+      "device_note": "Primary prevention (prophylactic implantation)",
+      "group1": {
+        "restriction": "Must not drive for 1 month and must notify DVLA.",
+        "resume": "After 1 month, if the individual remains asymptomatic and no ICD therapy has been needed."
+      },
+      "group2": {
+        "restriction": "Must not drive and must notify DVLA.",
+        "resume": "Licence refused or revoked permanently — a prophylactic ICD is treated the same as any other ICD for Group 2."
+      },
+      "source": { "doc": "dvla-driving-2025", "section": "Implantable cardioverter defibrillator (ICD), \"Prophylactic ICD (primary prevention)\"" }
+    },
+    {
+      "device": "ICD",
+      "device_note": "Secondary prevention (sustained ventricular arrhythmia), without further sequelae",
+      "group1": {
+        "restriction": "Must not drive and must notify DVLA.",
+        "resume": "After 6 months from implantation, unless a subsequent shock, anti-tachycardia pacing, lead revision, or box change triggers a separate restriction."
+      },
+      "group2": {
+        "restriction": "Must not drive and must notify DVLA.",
+        "resume": "Licence refused or revoked permanently. ICD implantation is a permanent bar to Group 2 licensing in all cases."
+      },
+      "source": { "doc": "dvla-driving-2025", "section": "Implantable cardioverter defibrillator (ICD)" }
+    },
+    {
+      "device": "CRT-P",
+      "device_note": "Pacemaker",
+      "group1": {
+        "restriction": "Must not drive for 1 week and must notify DVLA.",
+        "resume": "After 1 week, if there are no symptoms likely to affect safe driving and no other disqualifying condition."
+      },
+      "group2": {
+        "restriction": "Must not drive and must notify DVLA.",
+        "resume": "After at least 6 weeks, provided LVEF is at least 40% and there is no other disqualifying condition."
+      },
+      "source": { "doc": "dvla-driving-2025", "section": "Cardiac resynchronisation therapy (CRT)" }
+    },
+    {
+      "device": "CRT-D",
+      "device_note": "Defibrillator",
+      "group1": {
+        "restriction": "May drive, subject to meeting the ICD requirements, but must notify DVLA.",
+        "resume": null
+      },
+      "group2": {
+        "restriction": "Must not drive and must notify DVLA.",
+        "resume": "Licence refused or revoked permanently — governed by the ICD standard."
+      },
+      "source": { "doc": "dvla-driving-2025", "section": "Cardiac resynchronisation therapy (CRT)" }
+    }
+  ]
+}

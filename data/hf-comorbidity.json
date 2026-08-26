@@ -68,10 +68,10 @@
         "hfref": {
           "class": "I", "level": "B",
           "trials": [{ "name": "STRONG-HF", "endpoint": "All-cause death or HF readmission", "effect": "reduced; trial stopped early for benefit", "endpoint_met": true, "quoted_in_guideline": false }],
-          "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 4" }, "verified": "2026-08-26"
+          "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 3" }, "verified": "2026-08-26"
         },
-        "hfmref": { "class": "I", "level": "B", "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 4" }, "verified": "2026-08-26" },
-        "hfpef": { "class": "I", "level": "B", "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 4" }, "verified": "2026-08-26" }
+        "hfmref": { "class": "I", "level": "B", "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 3" }, "verified": "2026-08-26" },
+        "hfpef": { "class": "I", "level": "B", "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 3" }, "verified": "2026-08-26" }
       }
     },
     {
@@ -93,6 +93,53 @@
           "notes": "Trials produced conflicting results. ESC states current evidence does not support routine measurement of BNP or NT-proBNP to guide titration of therapy, at any EF. Natriuretic peptides remain strong prognostic markers.",
           "source": { "doc": "esc-hf-2021", "section": "9.5.2" }, "verified": "2026-08-26"
         }
+      }
+    },
+    {
+      "therapy": "AF catheter ablation",
+      "therapy_note": "Concurrent atrial fibrillation",
+      "criteria": ["AF present, HFrEF"],
+      "recommendations": {
+        "hfref": {
+          "class": "I", "level": "B",
+          "qualifier": "high probability of tachycardia-induced cardiomyopathy",
+          "notes": "To reverse left ventricular dysfunction — a reversible-cause indication, distinct from ablation for prognostic benefit alone.",
+          "alternatives": [
+            {
+              "class": "IIa", "level": "B",
+              "qualifier": "selected patients, without a tachycardia-induced component",
+              "trials": [{ "name": "CASTLE-AF (and pooled analyses)", "endpoint": "HF hospitalisation and survival", "effect": "reduced hospitalisation, prolonged survival", "endpoint_met": true, "quoted_in_guideline": false }]
+            }
+          ],
+          "source": { "doc": "esc-af-2024", "section": "\"Patients with heart failure\" recommendation table" },
+          "verified": "2026-08-26"
+        },
+        "hfmref": { "class": null, "level": null, "notes": "No dedicated recommendation; not addressed separately from HFrEF or HFpEF.", "source": { "doc": "esc-af-2024", "section": "\"Patients with heart failure\" recommendation table" }, "verified": "2026-08-26" },
+        "hfpef": { "class": null, "level": null, "notes": "ESC states the prognostic value of catheter ablation in HFpEF is less well established than in HFrEF.", "source": { "doc": "esc-af-2024", "section": "\"Patients with heart failure\" recommendation table" }, "verified": "2026-08-26" }
+      }
+    },
+    {
+      "therapy": "TEER (transcatheter mitral edge-to-edge repair)",
+      "therapy_note": "Severe ventricular secondary mitral regurgitation, no concomitant CAD",
+      "criteria": [
+        "Persistent severe ventricular secondary MR despite optimised GDMT (and CRT, if indicated)",
+        "Meets guideline-specified clinical and echocardiographic eligibility criteria (ESC valve 2025, Table 7)"
+      ],
+      "recommendations": {
+        "hfref": {
+          "class": "I", "level": "A",
+          "trials": [{ "name": "Pooled COAPT / MITRA-FR / RESHAPE-HF-2", "endpoint": "HF rehospitalisation at 24 months", "effect": "HR 0.63 (0.50-0.80)", "endpoint_met": true, "quoted_in_guideline": true }],
+          "caveat": "The three trials pooled here were discordant individually: COAPT and RESHAPE-HF-2 were positive, MITRA-FR showed no difference in its combined primary endpoint. No significant reduction in all-cause or CV mortality at 24 months in the pooled analysis.",
+          "source": { "doc": "esc-valve-2025", "section": "9.2" },
+          "verified": "2026-08-26"
+        },
+        "hfmref": {
+          "class": "I", "level": "A",
+          "caveat": "Same evidence base and caveats as HFrEF; the guideline's LVEF <50% threshold spans both bands without a separate HFmrEF-specific statement.",
+          "source": { "doc": "esc-valve-2025", "section": "9.2" },
+          "verified": "2026-08-26"
+        },
+        "hfpef": { "class": null, "level": null, "notes": "Not applicable — the recommendation is restricted to LVEF <50%.", "source": { "doc": "esc-valve-2025", "section": "9.2" }, "verified": "2026-08-26" }
       }
     }
   ]

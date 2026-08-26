@@ -1,7 +1,7 @@
 {
   "id": "hf-devices",
   "title": "Device therapy",
-  "subtitle": "ESC 2021 HF and ESC 2021 Pacing / CRT",
+  "subtitle": "ESC 2021 HF, ESC 2021 Pacing / CRT and ESC 2022 Ventricular Arrhythmias",
   "axis": "ef",
   "rows": [
     {
@@ -22,9 +22,14 @@
               "class": "IIa", "level": "A",
               "qualifier": "non-ischaemic aetiology",
               "trials": [{ "name": "DANISH", "endpoint": "All-cause mortality", "effect": "HR 0.87, not significant", "endpoint_met": false, "quoted_in_guideline": false }]
+            },
+            {
+              "class": "IIa", "level": "B",
+              "qualifier": "ischaemic aetiology, asymptomatic (NYHA I), LVEF ≤30% despite ≥3 months OMT",
+              "source": { "doc": "esc-va-2022", "section": "Recommendation Table 24" }
             }
           ],
-          "source": { "doc": "esc-hf-2021", "section": "5.5.1" },
+          "source": { "doc": "esc-hf-2021", "section": "6.1.2" },
           "verified": "2026-08-26"
         },
         "hfmref": {
@@ -52,18 +57,34 @@
           "alternatives": [
             { "class": "IIa", "level": "B", "qualifier": "LBBB 130-149 ms", "trials": [{ "name": "MADIT-CRT / RAFT", "endpoint": "Death or HF event", "effect": "reduced", "endpoint_met": true, "quoted_in_guideline": false }] },
             { "class": "IIa", "level": "B", "qualifier": "non-LBBB ≥150 ms" },
-            { "class": "IIb", "level": "B", "qualifier": "non-LBBB 130-149 ms" }
+            { "class": "IIb", "level": "B", "qualifier": "non-LBBB 130-149 ms", "source": { "doc": "esc-pace-2021", "section": "6.2" } },
+            { "class": "III", "level": "A", "qualifier": "QRS <130 ms, no indication for RV pacing — not indicated", "source": { "doc": "esc-pace-2021", "section": "6.2" } },
+            { "class": "IIa", "level": "C", "qualifier": "permanent AF, NYHA III-IV, intrinsic QRS ≥130 ms, biventricular capture assured (add AVJ ablation, IIa B, if capture <90-95%)", "source": { "doc": "esc-pace-2021", "section": "6.3.1" } },
+            { "class": "I", "level": "B", "qualifier": "symptomatic AF with uncontrolled rate, AVJ ablation candidate", "source": { "doc": "esc-pace-2021", "section": "6.3.2" } },
+            { "class": "IIa", "level": "B", "qualifier": "LVEF ≤35%, conventional pacemaker/ICD with significant RV pacing burden and new symptomatic HF despite OMT — CRT upgrade", "source": { "doc": "esc-hf-2021", "section": "6.2" } }
           ],
-          "source": { "doc": "esc-hf-2021", "section": "5.5.2" },
+          "source": { "doc": "esc-hf-2021", "section": "6.2" },
           "verified": "2026-08-26"
         },
         "hfmref": {
           "class": null, "level": null,
-          "notes": "Insufficient evidence. Post hoc analyses of landmark CRT trials suggest possible benefit above LVEF 35%, but dedicated trials of CRT in HFmrEF were abandoned due to poor recruitment.",
+          "notes": "Insufficient evidence in sinus rhythm. Post hoc analyses of landmark CRT trials suggest possible benefit above LVEF 35%, but dedicated trials of CRT in HFmrEF were abandoned due to poor recruitment.",
+          "alternatives": [
+            { "class": "IIa", "level": "C", "qualifier": "symptomatic AF with uncontrolled rate, AVJ ablation candidate — CRT preferred over RV pacing", "source": { "doc": "esc-pace-2021", "section": "6.3.2" } }
+          ],
           "source": { "doc": "esc-hf-2021", "section": "7.3.7" },
           "verified": "2026-08-26"
         },
-        "hfpef": { "class": null, "level": null, "notes": "Not indicated.", "source": { "doc": "esc-hf-2021", "section": "8.4" }, "verified": "2026-08-26" }
+        "hfpef": {
+          "class": null, "level": null,
+          "notes": "Not indicated in sinus rhythm.",
+          "alternatives": [
+            { "class": "IIa", "level": "B", "qualifier": "symptomatic AF with uncontrolled rate, AVJ ablation candidate — RV pacing preferred over CRT", "source": { "doc": "esc-pace-2021", "section": "6.3.2" } },
+            { "class": "IIb", "level": "C", "qualifier": "symptomatic AF with uncontrolled rate, AVJ ablation candidate — CRT may be considered", "source": { "doc": "esc-pace-2021", "section": "6.3.2" } }
+          ],
+          "source": { "doc": "esc-hf-2021", "section": "8.4" },
+          "verified": "2026-08-26"
+        }
       }
     }
   ]

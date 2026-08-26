@@ -1,0 +1,53 @@
+---
+import sources from '../../data/sources.json';
+
+const { dataset } = Astro.props;
+
+function sourceLabel(src) {
+  if (!src?.doc) return null;
+  const s = sources[src.doc];
+  const name = s ? `${s.society} ${s.year}${s.short ? ` ${s.short}` : ''}` : src.doc;
+  return src.section ? `${name} — ${src.section}` : name;
+}
+---
+
+<h2>
+  {dataset.title}
+  {dataset.subtitle && <span class="sub">{dataset.subtitle}</span>}
+</h2>
+
+{dataset.note && <p class="banner">{dataset.note}</p>}
+
+<div class="wrap">
+  <table>
+    <thead>
+      <tr>
+        <th class="th-therapy">Device</th>
+        <th class="th-drug">Group 1 · car / motorcycle</th>
+        <th class="th-drug">Group 2 · bus / lorry</th>
+      </tr>
+    </thead>
+    <tbody>
+      {dataset.rows.map(row => (
+        <tr>
+          <td class="therapy">
+            {row.device}
+            {row.device_note && <small>{row.device_note}</small>}
+            {sourceLabel(row.source) && <span class="src">{sourceLabel(row.source)}</span>}
+          </td>
+          {[row.group1, row.group2].map(g => (
+            <td class="ef">
+              <span class="ep">{g.restriction}</span>
+              {g.notify && <span class="ep">{g.notify}</span>}
+              {g.resume && <span class="ep">{g.resume}</span>}
+            </td>
+          ))}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+
+<div class="legend">
+  <span>Not a graded recommendation — the DVLA does not use Class/Level. Restrictions shown are the primary scenario per device; sub-scenarios (shock therapy, lead revision, box change) carry their own separate rules in the source document.</span>
+</div>

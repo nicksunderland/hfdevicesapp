@@ -1,6 +1,5 @@
 ---
 import '../styles/sheet.css';
-import sources from '../../data/sources.json';
 
 const { title, showSpine = true } = Astro.props;
 
@@ -10,16 +9,13 @@ const base = raw.endsWith('/') ? raw : raw + '/';
 const nav = [
   { href: `${base}`,             label: 'Pharmacotherapy' },
   { href: `${base}devices/`,     label: 'Devices' },
+  { href: `${base}driving/`,     label: 'Driving' },
   { href: `${base}comorbidity/`, label: 'Comorbidity' },
   { href: `${base}hfref-only/`,  label: 'HFrEF only' },
   { href: `${base}pipeline/`,    label: 'Beyond guidelines' },
   { href: `${base}gaps/`,        label: 'Gaps' }
 ];
 
-const current = Object.values(sources)
-  .filter(s => s.status === 'current')
-  .map(s => `${s.society} ${s.year}`)
-  .join(' · ');
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -37,12 +33,11 @@ const current = Object.values(sources)
   <div class="mast">
     <h1>
       <em>Guideline reference · {title}</em>
-      Heart failure therapy by ejection&nbsp;fraction
+      Heart Failure Therapy
     </h1>
     <div class="meta">
-      Sources: {current}<br />
-      Class = strength of recommendation · Level = quality of evidence<br />
-      Decision support only — verify against the source document
+      Class = strength of recommendation<br />
+      Level = quality of evidence
     </div>
   </div>
 
