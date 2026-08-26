@@ -3,7 +3,7 @@
 This site renders clinical guideline recommendations. Accuracy and traceability matter more
 than completeness, and far more than speed. Read this file fully before changing anything.
 
-## The one rule everything else follows from
+## The one rule everything else follows from 
 
 **Never state a recommendation that you cannot point to in a source document.**
 If a guideline is silent on something, that silence is the finding. Record it. Do not
