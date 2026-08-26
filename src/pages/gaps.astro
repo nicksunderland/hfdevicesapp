@@ -1,0 +1,24 @@
+---
+import Sheet from '../layouts/Sheet.astro';
+import sources from '../../data/sources.json';
+import data from '../../data/gaps.json';
+
+function label(src) {
+  if (!src?.doc) return null;
+  const s = sources[src.doc];
+  const name = s ? `${s.society} ${s.year}` : src.doc;
+  return src.section && src.section !== '—' ? `${name} §${src.section}` : name;
+}
+---
+<Sheet title="Gaps" currentPath="/gaps/">
+  <h2>{data.title} <span class="sub">Judgement, not data — these are the places the evidence runs out</span></h2>
+  <div class="cols">
+    {data.entries.map(e => (
+      <div class="gap">
+        <b>{e.heading}</b>
+        <p style="margin:5px 0 0">{e.body}</p>
+        {label(e.source) && <span class="src">{label(e.source)}</span>}
+      </div>
+    ))}
+  </div>
+</Sheet>

@@ -1,0 +1,74 @@
+{
+  "id": "hf-pipeline",
+  "title": "Beyond the guidelines",
+  "subtitle": "Licensed or trial-supported, not yet in an ESC recommendation",
+  "axis": "pipeline",
+  "disclaimer": "No entry on this page carries an ESC class or level. Each post-dates every current ESC document.",
+  "rows": [
+    {
+      "therapy": "Non-steroidal MRA",
+      "drugs": [{ "name": "Finerenone", "start": "20 mg od", "target": "40 mg od" }],
+      "drug_note": "eGFR-dependent starting dose",
+      "target_population": "LVEF ≥40% (HFmrEF and HFpEF)",
+      "trials": [
+        { "name": "FINEARTS-HF", "n": 6001, "endpoint": "CV death and total worsening HF events", "effect": "-16% (RR 0.84, 0.74-0.95, P=.007)", "absolute": "ARR 2.8 events per 100 patient-years", "endpoint_met": true },
+        { "name": "FINEARTS-HF", "endpoint": "Total HF events", "effect": "-18% (RR 0.82, 0.70-0.94, P=.006)", "endpoint_met": true }
+      ],
+      "notes": "Benefit consistent across the whole EF range including EF ≥60%, where steroidal MRAs were attenuated or neutral. Effective on a background of SGLT2 inhibition. Hyperkalaemia >5.5 mmol/L more frequent than placebo.",
+      "status": "licensed",
+      "status_detail": "FDA approval July 2025 for LVEF ≥40%. Japanese guidelines Class IIa; steroidal MRAs remain IIb. ESC unchanged at IIb C. REDEFINE-HF and CONFIRMATION-HF ongoing.",
+      "watch": true,
+      "verified": "2026-08-26"
+    },
+    {
+      "therapy": "GLP-1 receptor agonist",
+      "drugs": [{ "name": "Semaglutide", "target": "2.4 mg weekly subcutaneous" }],
+      "target_population": "HFpEF with obesity (BMI ≥30)",
+      "trials": [
+        { "name": "Pooled SELECT / FLOW / STEP-HFpEF / STEP-HFpEF DM", "n": 3743, "endpoint": "CV death or worsening HF over 52 weeks", "effect": "-31% (HR 0.69, 0.53-0.89, P=.0045)", "endpoint_met": true },
+        { "name": "Pooled analysis", "endpoint": "Worsening HF events", "effect": "HR 0.59 (0.41-0.82)", "endpoint_met": true },
+        { "name": "Pooled analysis", "endpoint": "CV death", "effect": "HR 0.82 (0.57-1.16), not significant", "endpoint_met": false }
+      ],
+      "notes": "Symptom burden, exercise capacity and quality of life improved. Evidence is anchored to the obesity phenotype rather than to an EF band, and does not extend cleanly to HFmrEF.",
+      "status": "obesity indication only",
+      "verified": "2026-08-26"
+    },
+    {
+      "therapy": "GIP / GLP-1 dual agonist",
+      "drugs": [{ "name": "Tirzepatide", "target": "up to 15 mg weekly subcutaneous" }],
+      "target_population": "HFpEF with obesity (BMI ≥30)",
+      "trials": [
+        { "name": "SUMMIT", "n": 731, "endpoint": "CV death or worsening HF", "effect": "-38% (HR 0.62, 0.41-0.95, P=.026)", "endpoint_met": true },
+        { "name": "SUMMIT", "endpoint": "Worsening HF events", "effect": "-46%", "endpoint_met": true }
+      ],
+      "notes": "Sub-analyses report reduced LV mass and pericardial/epicardial adipose tissue at 52 weeks.",
+      "status": "no HF indication",
+      "verified": "2026-08-26"
+    },
+    {
+      "therapy": "Cardiac glycoside",
+      "drugs": [{ "name": "Digitoxin" }],
+      "target_population": "Advanced HFrEF",
+      "trials": [{ "name": "DIGIT-HF", "endpoint": "All-cause mortality or admission for worsening HF", "effect": "significantly reduced on contemporary GDMT", "endpoint_met": true }],
+      "notes": "Wider therapeutic index than digoxin, addressing the toxicity problem rather than the efficacy question.",
+      "status": "not in guidelines",
+      "verified": "2026-08-26"
+    },
+    {
+      "therapy": "Selective MR modulator",
+      "drugs": [{ "name": "Balcinrenone" }],
+      "target_population": "HFmrEF / HFpEF",
+      "notes": "Designed to separate mineralocorticoid receptor blockade from hyperkalaemia risk.",
+      "status": "phase III",
+      "verified": "2026-08-26"
+    },
+    {
+      "therapy": "Aldosterone synthase inhibitor",
+      "drugs": [{ "name": "Vicadrostat" }],
+      "target_population": "HFmrEF / HFpEF",
+      "notes": "Upstream aldosterone suppression rather than receptor blockade.",
+      "status": "phase III",
+      "verified": "2026-08-26"
+    }
+  ]
+}

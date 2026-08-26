@@ -1,0 +1,99 @@
+{
+  "id": "hf-comorbidity",
+  "title": "Comorbidity and non-pharmacological",
+  "subtitle": "Applies across the EF spectrum unless stated",
+  "axis": "ef",
+  "rows": [
+    {
+      "therapy": "IV iron",
+      "therapy_note": "Symptoms and quality of life",
+      "criteria": ["Ferritin <100 µg/L, or 100-299 µg/L with TSAT <20%"],
+      "drugs": [{ "name": "Ferric carboxymaltose" }, { "name": "Ferric derisomaltose" }],
+      "recommendations": {
+        "hfref": { "class": "I", "level": "A", "notes": "Alleviates HF symptoms and improves quality of life.", "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 5" }, "verified": "2026-08-26" },
+        "hfmref": { "class": "I", "level": "A", "caveat": "Guideline footnote: most of the evidence refers to patients with LVEF ≤45%.", "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 5" }, "verified": "2026-08-26" },
+        "hfpef": { "class": null, "level": null, "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 5" }, "verified": "2026-08-26" }
+      }
+    },
+    {
+      "therapy": "IV iron",
+      "therapy_note": "Reduce hospitalisation",
+      "criteria": ["Ferric carboxymaltose or ferric derisomaltose specifically"],
+      "recommendations": {
+        "hfref": {
+          "class": "IIa", "level": "A",
+          "trials": [{ "name": "AFFIRM-AHF / IRONMAN + meta-analyses", "endpoint": "Recurrent HF hospitalisation", "effect": "reduced", "endpoint_met": null, "quoted_in_guideline": false }],
+          "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 5" }, "verified": "2026-08-26"
+        },
+        "hfmref": { "class": "IIa", "level": "A", "caveat": "Same LVEF ≤45% evidence caveat.", "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 5" }, "verified": "2026-08-26" },
+        "hfpef": { "class": null, "level": null, "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 5" }, "verified": "2026-08-26" }
+      }
+    },
+    {
+      "therapy": "Exercise",
+      "criteria": ["All patients able to adhere to a programme", "Supervised programme if frail, more severe disease, or comorbidities (Class IIa C)"],
+      "recommendations": {
+        "hfref": {
+          "class": "I", "level": "A",
+          "trials": [{ "name": "ExTraMATCH II / Cochrane", "endpoint": "Exercise capacity and QoL improved; all-cause and HF hospitalisation reduced", "effect": "mortality effect uncertain", "endpoint_met": true, "quoted_in_guideline": false }],
+          "source": { "doc": "esc-hf-2021", "section": "9.4" }, "verified": "2026-08-26"
+        },
+        "hfmref": {
+          "class": "I", "level": "A",
+          "quote": "No data on HFmrEF are available",
+          "notes": "ESC states benefits observed in other HF groups should apply to this group.",
+          "source": { "doc": "esc-hf-2021", "section": "9.4" }, "verified": "2026-08-26"
+        },
+        "hfpef": { "class": "I", "level": "A", "trials": [{ "name": "Ex-DHF", "endpoint": "Exercise capacity and diastolic function", "effect": "improved", "endpoint_met": true, "quoted_in_guideline": false }], "source": { "doc": "esc-hf-2021", "section": "9.4" }, "verified": "2026-08-26" }
+      }
+    },
+    {
+      "therapy": "HF management programme",
+      "criteria": ["Multidisciplinary, home- and/or clinic-based", "Structured self-management"],
+      "recommendations": {
+        "hfref": {
+          "class": "I", "level": "A",
+          "trials": [{ "name": "Network meta-analysis, 53 RCTs", "endpoint": "All-cause mortality", "effect": "reduced by disease-management clinics and nurse home visits", "endpoint_met": true, "quoted_in_guideline": false }],
+          "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26"
+        },
+        "hfmref": { "class": "I", "level": "A", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" },
+        "hfpef": { "class": "I", "level": "A", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" }
+      }
+    },
+    {
+      "therapy": "Rapid up-titration",
+      "therapy_note": "After HF hospitalisation",
+      "criteria": ["Initiation and up-titration before discharge", "Frequent review over the first 6 weeks"],
+      "recommendations": {
+        "hfref": {
+          "class": "I", "level": "B",
+          "trials": [{ "name": "STRONG-HF", "endpoint": "All-cause death or HF readmission", "effect": "reduced; trial stopped early for benefit", "endpoint_met": true, "quoted_in_guideline": false }],
+          "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 4" }, "verified": "2026-08-26"
+        },
+        "hfmref": { "class": "I", "level": "B", "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 4" }, "verified": "2026-08-26" },
+        "hfpef": { "class": "I", "level": "B", "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 4" }, "verified": "2026-08-26" }
+      }
+    },
+    {
+      "therapy": "Vaccination",
+      "criteria": ["Influenza", "Pneumococcal"],
+      "recommendations": {
+        "hfref": { "class": "IIa", "level": "B", "notes": "To prevent HF hospitalisations.", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" },
+        "hfmref": { "class": "IIa", "level": "B", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" },
+        "hfpef": { "class": "IIa", "level": "B", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" }
+      }
+    },
+    {
+      "therapy": "NP-guided titration",
+      "therapy_note": "Serial BNP / NT-proBNP to steer doses",
+      "span_all": true,
+      "recommendations": {
+        "all": {
+          "class": null, "level": null,
+          "notes": "Trials produced conflicting results. ESC states current evidence does not support routine measurement of BNP or NT-proBNP to guide titration of therapy, at any EF. Natriuretic peptides remain strong prognostic markers.",
+          "source": { "doc": "esc-hf-2021", "section": "9.5.2" }, "verified": "2026-08-26"
+        }
+      }
+    }
+  ]
+}

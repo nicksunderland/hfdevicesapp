@@ -1,0 +1,74 @@
+---
+import Rec from './Rec.astro';
+
+const { dataset } = Astro.props;
+
+const EF_COLS = [
+  { key: 'hfref',  label: 'HFrEF ≤40%' },
+  { key: 'hfmref', label: 'HFmrEF 41–49%' },
+  { key: 'hfpef',  label: 'HFpEF ≥50%' }
+];
+
+const cols = dataset.axis === 'single'
+  ? [{ key: 'hfref', label: 'HFrEF ≤40%' }]
+  : EF_COLS;
+---
+
+<h2>
+  {dataset.title}
+  {dataset.subtitle && <span class="sub">{dataset.subtitle}</span>}
+</h2>
+
+<div class="wrap">
+  <table>
+    <thead>
+      <tr>
+        <th class="th-therapy">Therapy</th>
+        <th class="th-drug">Drug · start → target</th>
+        {cols.map(c => <th class="th-ef">{c.label}</th>)}
+      </tr>
+    </thead>
+    <tbody>
+      {dataset.rows.map(row => (
+        <tr>
+          <td class="therapy">
+            {row.therapy}
+            {row.therapy_note && <small>{row.therapy_note}</small>}
+          </td>
+
+          <td class="drug">
+            {row.drugs?.map(d => (
+              <div>
+                <b>{d.name}</b>
+                {d.start && d.target && d.start !== d.target && <span> {d.start} → {d.target}</span>}
+                {d.start && d.target && d.start === d.target && <span> {d.target}</span>}
+                {d.start && !d.target && <span> {d.start}</span>}
+                {!d.start && d.target && <span> {d.target}</span>}
+              </div>
+            ))}
+            {row.drug_note && <div class="note">{row.drug_note}</div>}
+            {row.criteria && (
+              <ul class="criteria">{row.criteria.map(c => <li>{c}</li>)}</ul>
+            )}
+          </td>
+
+          {row.span_all
+            ? <td class="ef" colspan={cols.length}><Rec rec={row.recommendations.all} /></td>
+            : cols.map(c => <td class="ef"><Rec rec={row.recommendations[c.key]} /></td>)
+          }
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+
+<div class="legend">
+  <b>Class</b>
+  <span><span class="chip k1">I</span> is recommended</span>
+  <span><span class="chip k2a">IIa</span> should be considered</span>
+  <span><span class="chip k2b">IIb</span> may be considered</span>
+  <span><span class="chip k3">III</span> not recommended / harm</span>
+  <span><span class="chip k0">none</span> no recommendation</span>
+  <b style="margin-left:8px">Level</b>
+  <span>A multiple RCTs or meta-analysis · B single RCT or large non-randomised · C consensus, small or retrospective studies</span>
+</div>

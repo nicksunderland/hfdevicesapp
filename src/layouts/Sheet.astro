@@ -1,0 +1,89 @@
+---
+import '../styles/sheet.css';
+import sources from '../../data/sources.json';
+
+const { title, showSpine = true } = Astro.props;
+
+const raw = import.meta.env.BASE_URL;
+const base = raw.endsWith('/') ? raw : raw + '/';
+
+const nav = [
+  { href: `${base}`,             label: 'Pharmacotherapy' },
+  { href: `${base}devices/`,     label: 'Devices' },
+  { href: `${base}comorbidity/`, label: 'Comorbidity' },
+  { href: `${base}hfref-only/`,  label: 'HFrEF only' },
+  { href: `${base}pipeline/`,    label: 'Beyond guidelines' },
+  { href: `${base}gaps/`,        label: 'Gaps' }
+];
+
+const current = Object.values(sources)
+  .filter(s => s.status === 'current')
+  .map(s => `${s.society} ${s.year}`)
+  .join(' · ');
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title} — HF guideline reference</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+<div class="sheet">
+
+  <div class="mast">
+    <h1>
+      <em>Guideline reference · {title}</em>
+      Heart failure therapy by ejection&nbsp;fraction
+    </h1>
+    <div class="meta">
+      Sources: {current}<br />
+      Class = strength of recommendation · Level = quality of evidence<br />
+      Decision support only — verify against the source document
+    </div>
+  </div>
+
+  <nav class="sheets">
+    {nav.map(item => {
+      const here = Astro.url.pathname.replace(/\/$/, '') === item.href.replace(/\/$/, '');
+      return <a href={item.href} aria-current={here ? 'page' : undefined}>{item.label}</a>;
+    })}
+  </nav>
+
+  {showSpine && (
+    <div class="spine">
+      <div class="spine-track">
+        <div class="band b1"><div class="nm">HFrEF</div><div class="rg">LVEF ≤ 40% · symptoms ± signs</div></div>
+        <div class="band b2"><div class="nm">HFmrEF</div><div class="rg">41–49%</div></div>
+        <div class="band b3"><div class="nm">HFpEF</div><div class="rg">≥ 50% · + objective structural/functional abnormality incl. raised NPs</div></div>
+      </div>
+      <div class="spine-axis"><span>0</span><span>41</span><span>50</span></div>
+      <p class="spine-note">
+        All three phenotypes require <b>symptoms ± signs</b> — an EF number alone is not heart failure.
+        Echo test–retest variability is roughly ±5–8 EF points, so a value near a boundary is a range, not a threshold.
+      </p>
+    </div>
+  )}
+
+  <slot />
+
+  <footer>
+    <b>Provenance</b>
+    <p class="prov">
+      Effect sizes shown with a dotted underline are taken from the primary publication; the guideline cites
+      the trial but does not quote the figure in its own text. Every recommendation carries the source
+      document and section it came from. Rows not verified against a current document in over 12 months are
+      flagged in amber.
+    </p>
+    <p class="prov">
+      Decision support only — not a substitute for the full guideline text or for clinical judgement in an
+      individual patient.
+    </p>
+  </footer>
+
+</div>
+</body>
+</html>

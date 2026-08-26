@@ -1,0 +1,72 @@
+---
+import sources from '../../data/sources.json';
+
+const { rec } = Astro.props;
+
+const CLASS_STYLE = { 'I': 'k1', 'IIa': 'k2a', 'IIb': 'k2b', 'III': 'k3' };
+const STALE_DAYS = 365;
+
+function chipClass(cls) {
+  return CLASS_STYLE[cls] || 'k0';
+}
+function chipLabel(rec) {
+  if (!rec.class) return 'no recommendation';
+  return rec.level ? `${rec.class} ${rec.level}` : rec.class;
+}
+function effectClass(effect) {
+  if (!effect) return '';
+  return /neutral|not significant|\bNS\b/i.test(effect) ? 'eff-flat' : 'eff-down';
+}
+function sourceLabel(src) {
+  if (!src?.doc) return null;
+  const s = sources[src.doc];
+  const name = s ? `${s.society} ${s.year}` : src.doc;
+  return src.section ? `${name} §${src.section}` : name;
+}
+function isStale(d) {
+  if (!d) return true;
+  return (Date.now() - new Date(d).getTime()) / 86400000 > STALE_DAYS;
+}
+
+// A recommendation block may carry alternatives — e.g. CRT stratified by QRS.
+const blocks = rec ? [rec, ...(rec.alternatives || [])] : [];
+---
+
+{!rec ? (
+  <span class="nil">—</span>
+) : (
+  <>
+    {blocks.map(b => (
+      <div>
+        <span class={`chip ${chipClass(b.class)}`}>{chipLabel(b)}</span>
+        {b.qualifier && <span class="qual">{b.qualifier}</span>}
+
+        {b.trials?.map(t => (
+          <>
+            <span class="trial">{t.name}{t.n ? ` · n=${t.n}` : ''}</span>
+            <span class="ep">
+              {t.endpoint}
+              {t.effect && (
+                <> <span class={`effect ${effectClass(t.effect)} ${t.quoted_in_guideline === false ? 'unquoted' : ''}`}>{t.effect}</span></>
+              )}
+              {t.absolute && <> · {t.absolute}</>}
+              {t.endpoint_met === false && <> · <span class="eff-flat">primary endpoint not met</span></>}
+            </span>
+          </>
+        ))}
+      </div>
+    ))}
+
+    {rec.quote && <span class="ep"><i>“{rec.quote}”</i></span>}
+    {rec.notes && <span class="ep">{rec.notes}</span>}
+    {rec.caveat && <span class="caveat">{rec.caveat}</span>}
+
+    {sourceLabel(rec.source) && (
+      <span class="src">
+        {sourceLabel(rec.source)}
+        {rec.verified && <> · verified <span class={isStale(rec.verified) ? 'stale' : ''}>{rec.verified}</span></>}
+        {!rec.verified && <> · <span class="stale">unverified</span></>}
+      </span>
+    )}
+  </>
+)}

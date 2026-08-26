@@ -1,0 +1,59 @@
+---
+const { dataset } = Astro.props;
+---
+<h2>
+  {dataset.title}
+  {dataset.subtitle && <span class="sub">{dataset.subtitle}</span>}
+</h2>
+
+{dataset.disclaimer && <p class="banner">{dataset.disclaimer}</p>}
+
+<div class="wrap">
+  <table>
+    <thead>
+      <tr>
+        <th class="th-therapy">Agent</th>
+        <th class="th-drug">Drug · dose</th>
+        <th style="width:14%">Target population</th>
+        <th style="width:29%">Evidence</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      {dataset.rows.map(row => (
+        <tr class={row.watch ? 'watch' : undefined}>
+          <td class="therapy">{row.therapy}</td>
+          <td class="drug">
+            {row.drugs?.map(d => (
+              <div>
+                <b>{d.name}</b>
+                {d.start && d.target && d.start !== d.target && <span> {d.start} → {d.target}</span>}
+                {(!d.start && d.target) && <span> {d.target}</span>}
+              </div>
+            ))}
+            {row.drug_note && <div class="note">{row.drug_note}</div>}
+          </td>
+          <td><span class="nil">{row.target_population}</span></td>
+          <td>
+            {row.trials?.map(t => (
+              <>
+                <span class="trial">{t.name}{t.n ? ` · n=${t.n}` : ''}</span>
+                <span class="ep">
+                  {t.endpoint}
+                  {t.effect && <> <span class="effect eff-down">{t.effect}</span></>}
+                  {t.absolute && <> · {t.absolute}</>}
+                </span>
+              </>
+            ))}
+            {row.notes && <span class="ep" style="margin-top:4px">{row.notes}</span>}
+          </td>
+          <td>
+            <span class="stage">{row.status}</span>
+            {row.status_detail && <span class="ep" style="margin-top:4px">{row.status_detail}</span>}
+            {row.verified && <span class="src">verified {row.verified}</span>}
+          </td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

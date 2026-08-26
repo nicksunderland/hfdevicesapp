@@ -1,0 +1,60 @@
+{
+  "id": "hf-hfref-only",
+  "title": "HFrEF-only agents",
+  "subtitle": "No HFmrEF or HFpEF recommendation exists for any of these",
+  "axis": "single",
+  "rows": [
+    {
+      "therapy": "Ivabradine",
+      "drugs": [{ "name": "Ivabradine", "start": "5 mg bd", "target": "7.5 mg bd" }],
+      "recommendations": {
+        "hfref": {
+          "class": "IIa", "level": "B",
+          "qualifier": "Sinus rhythm, heart rate ≥70 bpm, LVEF ≤35%",
+          "trials": [{ "name": "SHIFT", "endpoint": "CV death or HF hospitalisation", "effect": "-18%", "endpoint_met": true, "quoted_in_guideline": false }],
+          "source": { "doc": "esc-hf-2021", "section": "5.4.2" }, "verified": "2026-08-26"
+        }
+      }
+    },
+    {
+      "therapy": "Vericiguat",
+      "drugs": [{ "name": "Vericiguat", "start": "2.5 mg od", "target": "10 mg od" }],
+      "recommendations": {
+        "hfref": {
+          "class": "IIb", "level": "B",
+          "qualifier": "Recent worsening HF despite optimal medical therapy",
+          "trials": [{ "name": "VICTORIA", "endpoint": "CV death or HF hospitalisation", "effect": "-10%", "endpoint_met": true, "quoted_in_guideline": false }],
+          "source": { "doc": "esc-hf-2021", "section": "5.4.5" }, "verified": "2026-08-26"
+        }
+      }
+    },
+    {
+      "therapy": "Hydralazine / nitrate",
+      "drugs": [
+        { "name": "Hydralazine", "start": "37.5 mg tds", "target": "75 mg tds" },
+        { "name": "Isosorbide dinitrate", "start": "20 mg tds", "target": "40 mg tds" }
+      ],
+      "recommendations": {
+        "hfref": {
+          "class": "IIa", "level": "B",
+          "qualifier": "Self-identified Black patients, LVEF ≤35%",
+          "trials": [{ "name": "A-HeFT", "endpoint": "All-cause mortality", "effect": "-43%", "endpoint_met": true, "quoted_in_guideline": false }],
+          "source": { "doc": "esc-hf-2021", "section": "5.4.3" }, "verified": "2026-08-26"
+        }
+      }
+    },
+    {
+      "therapy": "Digoxin",
+      "drugs": [{ "name": "Digoxin", "start": "62.5 µg od", "target": "250 µg od" }],
+      "recommendations": {
+        "hfref": {
+          "class": "IIb", "level": "B",
+          "qualifier": "Sinus rhythm, symptomatic despite optimal medical therapy",
+          "trials": [{ "name": "DIG", "endpoint": "HF hospitalisation reduced; mortality neutral", "effect": "neutral for mortality", "endpoint_met": true, "quoted_in_guideline": false }],
+          "caveat": "In the HFmrEF stratum there was a trend to excess CV death; ESC states insufficient data to recommend its use.",
+          "source": { "doc": "esc-hf-2021", "section": "5.4.4" }, "verified": "2026-08-26"
+        }
+      }
+    }
+  ]
+}

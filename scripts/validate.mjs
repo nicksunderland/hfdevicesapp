@@ -1,0 +1,66 @@
+// Schema guard. Run with `npm run check` before every commit.
+// Catches the failure modes that matter: a recommendation with no source,
+// an unknown source key, an invalid class, a stale verification date.
+
+import { readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+
+const DATA = 'data';
+const sources = JSON.parse(readFileSync(join(DATA, 'sources.json'), 'utf8'));
+const VALID_CLASS = ['I', 'IIa', 'IIb', 'III', null];
+const VALID_LEVEL = ['A', 'B', 'C', null];
+const STALE_DAYS = 365;
+
+let errors = 0, warnings = 0;
+const err = m => { console.error(`  ERROR  ${m}`); errors++; };
+const warn = m => { console.warn(`  warn   ${m}`); warnings++; };
+
+function checkRec(file, therapy, key, rec, parent = null) {
+  if (!rec) return;
+  const where = `${file} › ${therapy} › ${key}`;
+
+  // Alternatives (e.g. CRT stratified by QRS) inherit the parent's provenance
+  // unless they override it. Duplicating the field would mean two places to update.
+  if (parent) {
+    rec.source ??= parent.source;
+    rec.verified ??= parent.verified;
+  }
+
+  if (!VALID_CLASS.includes(rec.class ?? null)) err(`${where}: invalid class "${rec.class}"`);
+  if (!VALID_LEVEL.includes(rec.level ?? null)) err(`${where}: invalid level "${rec.level}"`);
+  if (rec.class && !rec.level) err(`${where}: class "${rec.class}" with no level`);
+
+  if (!rec.source?.doc) err(`${where}: no source.doc`);
+  else if (!sources[rec.source.doc]) err(`${where}: unknown source "${rec.source.doc}"`);
+  if (rec.source?.doc && !rec.source.section) err(`${where}: no source.section`);
+
+  for (const t of rec.trials || []) {
+    if (t.quoted_in_guideline === undefined)
+      err(`${where}: trial "${t.name}" missing quoted_in_guideline`);
+    if (t.quoted_in_guideline === null)
+      warn(`${where}: trial "${t.name}" provenance unresolved`);
+  }
+
+  if (rec.quote && rec.quote.split(/\s+/).length >= 15)
+    err(`${where}: quote is ${rec.quote.split(/\s+/).length} words — keep under 15`);
+
+  if (!rec.verified) warn(`${where}: never verified`);
+  else if ((Date.now() - new Date(rec.verified)) / 86400000 > STALE_DAYS)
+    warn(`${where}: last verified ${rec.verified}`);
+
+  for (const alt of rec.alternatives || []) checkRec(file, therapy, `${key}/alt`, alt, rec);
+}
+
+for (const file of readdirSync(DATA).filter(f => f.endsWith('.json'))) {
+  if (file === 'sources.json' || file === 'gaps.json') continue;
+  const ds = JSON.parse(readFileSync(join(DATA, file), 'utf8'));
+  if (!ds.rows) continue;
+  for (const row of ds.rows) {
+    if (!row.recommendations) continue;          // pipeline rows carry no class
+    for (const [key, rec] of Object.entries(row.recommendations))
+      checkRec(file, row.therapy, key, rec);
+  }
+}
+
+console.log(`\n${errors} error(s), ${warnings} warning(s)`);
+process.exit(errors ? 1 : 0);

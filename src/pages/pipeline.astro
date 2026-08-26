@@ -1,0 +1,8 @@
+---
+import Sheet from '../layouts/Sheet.astro';
+import PipelineTable from '../components/PipelineTable.astro';
+import data from '../../data/hf-pipeline.json';
+---
+<Sheet title="Beyond guidelines" currentPath="/pipeline/" showSpine={false}>
+  <PipelineTable dataset={data} />
+</Sheet>

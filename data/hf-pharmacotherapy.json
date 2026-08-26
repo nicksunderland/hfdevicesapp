@@ -1,0 +1,202 @@
+{
+  "id": "hf-pharmacotherapy",
+  "title": "Core pharmacotherapy",
+  "subtitle": "Class / Level · trial · endpoint and direction",
+  "axis": "ef",
+  "rows": [
+    {
+      "therapy": "SGLT2 inhibitor",
+      "therapy_note": "Regardless of diabetes status",
+      "drugs": [
+        { "name": "Dapagliflozin", "start": "10 mg od", "target": "10 mg od" },
+        { "name": "Empagliflozin", "start": "10 mg od", "target": "10 mg od" }
+      ],
+      "drug_note": "No titration",
+      "recommendations": {
+        "hfref": {
+          "class": "I", "level": "A",
+          "trials": [
+            { "name": "DAPA-HF", "endpoint": "CV death or worsening HF", "effect": "-26%", "endpoint_met": true, "quoted_in_guideline": true },
+            { "name": "EMPEROR-Reduced", "endpoint": "CV death or HF hospitalisation", "effect": "-25%", "endpoint_met": true, "quoted_in_guideline": true }
+          ],
+          "source": { "doc": "esc-hf-2021", "section": "5.3.5" },
+          "verified": "2026-08-26"
+        },
+        "hfmref": {
+          "class": "I", "level": "A",
+          "trials": [
+            { "name": "EMPEROR-Preserved + DELIVER", "endpoint": "CV death or first HF hospitalisation (meta-analysis)", "effect": "-20% (HR 0.80, 0.73-0.87)", "endpoint_met": true, "quoted_in_guideline": true },
+            { "name": "EMPEROR-Preserved + DELIVER", "endpoint": "HF hospitalisation", "effect": "-26% (HR 0.74, 0.67-0.83)", "endpoint_met": true, "quoted_in_guideline": true }
+          ],
+          "caveat": "CV death not significantly reduced (HR 0.88, 0.77-1.00, P=.052). Benefit is driven by hospitalisation.",
+          "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 1" },
+          "verified": "2026-08-26"
+        },
+        "hfpef": {
+          "class": "I", "level": "A",
+          "trials": [
+            { "name": "EMPEROR-Preserved", "endpoint": "CV death or HF hospitalisation", "effect": "HR 0.79 (0.69-0.90)", "endpoint_met": true, "quoted_in_guideline": true },
+            { "name": "DELIVER", "endpoint": "CV death or worsening HF", "effect": "HR 0.82 (0.73-0.92)", "endpoint_met": true, "quoted_in_guideline": true }
+          ],
+          "caveat": "Same limitation as HFmrEF — no reduction in CV death.",
+          "source": { "doc": "esc-hf-2023-update", "section": "Recommendation Table 2" },
+          "verified": "2026-08-26"
+        }
+      }
+    },
+    {
+      "therapy": "ARNI",
+      "drugs": [{ "name": "Sacubitril/valsartan", "start": "49/51 mg bd", "target": "97/103 mg bd" }],
+      "drug_note": "36 h ACE-I washout",
+      "recommendations": {
+        "hfref": {
+          "class": "I", "level": "B",
+          "trials": [{ "name": "PARADIGM-HF", "endpoint": "HF hospitalisation, CV death and all-cause death", "effect": "superior to enalapril", "endpoint_met": true, "quoted_in_guideline": false }],
+          "notes": "Enrolled LVEF ≤40%, changed to ≤35% during the study.",
+          "source": { "doc": "esc-hf-2021", "section": "5.3.4" },
+          "verified": "2026-08-26"
+        },
+        "hfmref": {
+          "class": "IIb", "level": "C",
+          "trials": [{ "name": "PARAGON-HF", "endpoint": "CV death and total HF hospitalisation, below median EF 57%", "effect": "-22%", "endpoint_met": false, "quoted_in_guideline": true }],
+          "caveat": "Trial missed its primary endpoint overall; a significant EF-by-treatment interaction was observed. Enrolled EF ≥45%.",
+          "source": { "doc": "esc-hf-2021", "section": "7.3.5" },
+          "verified": "2026-08-26"
+        },
+        "hfpef": {
+          "class": null, "level": null,
+          "notes": "PARAGON-HF neutral overall; no recommendation made.",
+          "source": { "doc": "esc-hf-2021", "section": "8.4" },
+          "verified": "2026-08-26"
+        }
+      }
+    },
+    {
+      "therapy": "ACE inhibitor",
+      "drugs": [
+        { "name": "Ramipril", "start": "2.5 mg bd", "target": "5 mg bd" },
+        { "name": "Enalapril", "start": "2.5 mg bd", "target": "10-20 mg bd" },
+        { "name": "Lisinopril", "start": "2.5-5 mg od", "target": "20-35 mg od" },
+        { "name": "Captopril", "start": "6.25 mg tds", "target": "50 mg tds" }
+      ],
+      "recommendations": {
+        "hfref": {
+          "class": "I", "level": "A",
+          "trials": [{ "name": "CONSENSUS / SOLVD-Treatment", "endpoint": "Mortality and morbidity", "effect": "reduced", "endpoint_met": true, "quoted_in_guideline": false }],
+          "notes": "First drug class shown to reduce mortality in HFrEF.",
+          "source": { "doc": "esc-hf-2021", "section": "5.3.1" },
+          "verified": "2026-08-26"
+        },
+        "hfmref": {
+          "class": "IIb", "level": "C",
+          "trials": [{ "name": "PEP-CHF", "endpoint": "not reported by LVEF", "effect": null, "endpoint_met": false, "quoted_in_guideline": false }],
+          "caveat": "No HFmrEF-specific trial exists. PEP-CHF included LVEF >40% but did not report outcomes by LVEF.",
+          "source": { "doc": "esc-hf-2021", "section": "7.3.1" },
+          "verified": "2026-08-26"
+        },
+        "hfpef": { "class": null, "level": null, "source": { "doc": "esc-hf-2021", "section": "8.4" }, "verified": "2026-08-26" }
+      }
+    },
+    {
+      "therapy": "ARB",
+      "therapy_note": "If ACE-I / ARNI intolerant",
+      "drugs": [
+        { "name": "Candesartan", "start": "4 mg od", "target": "32 mg od" },
+        { "name": "Valsartan", "start": "40 mg bd", "target": "160 mg bd" },
+        { "name": "Losartan", "start": "50 mg od", "target": "150 mg od" }
+      ],
+      "recommendations": {
+        "hfref": {
+          "class": "I", "level": "B",
+          "trials": [{ "name": "CHARM-Alternative / Val-HeFT", "endpoint": "HF hospitalisation and CV death", "effect": "reduced", "endpoint_met": true, "quoted_in_guideline": false }],
+          "source": { "doc": "esc-hf-2021", "section": "5.4.1" },
+          "verified": "2026-08-26"
+        },
+        "hfmref": {
+          "class": "IIb", "level": "C",
+          "trials": [{ "name": "CHARM-Preserved", "endpoint": "Patients hospitalised for HF, HFmrEF stratum", "effect": "reduced", "endpoint_met": false, "quoted_in_guideline": false }],
+          "caveat": "Trial missed its primary endpoint; the HFmrEF finding is from a retrospective analysis.",
+          "source": { "doc": "esc-hf-2021", "section": "7.3.2" },
+          "verified": "2026-08-26"
+        },
+        "hfpef": { "class": null, "level": null, "source": { "doc": "esc-hf-2021", "section": "8.4" }, "verified": "2026-08-26" }
+      }
+    },
+    {
+      "therapy": "Beta-blocker",
+      "drugs": [
+        { "name": "Bisoprolol", "start": "1.25 mg od", "target": "10 mg od" },
+        { "name": "Carvedilol", "start": "3.125 mg bd", "target": "25 mg bd" },
+        { "name": "Metoprolol succinate", "start": "12.5-25 mg od", "target": "200 mg od" },
+        { "name": "Nebivolol", "start": "1.25 mg od", "target": "10 mg od" }
+      ],
+      "drug_note": "Initiate when clinically stable and euvolaemic",
+      "recommendations": {
+        "hfref": {
+          "class": "I", "level": "A",
+          "trials": [{ "name": "CIBIS-II / MERIT-HF / COPERNICUS", "endpoint": "All-cause mortality", "effect": "-34%", "endpoint_met": true, "quoted_in_guideline": false }],
+          "caveat": "IPD meta-analysis showed no benefit on admissions or mortality in the AF subgroup; ESC did not make a separate recommendation by rhythm.",
+          "source": { "doc": "esc-hf-2021", "section": "5.3.2" },
+          "verified": "2026-08-26"
+        },
+        "hfmref": {
+          "class": "IIb", "level": "C",
+          "trials": [
+            { "name": "BB-meta-HF (IPD)", "endpoint": "CV and all-cause mortality, sinus rhythm only", "effect": "similar to HFrEF", "endpoint_met": null, "quoted_in_guideline": false },
+            { "name": "SENIORS", "endpoint": "All-cause mortality or CV hospitalisation", "effect": "no LVEF-by-treatment interaction", "endpoint_met": true, "quoted_in_guideline": false }
+          ],
+          "notes": "35% of SENIORS patients had LVEF 35-50%. Many HFmrEF patients have another indication (AF, angina).",
+          "source": { "doc": "esc-hf-2021", "section": "7.3.3" },
+          "verified": "2026-08-26"
+        },
+        "hfpef": { "class": null, "level": null, "source": { "doc": "esc-hf-2021", "section": "8.4" }, "verified": "2026-08-26" }
+      }
+    },
+    {
+      "therapy": "MRA",
+      "therapy_note": "Steroidal",
+      "drugs": [
+        { "name": "Spironolactone", "start": "25 mg od", "target": "50 mg od" },
+        { "name": "Eplerenone", "start": "25 mg od", "target": "50 mg od" }
+      ],
+      "drug_note": "Caution if K+ >5.0 mmol/L or impaired renal function",
+      "recommendations": {
+        "hfref": {
+          "class": "I", "level": "A",
+          "trials": [
+            { "name": "RALES", "endpoint": "All-cause mortality", "effect": "-30%", "endpoint_met": true, "quoted_in_guideline": false },
+            { "name": "EMPHASIS-HF", "endpoint": "CV death or HF hospitalisation", "effect": "-37%", "endpoint_met": true, "quoted_in_guideline": false }
+          ],
+          "source": { "doc": "esc-hf-2021", "section": "5.3.3" },
+          "verified": "2026-08-26"
+        },
+        "hfmref": {
+          "class": "IIb", "level": "C",
+          "trials": [{ "name": "TOPCAT", "endpoint": "HF hospitalisation where LVEF <55%", "effect": "reduced", "endpoint_met": false, "quoted_in_guideline": false }],
+          "caveat": "Retrospective analysis of patients enrolled with LVEF ≥45%. Trend for CV but not all-cause mortality.",
+          "source": { "doc": "esc-hf-2021", "section": "7.3.4" },
+          "verified": "2026-08-26"
+        },
+        "hfpef": {
+          "class": null, "level": null,
+          "notes": "TOPCAT neutral overall; no recommendation.",
+          "source": { "doc": "esc-hf-2021", "section": "8.4" },
+          "verified": "2026-08-26"
+        }
+      }
+    },
+    {
+      "therapy": "Loop diuretic",
+      "therapy_note": "Symptom control only",
+      "drugs": [
+        { "name": "Furosemide" }, { "name": "Bumetanide" }, { "name": "Torasemide" }
+      ],
+      "drug_note": "Lowest effective dose",
+      "recommendations": {
+        "hfref": { "class": "I", "level": "C", "notes": "Congestion — to relieve symptoms and signs. No mortality claim at any EF.", "source": { "doc": "esc-hf-2021", "section": "5.2" }, "verified": "2026-08-26" },
+        "hfmref": { "class": "I", "level": "C", "notes": "Same indication and same limitation.", "source": { "doc": "esc-hf-2021", "section": "7.3" }, "verified": "2026-08-26" },
+        "hfpef": { "class": "I", "level": "C", "notes": "Same indication and same limitation.", "source": { "doc": "esc-hf-2021", "section": "8.4" }, "verified": "2026-08-26" }
+      }
+    }
+  ]
+}

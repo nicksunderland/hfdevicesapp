@@ -1,0 +1,38 @@
+{
+  "esc-hf-2021": {
+    "title": "2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure",
+    "society": "ESC",
+    "year": 2021,
+    "file": "guidelines/esc-hf-2021.pdf",
+    "status": "current",
+    "partially_superseded_by": ["esc-hf-2023-update"]
+  },
+  "esc-hf-2023-update": {
+    "title": "2023 Focused Update of the 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure",
+    "society": "ESC",
+    "year": 2023,
+    "file": "guidelines/esc-hf-2023-update.pdf",
+    "status": "current"
+  },
+  "esc-pacing-2021": {
+    "title": "2021 ESC Guidelines on cardiac pacing and cardiac resynchronization therapy",
+    "society": "ESC",
+    "year": 2021,
+    "file": "guidelines/esc-pacing-2021.pdf",
+    "status": "current"
+  },
+  "esc-va-2022": {
+    "title": "2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death",
+    "society": "ESC",
+    "year": 2022,
+    "file": "guidelines/esc-va-2022.pdf",
+    "status": "current"
+  },
+  "esc-cm-2023": {
+    "title": "2023 ESC Guidelines for the management of cardiomyopathies",
+    "society": "ESC",
+    "year": 2023,
+    "file": "guidelines/esc-cm-2023.pdf",
+    "status": "current"
+  }
+}

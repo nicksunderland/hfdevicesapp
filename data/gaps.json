@@ -1,0 +1,36 @@
+{
+  "id": "gaps",
+  "title": "Where the guidelines are silent",
+  "entries": [
+    {
+      "heading": "The HFmrEF block is one Class I and five Class IIb",
+      "body": "Only the SGLT2 inhibitor clears Class I. Everything else derives from post hoc or subgroup analysis of trials that were statistically neutral overall. ESC gives no internal ranking among ACE-I, ARB, ARNI, beta-blocker and MRA — the choice between them is discretionary, not evidence-ordered.",
+      "source": { "doc": "esc-hf-2021", "section": "7.3" }
+    },
+    {
+      "heading": "No prospective RCT has enrolled HFmrEF exclusively",
+      "body": "And none is likely to. Dedicated CRT trials in this band were abandoned for poor recruitment, and equipoise for withholding a beta-blocker at EF 46% is hard to defend. Level C reflects trial design, not effect size.",
+      "source": { "doc": "esc-hf-2021", "section": "7.3.7" }
+    },
+    {
+      "heading": "Most HFmrEF patients are on an ACE-I and beta-blocker for a different reason",
+      "body": "ESC §7.3.1 notes that many will also have CAD, hypertension, or post-MI LV systolic dysfunction and will therefore already be on an ACE-I. §7.3.3 adds AF or angina as beta-blocker indications. Since 50–60% of HFmrEF is ischaemic, those drugs usually arrive by a Class I comorbidity route. The inversion worth correcting in clinic: the IIb agents are present, the Class I SGLT2 inhibitor is missing.",
+      "source": { "doc": "esc-hf-2021", "section": "7.3.1, 7.3.3" }
+    },
+    {
+      "heading": "Recovered EF is not the same disease",
+      "body": "A patient at EF 46% who was previously 28% is a treatment responder, not a de-novo HFmrEF patient. ESC notes HFmrEF may include patients whose LVEF has improved from ≤40% or declined from ≥50%. Continue therapy — for the original indication.",
+      "source": { "doc": "esc-hf-2021", "section": "7.2" }
+    },
+    {
+      "heading": "Pacing-induced cardiomyopathy has a research definition, not a guideline trigger",
+      "body": "A ≥10-point EF drop with EF <50% and high RV pacing burden is a literature construct. It is not a codified society indication for CRT upgrade, and the HFmrEF band sits exactly in the resulting gap.",
+      "source": { "doc": "esc-pacing-2021", "section": "—" }
+    },
+    {
+      "heading": "Finerenone is licensed for this population and absent from ESC",
+      "body": "FINEARTS-HF is the first dedicated positive MRA trial in EF ≥40%, and worked on a background of SGLT2 inhibition. Watch the next ESC update before finalising any local protocol.",
+      "source": null
+    }
+  ]
+}

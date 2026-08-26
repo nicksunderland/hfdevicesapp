@@ -1,0 +1,8 @@
+---
+import Sheet from '../layouts/Sheet.astro';
+import RecommendationTable from '../components/RecommendationTable.astro';
+import data from '../../data/hf-devices.json';
+---
+<Sheet title="Devices" currentPath="/devices/">
+  <RecommendationTable dataset={data} />
+</Sheet>
