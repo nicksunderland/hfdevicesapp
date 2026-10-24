@@ -1,0 +1,8 @@
+---
+import Sheet from '../layouts/Sheet.astro';
+import TrialsTable from '../components/TrialsTable.astro';
+import data from '../../data/hf-trials.json';
+---
+<Sheet title="Key trials" currentPath="/trials/" showSpine={false}>
+  <TrialsTable dataset={data} />
+</Sheet>

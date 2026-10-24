@@ -1,0 +1,8 @@
+---
+import Sheet from '../layouts/Sheet.astro';
+import RecommendationTable from '../components/RecommendationTable.astro';
+import data from '../../data/hf-prevention.json';
+---
+<Sheet title="Prevention · Stage A/B" currentPath="/prevention/" showSpine={false}>
+  <RecommendationTable dataset={data} />
+</Sheet>

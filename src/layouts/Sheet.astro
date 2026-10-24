@@ -8,9 +8,11 @@ const base = raw.endsWith('/') ? raw : raw + '/';
 
 const nav = [
   { href: `${base}`,             label: 'Pharmacotherapy' },
+  { href: `${base}prevention/`,  label: 'Prevention · Stage A/B' },
   { href: `${base}devices/`,     label: 'Devices' },
   { href: `${base}comorbidity/`, label: 'Comorbidity' },
   { href: `${base}cardiorenal/`, label: 'Cardio-Renal-Metabolic' },
+  { href: `${base}trials/`,      label: 'Key trials' },
   { href: `${base}pipeline/`,    label: 'Beyond guidelines' },
   { href: `${base}gaps/`,        label: 'Gaps' },
   { href: `${base}driving/`,     label: 'Driving' },
@@ -38,11 +40,11 @@ const nav = [
     </h1>
     <div class="meta">
       Class = strength of recommendation<br />
-      Level = quality of evidence
+      Level = quality of evidence (ESC 2026: A · B1 · B2 · C)
     </div>
   </div>
 
-  <nav class="sheets">
+  <nav class="sheets" aria-label="Sections">
     {nav.map(item => {
       const here = Astro.url.pathname.replace(/\/$/, '') === item.href.replace(/\/$/, '');
       return <a href={item.href} aria-current={here ? 'page' : undefined}>{item.label}</a>;
@@ -52,19 +54,24 @@ const nav = [
   {showSpine && (
     <div class="spine">
       <div class="spine-track">
-        <div class="band b1"><div class="nm">HFrEF</div><div class="rg">LVEF ≤ 40% · symptoms ± signs</div></div>
-        <div class="band b2"><div class="nm">HFmrEF</div><div class="rg">41–49%</div></div>
-        <div class="band b3"><div class="nm">HFpEF</div><div class="rg">≥ 50% · + objective structural/functional abnormality incl. raised NPs</div></div>
+        <div class="band b1"><div class="nm">HFrEF</div><div class="rg">LVEF &lt; 50% · symptoms and/or signs</div></div>
+        <div class="band b3"><div class="nm">HFpEF</div><div class="rg">LVEF ≥ 50% · + objective structural/functional abnormality, supported by raised NPs</div></div>
       </div>
-      <div class="spine-axis"><span>0</span><span>41</span><span>50</span></div>
+      <div class="spine-axis"><span>0</span><span>50</span></div>
       <p class="spine-note">
-        All three phenotypes require <b>symptoms ± signs</b> — an EF number alone is not heart failure.
+        ESC 2026 removed HFmrEF: LVEF 41–49% is now HFrEF. Individual recommendations still carry their own
+        LVEF threshold (≤35%, ≤40%, &lt;45%) — read the tag on each cell, not just the column.
+        Both phenotypes require <b>symptoms and/or signs</b>; an asymptomatic reduced EF is stage B (pre-HF) — see Prevention.
         Echo test–retest variability is roughly ±5–8 EF points, so a value near a boundary is a range, not a threshold.
       </p>
     </div>
   )}
 
   <slot />
+  <script>
+    // On narrow screens the nav is a single scrollable row; bring the current section into view.
+    document.querySelector('nav.sheets [aria-current="page"]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
+  </script>
 
   <footer>
     <b>Provenance</b>

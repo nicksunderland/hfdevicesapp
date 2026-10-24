@@ -35,8 +35,8 @@ function sourceLabel(src) {
             {row.device_note && <small>{row.device_note}</small>}
             {sourceLabel(row.source) && <span class="src">{sourceLabel(row.source)}</span>}
           </td>
-          {[row.group1, row.group2].map(g => (
-            <td class="ef">
+          {[[row.group1, 'Group 1 · car / motorcycle'], [row.group2, 'Group 2 · bus / lorry']].map(([g, label]) => (
+            <td class="ef" data-label={label}>
               <span class="ep">{g.restriction}</span>
               {g.notify && <span class="ep">{g.notify}</span>}
               {g.resume && <span class="ep">{g.resume}</span>}

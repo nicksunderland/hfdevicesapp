@@ -1,0 +1,6172 @@
+{
+  "id": "hf-trials",
+  "title": "Key trials",
+  "categories": [
+    "RAS inhibition",
+    "Beta-blockers",
+    "MRAs",
+    "SGLT2 inhibitors",
+    "Other HFrEF drugs",
+    "HFpEF / LVEF >40% drugs",
+    "Obesity in HFpEF",
+    "Stage B / post-MI",
+    "ICD",
+    "CRT",
+    "Iron deficiency",
+    "Atrial fibrillation",
+    "Secondary MR",
+    "Care pathways"
+  ],
+  "subtitle": "PICO(R), baseline characteristics and achieved doses as reported in the primary publication",
+  "trials": [
+    {
+      "id": "consensus",
+      "name": "CONSENSUS",
+      "year": 1987,
+      "category": "RAS inhibition",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJM198706043162301",
+      "pmid": "2883575",
+      "title": "Effects of Enalapril on Mortality in Severe Congestive Heart Failure",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 253,
+      "follow_up": "mean 188 days",
+      "population": "NYHA IV (severe) HF on conventional therapy",
+      "intervention": "Enalapril 2.5–40 mg/day",
+      "control": "Placebo",
+      "primary_outcome": "Mortality at 6 months",
+      "result": "26% vs 44%; −40%, P=0.002",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Mortality at 1 year −31% (P=0.001); reduction confined to progressive-HF deaths, no effect on sudden death",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 276
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "1987-consensus-group-nejm.pdf",
+      "arms": {
+        "intervention": "Enalapril (n=127)",
+        "control": "Placebo (n=126)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean)",
+          "intervention": "71",
+          "control": "70"
+        },
+        {
+          "label": "Female, %",
+          "intervention": "30",
+          "control": "29"
+        },
+        {
+          "label": "NYHA",
+          "intervention": "IV (entry criterion)",
+          "control": "IV (entry criterion)"
+        },
+        {
+          "label": "LVEF",
+          "intervention": "not measured (entry by NYHA IV and radiological heart size)",
+          "control": "not measured"
+        },
+        {
+          "label": "Heart size, ml/m² (mean)",
+          "intervention": "875",
+          "control": "853"
+        },
+        {
+          "label": "Coronary artery disease, %",
+          "intervention": "72",
+          "control": "74"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "24",
+          "control": "21"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "53",
+          "control": "47"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "24",
+          "control": "19"
+        },
+        {
+          "label": "Serum creatinine, µmol/L (mean)",
+          "intervention": "132",
+          "control": "124"
+        },
+        {
+          "label": "SBP, mmHg (mean)",
+          "intervention": "118",
+          "control": "121"
+        },
+        {
+          "label": "Digitalis, %",
+          "intervention": "92",
+          "control": "94"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "4",
+          "control": "2"
+        },
+        {
+          "label": "Furosemide, % (mean dose)",
+          "intervention": "98 (210 mg)",
+          "control": "98 (200 mg)"
+        },
+        {
+          "label": "Spironolactone, % (mean dose)",
+          "intervention": "50 (80 mg)",
+          "control": "55 (80 mg)"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Final mean dose",
+          "value": "enalapril 18.4 mg; matching placebo 27.3 mg"
+        }
+      ],
+      "table_source": "NEJM 1987;316:1429 — Table 1 (placebo column printed first; scanned PDF, read from page image); Results"
+    },
+    {
+      "id": "solvd-t",
+      "name": "SOLVD-Treatment",
+      "year": 1991,
+      "category": "RAS inhibition",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJM199108013250501",
+      "pmid": "2057034",
+      "title": "Effect of Enalapril on Survival in Patients with Reduced Left Ventricular Ejection Fractions and Congestive Heart Failure",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 2569,
+      "follow_up": "mean 41.4 months",
+      "population": "Chronic HF, LVEF ≤35%; ~90% NYHA II–III",
+      "intervention": "Enalapril 2.5–20 mg/day",
+      "control": "Placebo",
+      "primary_outcome": "All-cause mortality",
+      "result": "35.2% vs 39.7%; risk reduction 16% (95% CI 5–26), P=0.0036",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Death or HF hospitalisation: risk reduction 26% (18–34), P<0.0001",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 275
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "1991-solvd-t-investigators-nejm.pdf",
+      "arms": {
+        "intervention": "Enalapril (n=1285)",
+        "control": "Placebo (n=1284)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean)",
+          "intervention": "60.7",
+          "control": "61.0"
+        },
+        {
+          "label": "Male, %",
+          "intervention": "80.9",
+          "control": "79.8"
+        },
+        {
+          "label": "White / Black, %",
+          "intervention": "79.2 / 16.2",
+          "control": "81.1 / 14.5"
+        },
+        {
+          "label": "LVEF, % (mean)",
+          "intervention": "24.8",
+          "control": "24.9"
+        },
+        {
+          "label": "NYHA I / II / III / IV, %",
+          "intervention": "11.4 / 56.8 / 30.1 / 1.5",
+          "control": "10.5 / 56.6 / 30.7 / 1.9"
+        },
+        {
+          "label": "Ischaemic heart disease, %",
+          "intervention": "70.2",
+          "control": "72.1"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "24.9",
+          "control": "26.7"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "11.5",
+          "control": "7.9"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "42.8",
+          "control": "41.5"
+        },
+        {
+          "label": "Serum creatinine, mg/dl (mean)",
+          "intervention": "1.2",
+          "control": "1.2"
+        },
+        {
+          "label": "SBP, mmHg (mean)",
+          "intervention": "125.3",
+          "control": "124.5"
+        },
+        {
+          "label": "Digitalis, %",
+          "intervention": "65.7",
+          "control": "68.2"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "85.6",
+          "control": "85.3"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "8.3",
+          "control": "7.0"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Final mean daily dose, all randomised",
+          "value": "enalapril 11.2 mg; placebo 10.6 mg"
+        },
+        {
+          "label": "Mean daily prescribed dose, patients taking study drug",
+          "value": "enalapril 16.6 mg; placebo 18 mg"
+        }
+      ],
+      "table_source": "NEJM 1991;325:293 — Table 1 (placebo column printed first; scanned PDF, read from page image); Results"
+    },
+    {
+      "id": "val-heft",
+      "name": "Val-HeFT",
+      "year": 2001,
+      "category": "RAS inhibition",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJMoa010713",
+      "pmid": "11759645",
+      "title": "A Randomized Trial of the Angiotensin-Receptor Blocker Valsartan in Chronic Heart Failure",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 5010,
+      "follow_up": "—",
+      "population": "NYHA II–IV HF on usual therapy (most on ACE-I)",
+      "intervention": "Valsartan 160 mg bd",
+      "control": "Placebo",
+      "primary_outcome": "Co-primary: (1) all-cause mortality; (2) mortality + morbidity",
+      "result": "Mortality: similar. Combined: RR 0.87 (97.5% CI 0.77–0.97), P=0.009",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "notes": "Only one of two co-primary endpoints met. Post hoc: adverse signal with ACE-I + beta-blocker + valsartan.",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 286
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2001-val-heft-cohn-nejm.pdf",
+      "arms": {
+        "intervention": "Valsartan (n=2511)",
+        "control": "Placebo (n=2499)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "62.4±11.1",
+          "control": "63.0±11.0"
+        },
+        {
+          "label": "Male, %",
+          "intervention": "79.9",
+          "control": "80.0"
+        },
+        {
+          "label": "White / Black / Other, %",
+          "intervention": "89.8 / 7.2 / 2.9",
+          "control": "90.9 / 6.5 / 2.6"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "26.6±7.3",
+          "control": "26.9±7.0"
+        },
+        {
+          "label": "NYHA II / III / IV, %",
+          "intervention": "62.1 / 36.1 / 1.7",
+          "control": "61.4 / 36.3 / 2.2"
+        },
+        {
+          "label": "Coronary heart disease as cause, %",
+          "intervention": "57.6",
+          "control": "56.8"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "25.9",
+          "control": "25.1"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "12.0",
+          "control": "12.2"
+        },
+        {
+          "label": "SBP, mmHg (mean±SD)",
+          "intervention": "123.0±18.4",
+          "control": "124.0±18.6"
+        },
+        {
+          "label": "ACE inhibitor, %",
+          "intervention": "92.6",
+          "control": "92.8"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "34.5",
+          "control": "35.3"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "85.8",
+          "control": "85.2"
+        },
+        {
+          "label": "Digoxin, %",
+          "intervention": "67.1",
+          "control": "67.6"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Valsartan target dose reached",
+          "value": "84% (mean dose 254 mg/day); placebo 93% (mean equivalent 283 mg)"
+        },
+        {
+          "label": "Background ACE inhibitor, average daily dose",
+          "value": "enalapril 17 mg, lisinopril 19 mg, captopril 80 mg, ramipril 6 mg, quinapril 23 mg"
+        }
+      ],
+      "table_source": "NEJM 2001;345:1667 — Table 1; Results"
+    },
+    {
+      "id": "charm-alt",
+      "name": "CHARM-Alternative",
+      "year": 2003,
+      "category": "RAS inhibition",
+      "phenotype": "HFrEF",
+      "doi": "10.1016/S0140-6736(03)14284-5",
+      "pmid": "13678870",
+      "title": "Effects of candesartan in patients with chronic heart failure and reduced left-ventricular systolic function intolerant to angiotensin-converting-enzyme inhibitors: the CHARM-Alternative trial",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 2028,
+      "follow_up": "median 33.7 months",
+      "population": "Symptomatic HF, LVEF ≤40%, not on ACE-I because of prior intolerance",
+      "intervention": "Candesartan, target 32 mg od",
+      "control": "Placebo",
+      "primary_outcome": "CV death or HF admission",
+      "result": "HR 0.77 (0.67–0.89), P=0.0004 (adjusted 0.70)",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Intolerance was cough in 72%, hypotension 13%, renal dysfunction 12%",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 284
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2003-charm-alt-granger-lancet.pdf",
+      "arms": {
+        "intervention": "Candesartan (n=1013)",
+        "control": "Placebo (n=1015)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean, SD)",
+          "intervention": "66.3 (11.0)",
+          "control": "66.8 (10.5)"
+        },
+        {
+          "label": "Women, n (%)",
+          "intervention": "322 (31.8)",
+          "control": "324 (31.9)"
+        },
+        {
+          "label": "European / Black / Other, %",
+          "intervention": "88.4 / 2.8 / 8.8",
+          "control": "88.8 / 4.4 / 6.8"
+        },
+        {
+          "label": "LVEF, % (mean, SD)",
+          "intervention": "29.8 (7.6)",
+          "control": "30.0 (7.2)"
+        },
+        {
+          "label": "NYHA II / III / IV, %",
+          "intervention": "48.1 / 48.4 / 3.6",
+          "control": "47.2 / 49.2 / 3.6"
+        },
+        {
+          "label": "Ischaemic cause, %",
+          "intervention": "69.7",
+          "control": "66.9"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "27.4",
+          "control": "26.6"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "25.1",
+          "control": "25.7"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "49.4",
+          "control": "50.7"
+        },
+        {
+          "label": "SBP, mmHg (mean, SD)",
+          "intervention": "129.9 (19.0)",
+          "control": "130.3 (18.5)"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "54.6",
+          "control": "54.5"
+        },
+        {
+          "label": "Spironolactone, %",
+          "intervention": "24.7",
+          "control": "23.0"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "85.3",
+          "control": "85.6"
+        },
+        {
+          "label": "Digoxin/digitalis, %",
+          "intervention": "44.9",
+          "control": "46.2"
+        },
+        {
+          "label": "ICD, %",
+          "intervention": "3.9",
+          "control": "2.8"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Mean daily dose at 6 months (patients on study drug)",
+          "value": "candesartan 23 mg; placebo 27 mg"
+        },
+        {
+          "label": "At target 32 mg at 6 months (patients on study drug)",
+          "value": "59% candesartan vs 73% placebo"
+        }
+      ],
+      "table_source": "Lancet 2003;362:772 — Table 1; Results"
+    },
+    {
+      "id": "heaal",
+      "name": "HEAAL",
+      "year": 2009,
+      "category": "RAS inhibition",
+      "phenotype": "HFrEF",
+      "doi": "10.1016/S0140-6736(09)61913-9",
+      "pmid": "19922995",
+      "title": "Effects of high-dose versus low-dose losartan on clinical outcomes in patients with heart failure (HEAAL study): a randomised, double-blind trial",
+      "design": "RCT, double-blind, dose comparison",
+      "n": 3846,
+      "follow_up": "median 4.7 years",
+      "population": "NYHA II–IV, LVEF ≤40%, ACE-I intolerant",
+      "intervention": "Losartan 150 mg od",
+      "control": "Losartan 50 mg od",
+      "primary_outcome": "Death or HF admission",
+      "result": "HR 0.90 (0.82–0.99), P=0.027",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Death HR 0.94 (0.84–1.04); HF admission HR 0.87 (0.76–0.98)",
+      "notes": "Dose–response evidence: the basis for titrating ARBs to target.",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 285
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2009-heaal-konstam-lancet.pdf",
+      "arms": {
+        "intervention": "Losartan 150 mg (n=1921)",
+        "control": "Losartan 50 mg (n=1913)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (median, IQR)",
+          "intervention": "66.0 (56–73)",
+          "control": "66.0 (56–72)"
+        },
+        {
+          "label": "Men, n (%)",
+          "intervention": "1338 (70)",
+          "control": "1353 (71)"
+        },
+        {
+          "label": "Asian / Black / Hispanic / White, %",
+          "intervention": "22 / 1 / 6 / 60",
+          "control": "22 / 1 / 5 / 61"
+        },
+        {
+          "label": "LVEF, % (median, IQR)",
+          "intervention": "33 (28–37)",
+          "control": "33 (27–37)"
+        },
+        {
+          "label": "NYHA II / III / IV, %",
+          "intervention": "69 / 30 / 1",
+          "control": "70 / 30 / 1"
+        },
+        {
+          "label": "Ischaemic heart disease, %",
+          "intervention": "64",
+          "control": "65"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "31",
+          "control": "32"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "28",
+          "control": "28"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "60",
+          "control": "60"
+        },
+        {
+          "label": "Serum creatinine, µmol/L (median, IQR)",
+          "intervention": "97.2 (80.4–115.8)",
+          "control": "97.0 (79.7–114.9)"
+        },
+        {
+          "label": "SBP, mmHg (median, IQR)",
+          "intervention": "124 (110–140)",
+          "control": "125 (112–140)"
+        },
+        {
+          "label": "ARB at screening, %",
+          "intervention": "77",
+          "control": "76"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "72",
+          "control": "72"
+        },
+        {
+          "label": "Aldosterone blocker, %",
+          "intervention": "38",
+          "control": "38"
+        },
+        {
+          "label": "Diuretic (excl. aldosterone blockers), %",
+          "intervention": "77",
+          "control": "76"
+        },
+        {
+          "label": "Cardiac glycoside, %",
+          "intervention": "42",
+          "control": "42"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Mean daily losartan dose (to primary endpoint or study end)",
+          "value": "129 mg (SD 39) in the 150 mg group; 46 mg (11) in the 50 mg group"
+        }
+      ],
+      "table_source": "Lancet 2009;374:1840 — Table 1; Results"
+    },
+    {
+      "id": "paradigm-hf",
+      "name": "PARADIGM-HF",
+      "year": 2014,
+      "category": "RAS inhibition",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJMoa1409077",
+      "pmid": "25176015",
+      "title": "Angiotensin–Neprilysin Inhibition versus Enalapril in Heart Failure",
+      "design": "RCT, double-blind, active comparator, run-in",
+      "n": 8442,
+      "follow_up": "median 27 months (stopped early for benefit)",
+      "population": "NYHA II–IV, LVEF ≤40%, tolerating ACE-I/ARB",
+      "intervention": "Sacubitril/valsartan 200 mg (97/103) bd",
+      "control": "Enalapril 10 mg bd",
+      "primary_outcome": "CV death or first HFH",
+      "result": "HR 0.80 (0.73–0.87), P<0.001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "All-cause death HR 0.84 (0.76–0.93); CV death HR 0.80 (0.71–0.89)",
+      "pdf": "2014-paradigm-hf-mcmurray-nejm.pdf",
+      "extracted_from": "full_text",
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "63.8±11.5",
+          "control": "63.8±11.3"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "879 (21.0)",
+          "control": "953 (22.6)"
+        },
+        {
+          "label": "White / Black / Asian, %",
+          "intervention": "66.0 / 5.1 / 18.1",
+          "control": "66.0 / 5.1 / 17.8"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "29.6±6.1",
+          "control": "29.4±6.3"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR)",
+          "intervention": "1631 (885–3154)",
+          "control": "1594 (886–3305)"
+        },
+        {
+          "label": "NYHA II / III, %",
+          "intervention": "71.6 / 23.1",
+          "control": "69.3 / 24.9"
+        },
+        {
+          "label": "Ischaemic cardiomyopathy, %",
+          "intervention": "59.9",
+          "control": "60.1"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "34.7",
+          "control": "34.6"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "36.2",
+          "control": "37.4"
+        },
+        {
+          "label": "Serum creatinine, mg/dl (mean±SD)",
+          "intervention": "1.13±0.3",
+          "control": "1.12±0.3"
+        },
+        {
+          "label": "SBP, mmHg / HR, bpm",
+          "intervention": "122±15 / 72±12",
+          "control": "121±15 / 73±12"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "93.1",
+          "control": "92.9"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "54.2",
+          "control": "57.0"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "80.3",
+          "control": "80.1"
+        },
+        {
+          "label": "ICD / CRT, %",
+          "intervention": "14.9 / 7.0",
+          "control": "14.7 / 6.7"
+        }
+      ],
+      "arms": {
+        "intervention": "Sacubitril/valsartan (n=4187)",
+        "control": "Enalapril (n=4212)"
+      },
+      "doses": [
+        {
+          "label": "Mean achieved sacubitril/valsartan dose",
+          "value": "Not reported in the paper or its supplementary appendix"
+        },
+        {
+          "label": "Enalapril, mean daily dose (comparator arm)",
+          "value": "18.9 mg"
+        },
+        {
+          "label": "Pre-trial ACE-I at screening, mean ± SD daily dose",
+          "value": "enalapril 16.4±8.3 mg; ramipril 7.0±3.1 mg; perindopril 5.9±2.7 mg; lisinopril 18.2±12.1 mg"
+        },
+        {
+          "label": "Pre-trial ARB at screening, mean ± SD daily dose",
+          "value": "losartan 67.1±30.2 mg; valsartan 181.5±71.1 mg; telmisartan 60.1±23.9 mg; candesartan 20.0±9.6 mg"
+        },
+        {
+          "label": "Study-drug discontinuation (excluding death)",
+          "value": "17.8% sacubitril/valsartan vs 19.8% enalapril"
+        }
+      ],
+      "table_source": "NEJM 2014;371:993 — Table 1; Discussion (enalapril dose); Supplementary Appendix §3 (pre-trial ACE-I/ARB doses)",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 278
+        }
+      ],
+      "verified": "2026-10-24"
+    },
+    {
+      "id": "cibis-ii",
+      "name": "CIBIS-II",
+      "year": 1999,
+      "category": "Beta-blockers",
+      "phenotype": "HFrEF",
+      "doi": "10.1016/S0140-6736(98)11181-9",
+      "pmid": "10023943",
+      "title": "The Cardiac Insufficiency Bisoprolol Study II (CIBIS-II): a randomised trial",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 2647,
+      "follow_up": "mean 1.3 years (stopped early for benefit)",
+      "population": "NYHA III–IV, LVEF ≤35%, on diuretic + ACE-I",
+      "intervention": "Bisoprolol 1.25 → 10 mg od",
+      "control": "Placebo",
+      "primary_outcome": "All-cause mortality",
+      "result": "11.8% vs 17.3%; HR 0.66 (0.54–0.81), P<0.0001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Sudden death HR 0.56 (0.39–0.80)",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 288
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "1999-cibis-ii-lechat-lancet.pdf",
+      "arms": {
+        "intervention": "Bisoprolol (n=1327)",
+        "control": "Placebo (n=1320)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean, range)",
+          "intervention": "61 (26–80)",
+          "control": "61 (22–80)"
+        },
+        {
+          "label": "Men, n (%)",
+          "intervention": "1070 (81)",
+          "control": "1062 (80)"
+        },
+        {
+          "label": "LVEF, % (mean, SD)",
+          "intervention": "27.5 (6.0)",
+          "control": "27.6 (5.5)"
+        },
+        {
+          "label": "NYHA III / IV, %",
+          "intervention": "83 / 17",
+          "control": "83 / 17"
+        },
+        {
+          "label": "Documented ischaemic heart disease, %",
+          "intervention": "50",
+          "control": "50"
+        },
+        {
+          "label": "Primary dilated cardiomyopathy, %",
+          "intervention": "12",
+          "control": "12"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "20",
+          "control": "20"
+        },
+        {
+          "label": "SBP, mmHg (mean, SD)",
+          "intervention": "129.2 (19.2)",
+          "control": "130.2 (19.5)"
+        },
+        {
+          "label": "Heart rate, bpm (mean, SD)",
+          "intervention": "79.9 (14.5)",
+          "control": "81.0 (15.5)"
+        },
+        {
+          "label": "ACE inhibitor, %",
+          "intervention": "96",
+          "control": "96"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "98",
+          "control": "99"
+        },
+        {
+          "label": "Digoxin, %",
+          "intervention": "53",
+          "control": "51"
+        },
+        {
+          "label": "Amiodarone, %",
+          "intervention": "14",
+          "control": "16"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Bisoprolol maintenance dose",
+          "value": "10 mg reached in 564 patients; 7.5 mg in 152; 5 mg in 176 (most common dose 10 mg)"
+        }
+      ],
+      "table_source": "Lancet 1999;353:9 — Table 1 (placebo column printed first); Results"
+    },
+    {
+      "id": "merit-hf",
+      "name": "MERIT-HF",
+      "year": 1999,
+      "category": "Beta-blockers",
+      "phenotype": "HFrEF",
+      "doi": "10.1016/S0140-6736(99)04440-2",
+      "pmid": "10376614",
+      "title": "Effect of metoprolol CR/XL in chronic heart failure: Metoprolol CR/XL Randomised Intervention Trial in-Congestive Heart Failure (MERIT-HF)",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 3991,
+      "follow_up": "mean 1 year (stopped early for benefit)",
+      "population": "NYHA II–IV, LVEF ≤40%, stabilised on standard therapy",
+      "intervention": "Metoprolol CR/XL 12.5–25 → 200 mg od",
+      "control": "Placebo",
+      "primary_outcome": "All-cause mortality",
+      "result": "RR 0.66 (0.53–0.81), P=0.00009",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Sudden death RR 0.59; worsening-HF death RR 0.51",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 287
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "1999-merit-hf-anon-lancet.pdf",
+      "arms": {
+        "intervention": "Metoprolol CR/XL (n=1990)",
+        "control": "Placebo (n=2001)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean, SD)",
+          "intervention": "63.9 (9.6)",
+          "control": "63.7 (9.7)"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "451 (23)",
+          "control": "447 (22)"
+        },
+        {
+          "label": "White / Black, %",
+          "intervention": "94 / 5",
+          "control": "94 / 5"
+        },
+        {
+          "label": "Ejection fraction (mean, SD)",
+          "intervention": "0.28 (0.07)",
+          "control": "0.28 (0.07)"
+        },
+        {
+          "label": "NYHA II / III / IV, %",
+          "intervention": "41 / 56 / 3.4",
+          "control": "41 / 55 / 3.8"
+        },
+        {
+          "label": "Ischaemic, %",
+          "intervention": "65",
+          "control": "66"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "25",
+          "control": "24"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "16",
+          "control": "17"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "44",
+          "control": "44"
+        },
+        {
+          "label": "SBP, mmHg (mean, SD)",
+          "intervention": "130.0 (17.0)",
+          "control": "129.5 (17.3)"
+        },
+        {
+          "label": "Heart rate, bpm (mean, SD)",
+          "intervention": "82.4 (10.1)",
+          "control": "82.7 (10.3)"
+        },
+        {
+          "label": "ACE inhibitor or ARB, %",
+          "intervention": "95",
+          "control": "96"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "91",
+          "control": "90"
+        },
+        {
+          "label": "Digitalis, %",
+          "intervention": "63",
+          "control": "64"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Metoprolol CR/XL at end of study",
+          "value": "mean 159 mg/day; 87% on ≥100 mg; 64% on target 200 mg"
+        }
+      ],
+      "table_source": "Lancet 1999;353:2001 — baseline table; Results"
+    },
+    {
+      "id": "copernicus",
+      "name": "COPERNICUS",
+      "year": 2001,
+      "category": "Beta-blockers",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJM200105313442201",
+      "pmid": "11386263",
+      "title": "Effect of Carvedilol on Survival in Severe Chronic Heart Failure",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 2289,
+      "follow_up": "mean 10.4 months",
+      "population": "Symptoms at rest or minimal exertion, euvolaemic, LVEF <25%",
+      "intervention": "Carvedilol",
+      "control": "Placebo",
+      "primary_outcome": "All-cause death",
+      "result": "Risk reduction 35% (19–48), P=0.0014 (adjusted)",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Death or hospitalisation −24% (13–33)",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 291
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2001-copernicus-packer-nejm.pdf",
+      "arms": {
+        "intervention": "Carvedilol (n=1156)",
+        "control": "Placebo (n=1133)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "63.2±11.4",
+          "control": "63.4±11.5"
+        },
+        {
+          "label": "Male, %",
+          "intervention": "79",
+          "control": "80"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "19.9±4.0",
+          "control": "19.8±4.0"
+        },
+        {
+          "label": "Ischaemic cause, %",
+          "intervention": "67",
+          "control": "67"
+        },
+        {
+          "label": "HF hospitalisation within previous year, %",
+          "intervention": "66",
+          "control": "65"
+        },
+        {
+          "label": "Serum creatinine, µmol/L (mean±SD)",
+          "intervention": "134±37",
+          "control": "134±36"
+        },
+        {
+          "label": "SBP, mmHg (mean±SD)",
+          "intervention": "123±19",
+          "control": "123±19"
+        },
+        {
+          "label": "Heart rate, bpm (mean±SD)",
+          "intervention": "83±12",
+          "control": "83±13"
+        },
+        {
+          "label": "ACE inhibitor or ARB, %",
+          "intervention": "97",
+          "control": "97"
+        },
+        {
+          "label": "Spironolactone, %",
+          "intervention": "19",
+          "control": "20"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "99",
+          "control": "99"
+        },
+        {
+          "label": "Digitalis, %",
+          "intervention": "67",
+          "control": "65"
+        },
+        {
+          "label": "Amiodarone, %",
+          "intervention": "18",
+          "control": "17"
+        }
+      ],
+      "doses": [
+        {
+          "label": "On target dose at 4 months (surviving patients)",
+          "value": "65.1% carvedilol vs 78.2% placebo"
+        },
+        {
+          "label": "Mean daily dose at 4 months",
+          "value": "carvedilol 37 mg; placebo 41 mg"
+        }
+      ],
+      "table_source": "NEJM 2001;344:1651 — Table 1 (placebo column printed first; NYHA, diabetes and AF not reported); Results"
+    },
+    {
+      "id": "seniors",
+      "name": "SENIORS",
+      "year": 2005,
+      "category": "Beta-blockers",
+      "phenotype": "HFrEF / mixed",
+      "doi": "10.1093/eurheartj/ehi115",
+      "pmid": "15642700",
+      "title": "Randomized trial to determine the effect of nebivolol on mortality and cardiovascular hospital admission in elderly patients with heart failure (SENIORS)",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 2128,
+      "follow_up": "mean 21 months",
+      "population": "Age ≥70 with HF admission in past year or LVEF ≤35% — any LVEF",
+      "intervention": "Nebivolol 1.25 → 10 mg od",
+      "control": "Placebo",
+      "primary_outcome": "All-cause mortality or CV hospital admission",
+      "result": "HR 0.86 (0.74–0.99), P=0.039",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "All-cause death HR 0.88 (0.71–1.08)",
+      "extracted_from": "full_text",
+      "demographics": [
+        {
+          "label": "Age, yr (mean, SD)",
+          "intervention": "76.1 (4.8)",
+          "control": "76.1 (4.6)"
+        },
+        {
+          "label": "Women, n (%)",
+          "intervention": "410 (38.4)",
+          "control": "375 (35.3)"
+        },
+        {
+          "label": "LVEF, % (mean, SD)",
+          "intervention": "36 (13)",
+          "control": "36 (12)"
+        },
+        {
+          "label": "LVEF ≤35% / >35%, %",
+          "intervention": "64.3 / 35.7",
+          "control": "64.8 / 35.2"
+        },
+        {
+          "label": "NYHA I / II / III / IV, %",
+          "intervention": "3.0 / 56.5 / 38.7 / 1.8",
+          "control": "2.7 / 56.3 / 38.7 / 2.3"
+        },
+        {
+          "label": "Prior coronary artery disease, %",
+          "intervention": "68.9",
+          "control": "67.6"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "26.9",
+          "control": "25.3"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "33.8",
+          "control": "35.5"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "61.1",
+          "control": "62.3"
+        },
+        {
+          "label": "Creatinine, µmol/L (mean, SD)",
+          "intervention": "102.0 (35.1)",
+          "control": "103.5 (34.8)"
+        },
+        {
+          "label": "Sitting SBP, mmHg (mean, SD)",
+          "intervention": "138.6 (20.1)",
+          "control": "139.5 (21.1)"
+        },
+        {
+          "label": "ACE inhibitor, %",
+          "intervention": "81.7",
+          "control": "82.6"
+        },
+        {
+          "label": "ARB, %",
+          "intervention": "6.2",
+          "control": "7.1"
+        },
+        {
+          "label": "Aldosterone antagonist, %",
+          "intervention": "28.8",
+          "control": "26.4"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "85.8",
+          "control": "85.5"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Mean maintenance dose",
+          "value": "nebivolol 7.7 mg (SD 3.6); placebo 8.5 mg (3.1)"
+        },
+        {
+          "label": "Maintenance dose ≥5 mg / 10 mg",
+          "value": "80.4% / 67.9% nebivolol vs 87.1% / 79.6% placebo"
+        }
+      ],
+      "table_source": "Eur Heart J 2005;26:215 — Tables 1–2",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 290
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2005-seniors-flather-ehj.pdf",
+      "arms": {
+        "intervention": "Nebivolol (n=1067)",
+        "control": "Placebo (n=1061)"
+      }
+    },
+    {
+      "id": "rales",
+      "name": "RALES",
+      "year": 1999,
+      "category": "MRAs",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJM199909023411001",
+      "pmid": "10471456",
+      "title": "The Effect of Spironolactone on Morbidity and Mortality in Patients with Severe Heart Failure",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 1663,
+      "follow_up": "mean 24 months (stopped early for benefit)",
+      "population": "Severe HF, LVEF ≤35%, on ACE-I and loop diuretic (most on digoxin)",
+      "intervention": "Spironolactone 25 mg od",
+      "control": "Placebo",
+      "primary_outcome": "All-cause death",
+      "result": "RR 0.70 (0.60–0.82), P<0.001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "HF hospitalisation RR 0.65 (0.54–0.77); gynaecomastia/breast pain 10% vs 1% of men",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 254
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "1999-rales-pitt-nejm.pdf",
+      "arms": {
+        "intervention": "Spironolactone (n=822)",
+        "control": "Placebo (n=841)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "65±12",
+          "control": "65±12"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "219 (27)",
+          "control": "227 (27)"
+        },
+        {
+          "label": "White, %",
+          "intervention": "87",
+          "control": "86"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "25.6±6.7",
+          "control": "25.2±6.8"
+        },
+        {
+          "label": "NYHA II / III / IV, n (%)",
+          "intervention": "4 (0.5) / 592 (72) / 226 (27)",
+          "control": "3 (0.4) / 581 (69) / 257 (31)"
+        },
+        {
+          "label": "Ischaemic, n (%)",
+          "intervention": "454 (55)",
+          "control": "453 (54)"
+        },
+        {
+          "label": "SBP, mmHg (mean±SD)",
+          "intervention": "123±21",
+          "control": "122±20"
+        },
+        {
+          "label": "Heart rate, bpm (mean±SD)",
+          "intervention": "81±14",
+          "control": "81±15"
+        },
+        {
+          "label": "ACE inhibitor, %",
+          "intervention": "95",
+          "control": "94"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "11",
+          "control": "10"
+        },
+        {
+          "label": "Loop diuretic, %",
+          "intervention": "100",
+          "control": "100"
+        },
+        {
+          "label": "Digitalis, %",
+          "intervention": "75",
+          "control": "72"
+        },
+        {
+          "label": "Mean ACE-I dose: captopril / enalapril / lisinopril, mg/day",
+          "intervention": "63.4 / 13.5 / 15.5",
+          "control": "62.1 / 16.5 / 13.1"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Mean daily dose at 24 months (patients still on treatment)",
+          "value": "spironolactone 26 mg; placebo 31 mg"
+        }
+      ],
+      "table_source": "NEJM 1999;341:709 — Table 1 (placebo column printed first; diabetes, AF and renal function not reported); Results"
+    },
+    {
+      "id": "emphasis-hf",
+      "name": "EMPHASIS-HF",
+      "year": 2010,
+      "category": "MRAs",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJMoa1009492",
+      "pmid": "21073363",
+      "title": "Eplerenone in Patients with Systolic Heart Failure and Mild Symptoms",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 2737,
+      "follow_up": "median 21 months (stopped early for benefit)",
+      "population": "NYHA II, LVEF ≤35%",
+      "intervention": "Eplerenone up to 50 mg od",
+      "control": "Placebo",
+      "primary_outcome": "CV death or HFH",
+      "result": "HR 0.63 (0.54–0.74), P<0.001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "All-cause death HR 0.76 (0.62–0.93); K⁺ >5.5: 11.8% vs 7.2%",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 256
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2010-emphasis-hf-zannad-nejm.pdf",
+      "arms": {
+        "intervention": "Eplerenone (n=1364)",
+        "control": "Placebo (n=1373)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "68.7±7.7",
+          "control": "68.6±7.6"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "309 (22.7)",
+          "control": "301 (21.9)"
+        },
+        {
+          "label": "White / Black / Asian, %",
+          "intervention": "82.6 / 2.7 / 11.6",
+          "control": "83.1 / 2.2 / 11.5"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "26.2±4.6",
+          "control": "26.1±4.7"
+        },
+        {
+          "label": "NYHA",
+          "intervention": "Class II (entry criterion)",
+          "control": "Class II (entry criterion)"
+        },
+        {
+          "label": "Ischaemic heart disease, %",
+          "intervention": "69.7",
+          "control": "68.1"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "33.7",
+          "control": "29.1"
+        },
+        {
+          "label": "AF or flutter, %",
+          "intervention": "30.0",
+          "control": "31.7"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "66.7",
+          "control": "66.2"
+        },
+        {
+          "label": "eGFR, ml/min/1.73 m² (mean±SD)",
+          "intervention": "71.2±21.9",
+          "control": "70.4±21.7"
+        },
+        {
+          "label": "SBP, mmHg (mean±SD)",
+          "intervention": "124±17",
+          "control": "124±17"
+        },
+        {
+          "label": "ACE inhibitor, ARB or both, %",
+          "intervention": "94.0",
+          "control": "92.9"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "86.6",
+          "control": "86.9"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "84.3",
+          "control": "85.7"
+        },
+        {
+          "label": "Digitalis, %",
+          "intervention": "26.6",
+          "control": "27.5"
+        },
+        {
+          "label": "ICD / CRT / CRT-D, %",
+          "intervention": "13.0 / 2.8 / 5.4",
+          "control": "13.4 / 1.6 / 7.2"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Taking 50 mg at 5 months",
+          "value": "60.2% eplerenone vs 65.3% placebo"
+        },
+        {
+          "label": "Mean dose at 5 months (patients on study drug)",
+          "value": "39.1±13.8 mg eplerenone; 40.8±12.9 mg placebo"
+        }
+      ],
+      "table_source": "NEJM 2011;364:11 — Table 1; Results"
+    },
+    {
+      "id": "dapa-hf",
+      "name": "DAPA-HF",
+      "year": 2019,
+      "category": "SGLT2 inhibitors",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJMoa1911303",
+      "pmid": "31535829",
+      "title": "Dapagliflozin in Patients with Heart Failure and Reduced Ejection Fraction",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 4744,
+      "follow_up": "median 18.2 months",
+      "population": "NYHA II–IV, LVEF ≤40%, with or without diabetes",
+      "intervention": "Dapagliflozin 10 mg od",
+      "control": "Placebo",
+      "primary_outcome": "Worsening HF or CV death",
+      "result": "HR 0.74 (0.65–0.85), P<0.001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "CV death HR 0.82 (0.69–0.98); all-cause death HR 0.83 (0.71–0.97)",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 242
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2019-dapa-hf-mcmurray-nejm.pdf",
+      "arms": {
+        "intervention": "Dapagliflozin (n=2373)",
+        "control": "Placebo (n=2371)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "66.2±11.0",
+          "control": "66.5±10.8"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "564 (23.8)",
+          "control": "545 (23.0)"
+        },
+        {
+          "label": "White / Black / Asian, %",
+          "intervention": "70.0 / 5.1 / 23.3",
+          "control": "70.5 / 4.4 / 23.8"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "31.2±6.7",
+          "control": "30.9±6.9"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR)",
+          "intervention": "1428 (857–2655)",
+          "control": "1446 (857–2641)"
+        },
+        {
+          "label": "NYHA II / III / IV, %",
+          "intervention": "67.7 / 31.5 / 0.8",
+          "control": "67.4 / 31.7 / 1.0"
+        },
+        {
+          "label": "Ischaemic, %",
+          "intervention": "55.5",
+          "control": "57.3"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "41.8",
+          "control": "41.8"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "38.6",
+          "control": "38.0"
+        },
+        {
+          "label": "eGFR, ml/min/1.73 m² (mean±SD)",
+          "intervention": "66.0±19.6",
+          "control": "65.5±19.3"
+        },
+        {
+          "label": "eGFR <60, %",
+          "intervention": "40.6",
+          "control": "40.7"
+        },
+        {
+          "label": "SBP, mmHg (mean±SD)",
+          "intervention": "122.0±16.3",
+          "control": "121.6±16.3"
+        },
+        {
+          "label": "ACE inhibitor / ARB / ARNI, %",
+          "intervention": "56.1 / 28.4 / 10.5",
+          "control": "56.1 / 26.7 / 10.9"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "96.0",
+          "control": "96.2"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "71.5",
+          "control": "70.6"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "93.4",
+          "control": "93.5"
+        },
+        {
+          "label": "Digitalis, %",
+          "intervention": "18.8",
+          "control": "18.6"
+        },
+        {
+          "label": "ICD / CRT, %",
+          "intervention": "26.2 / 8.0",
+          "control": "26.1 / 6.9"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Dapagliflozin",
+          "value": "Fixed 10 mg od (5 mg allowed temporarily)"
+        },
+        {
+          "label": "Still on 10 mg at last assessment (patients still taking dapagliflozin)",
+          "value": "2039 (98.1%)"
+        }
+      ],
+      "table_source": "NEJM 2019;381:1995 — Table 1; Results"
+    },
+    {
+      "id": "emperor-reduced",
+      "name": "EMPEROR-Reduced",
+      "year": 2020,
+      "category": "SGLT2 inhibitors",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJMoa2022190",
+      "pmid": "32865377",
+      "title": "Cardiovascular and Renal Outcomes with Empagliflozin in Heart Failure",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 3730,
+      "follow_up": "median 16 months",
+      "population": "NYHA II–IV, LVEF ≤40%",
+      "intervention": "Empagliflozin 10 mg od",
+      "control": "Placebo",
+      "primary_outcome": "CV death or HFH",
+      "result": "HR 0.75 (0.65–0.86), P<0.001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Total HFH HR 0.70 (0.58–0.85); slower eGFR decline (−0.55 vs −2.28 ml/min/1.73 m²/yr)",
+      "pdf": "2020-emperor-reduced-packer-nejm.pdf",
+      "extracted_from": "full_text",
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "67.2±10.8",
+          "control": "66.5±11.2"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "437 (23.5)",
+          "control": "456 (24.4)"
+        },
+        {
+          "label": "White / Black / Asian, %",
+          "intervention": "71.1 / 6.6 / 18.1",
+          "control": "69.8 / 7.2 / 17.9"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "27.7±6.0",
+          "control": "27.2±6.1"
+        },
+        {
+          "label": "LVEF ≤30%, %",
+          "intervention": "71.8",
+          "control": "74.6"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR)",
+          "intervention": "1887 (1077–3429)",
+          "control": "1926 (1153–3525)"
+        },
+        {
+          "label": "NYHA II / III / IV, %",
+          "intervention": "75.1 / 24.4 / 0.5",
+          "control": "75.0 / 24.4 / 0.6"
+        },
+        {
+          "label": "Ischaemic, %",
+          "intervention": "52.8",
+          "control": "50.7"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "49.8",
+          "control": "49.8"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "35.6",
+          "control": "37.8"
+        },
+        {
+          "label": "eGFR, ml/min/1.73 m² (mean±SD)",
+          "intervention": "61.8±21.7",
+          "control": "62.2±21.5"
+        },
+        {
+          "label": "eGFR <60, %",
+          "intervention": "48.0",
+          "control": "48.6"
+        },
+        {
+          "label": "ACE-I/ARB / ARNI, %",
+          "intervention": "70.5 / 18.3",
+          "control": "68.9 / 20.7"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "70.1",
+          "control": "72.6"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "94.7",
+          "control": "94.7"
+        },
+        {
+          "label": "ICD / CRT, %",
+          "intervention": "31.0 / 11.8",
+          "control": "31.8 / 11.9"
+        }
+      ],
+      "arms": {
+        "intervention": "Empagliflozin (n=1863)",
+        "control": "Placebo (n=1867)"
+      },
+      "doses": [
+        {
+          "label": "Empagliflozin",
+          "value": "Fixed 10 mg od — no titration"
+        }
+      ],
+      "table_source": "NEJM 2020;383:1413 — Table 1",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 243
+        }
+      ],
+      "verified": "2026-10-24"
+    },
+    {
+      "id": "dig",
+      "name": "DIG",
+      "year": 1997,
+      "category": "Other HFrEF drugs",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJM199702203360801",
+      "pmid": "9036306",
+      "title": "The Effect of Digoxin on Mortality and Morbidity in Patients with Heart Failure",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 6800,
+      "follow_up": "mean 37 months",
+      "population": "LVEF ≤45%, sinus rhythm, on diuretic + ACE-I (ancillary trial: LVEF >45%, n=988)",
+      "intervention": "Digoxin (median 0.25 mg/day)",
+      "control": "Placebo",
+      "primary_outcome": "All-cause mortality",
+      "result": "34.8% vs 35.1%; RR 0.99 (0.91–1.07), P=0.80",
+      "endpoint_met": false,
+      "direction": "neutral",
+      "secondary": "HF hospitalisation 26.8% vs 34.7%, RR 0.72 (0.66–0.79)",
+      "extracted_from": "full_text",
+      "doses": [
+        {
+          "label": "Daily study-drug dose prescribed: 0.125 / 0.25 / 0.375 / 0.5 mg",
+          "value": "17.5 / 70.6 / 10.3 / 1.1% digoxin; 17.4 / 70.0 / 11.3 / 0.9% placebo"
+        },
+        {
+          "label": "Median daily dose at randomisation",
+          "value": "0.250 mg in both groups"
+        }
+      ],
+      "table_source": "NEJM 1997;336:525 — Table 1 (AF, beta-blocker and renal function not reported); Methods/Results",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 303
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "1997-dig-group-nejm.pdf",
+      "arms": {
+        "intervention": "Digoxin (n=3397)",
+        "control": "Placebo (n=3403)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "63.4±11.0",
+          "control": "63.5±10.8"
+        },
+        {
+          "label": "Female, %",
+          "intervention": "22.2",
+          "control": "22.5"
+        },
+        {
+          "label": "Nonwhite, %",
+          "intervention": "14.4",
+          "control": "14.8"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "28.6±8.9",
+          "control": "28.4±8.9"
+        },
+        {
+          "label": "NYHA I / II / III / IV, %",
+          "intervention": "13.7 / 53.3 / 30.7 / 2.2",
+          "control": "13.0 / 54.5 / 30.5 / 1.9"
+        },
+        {
+          "label": "Ischaemic cause, %",
+          "intervention": "70.8",
+          "control": "70.4"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "28.3",
+          "control": "28.6"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "45.0",
+          "control": "45.8"
+        },
+        {
+          "label": "Previous digoxin use, %",
+          "intervention": "44.1",
+          "control": "44.6"
+        },
+        {
+          "label": "ACE inhibitor, %",
+          "intervention": "94.1",
+          "control": "94.8"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "81.2",
+          "control": "82.2"
+        }
+      ]
+    },
+    {
+      "id": "a-heft",
+      "name": "A-HeFT",
+      "year": 2004,
+      "category": "Other HFrEF drugs",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJMoa042934",
+      "pmid": "15533851",
+      "title": "Combination of Isosorbide Dinitrate and Hydralazine in Blacks with Heart Failure",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 1050,
+      "follow_up": "stopped early for mortality benefit",
+      "population": "Self-identified black patients, NYHA III–IV, dilated ventricles, on standard therapy",
+      "intervention": "Fixed-dose isosorbide dinitrate + hydralazine",
+      "control": "Placebo",
+      "primary_outcome": "Composite score: death, first HFH, QoL change",
+      "result": "Score −0.1±1.9 vs −0.5±2.0, P=0.01",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "All-cause death 6.2% vs 10.2%, HR 0.57, P=0.01; first HFH −33%",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 300
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2004-a-heft-taylor-nejm.pdf",
+      "arms": {
+        "intervention": "ISDN–hydralazine (n=518)",
+        "control": "Placebo (n=532)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "56.7±12.7",
+          "control": "56.9±13.3"
+        },
+        {
+          "label": "Male, %",
+          "intervention": "55.8",
+          "control": "63.9"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "23.9±7.3",
+          "control": "24.2±7.5"
+        },
+        {
+          "label": "NYHA II / III / IV, %",
+          "intervention": "0.2 / 96.7 / 3.1",
+          "control": "0 / 94.7 / 5.3"
+        },
+        {
+          "label": "Ischaemic cause, %",
+          "intervention": "23.4",
+          "control": "22.7"
+        },
+        {
+          "label": "Hypertensive cause, %",
+          "intervention": "40.0",
+          "control": "37.4"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "44.8",
+          "control": "37.0"
+        },
+        {
+          "label": "SBP, mmHg (mean±SD)",
+          "intervention": "127.2±17.4",
+          "control": "125.3±18.1"
+        },
+        {
+          "label": "ACE inhibitor / ARB, %",
+          "intervention": "69.4 / 17.2",
+          "control": "69.5 / 16.5"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "74.1",
+          "control": "73.5"
+        },
+        {
+          "label": "Spironolactone, %",
+          "intervention": "40.2",
+          "control": "37.6"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "88.0",
+          "control": "91.5"
+        },
+        {
+          "label": "Digoxin, %",
+          "intervention": "58.5",
+          "control": "60.7"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Target dose reached (2 tablets tds: hydralazine 225 mg + ISDN 120 mg/day)",
+          "value": "68.0% ISDN–hydralazine vs 88.9% placebo"
+        }
+      ],
+      "table_source": "NEJM 2004;351:2049 — Table 2 (baseline; Table 1 is the endpoint score); Methods/Results"
+    },
+    {
+      "id": "shift",
+      "name": "SHIFT",
+      "year": 2010,
+      "category": "Other HFrEF drugs",
+      "phenotype": "HFrEF",
+      "doi": "10.1016/S0140-6736(10)61198-1",
+      "pmid": "20801500",
+      "title": "Ivabradine and outcomes in chronic heart failure (SHIFT): a randomised placebo-controlled study",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 6558,
+      "follow_up": "median 22.9 months",
+      "population": "Symptomatic HF, LVEF ≤35%, sinus rhythm, HR ≥70, HF admission within 1 yr, beta-blocker if tolerated",
+      "intervention": "Ivabradine titrated to max 7.5 mg bd",
+      "control": "Placebo",
+      "primary_outcome": "CV death or HF admission",
+      "result": "HR 0.82 (0.75–0.90), P<0.0001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "HF admission HR 0.74 (0.66–0.83); symptomatic bradycardia 5% vs 1%; phosphenes 3% vs 1%",
+      "notes": "ESC 2026: only 25% were on target-dose beta-blocker.",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 294
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2010-shift-swedberg-lancet.pdf",
+      "arms": {
+        "intervention": "Ivabradine (n=3241)",
+        "control": "Placebo (n=3264)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean, SD)",
+          "intervention": "60.7 (11.2)",
+          "control": "60.1 (11.5)"
+        },
+        {
+          "label": "Male, n (%)",
+          "intervention": "2462 (76)",
+          "control": "2508 (77)"
+        },
+        {
+          "label": "White / Asian / Other, %",
+          "intervention": "89 / 8 / 3",
+          "control": "89 / 8 / 3"
+        },
+        {
+          "label": "LVEF, % (mean, SD)",
+          "intervention": "29.0 (5.1)",
+          "control": "29.0 (5.2)"
+        },
+        {
+          "label": "NYHA II / III / IV, %",
+          "intervention": "49 / 50 / 2",
+          "control": "49 / 50 / 2"
+        },
+        {
+          "label": "Ischaemic, %",
+          "intervention": "68",
+          "control": "67"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "30",
+          "control": "31"
+        },
+        {
+          "label": "History of AF or flutter, %",
+          "intervention": "8",
+          "control": "8"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "67",
+          "control": "66"
+        },
+        {
+          "label": "eGFR, ml/min/1.73 m² (mean, SD)",
+          "intervention": "74.6 (22.9)",
+          "control": "74.8 (23.1)"
+        },
+        {
+          "label": "Heart rate, bpm (mean, SD)",
+          "intervention": "79.7 (9.5)",
+          "control": "80.1 (9.8)"
+        },
+        {
+          "label": "SBP, mmHg (mean, SD)",
+          "intervention": "122.0 (16.1)",
+          "control": "121.4 (15.9)"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "89",
+          "control": "90"
+        },
+        {
+          "label": "ACE inhibitor / ARB, %",
+          "intervention": "79 / 14",
+          "control": "78 / 14"
+        },
+        {
+          "label": "Antialdosterone agent, %",
+          "intervention": "61",
+          "control": "59"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "84",
+          "control": "83"
+        },
+        {
+          "label": "Cardiac glycoside, %",
+          "intervention": "22",
+          "control": "22"
+        },
+        {
+          "label": "ICD / CRT, %",
+          "intervention": "3 / 1",
+          "control": "4 / 1"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Ivabradine 7.5 mg bd",
+          "value": "≥70% of patients at target from 1 year onward"
+        },
+        {
+          "label": "Background beta-blocker (whole cohort)",
+          "value": "56% of those on a beta-blocker at ≥50% of target; 26% at target"
+        }
+      ],
+      "table_source": "Lancet 2010;376:875 — Table 1; Results"
+    },
+    {
+      "id": "victoria",
+      "name": "VICTORIA",
+      "year": 2020,
+      "category": "Other HFrEF drugs",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJMoa1915928",
+      "pmid": "32222134",
+      "title": "Vericiguat in Patients with Heart Failure and Reduced Ejection Fraction",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 5050,
+      "follow_up": "median 10.8 months",
+      "population": "NYHA II–IV, LVEF <45%, recent HF hospitalisation or IV diuretic",
+      "intervention": "Vericiguat, target 10 mg od",
+      "control": "Placebo",
+      "primary_outcome": "CV death or first HFH",
+      "result": "HR 0.90 (0.82–0.98), P=0.02",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "CV death HR 0.93 (0.81–1.06); HFH HR 0.90 (0.81–1.00)",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 295
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2020-victoria-armstrong-nejm.pdf",
+      "arms": {
+        "intervention": "Vericiguat (n=2526)",
+        "control": "Placebo (n=2524)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "67.5±12.2",
+          "control": "67.2±12.2"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "605 (24.0)",
+          "control": "603 (23.9)"
+        },
+        {
+          "label": "White / Black / Asian, %",
+          "intervention": "64.2 / 4.9 / 22.6",
+          "control": "64.1 / 5.0 / 22.2"
+        },
+        {
+          "label": "LVEF at screening, % (mean±SD)",
+          "intervention": "29.0±8.3",
+          "control": "28.8±8.3"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR) — core lab",
+          "intervention": "2803.5 (1572.0–5380.0)",
+          "control": "2821.0 (1548.0–5206.0)"
+        },
+        {
+          "label": "NYHA II / III / IV, %",
+          "intervention": "58.6 / 40.0 / 1.4",
+          "control": "59.3 / 39.4 / 1.2"
+        },
+        {
+          "label": "HF hospitalisation in previous 3 months, %",
+          "intervention": "66.2",
+          "control": "67.6"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "48.6",
+          "control": "45.3"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "43.5",
+          "control": "46.4"
+        },
+        {
+          "label": "Coronary artery disease, %",
+          "intervention": "59.8",
+          "control": "56.8"
+        },
+        {
+          "label": "eGFR, ml/min/1.73 m² (mean, SD)",
+          "intervention": "61.3 (27.0)",
+          "control": "61.7 (27.3)"
+        },
+        {
+          "label": "SBP, mmHg (mean, SD)",
+          "intervention": "121.2 (15.7)",
+          "control": "121.5 (15.8)"
+        },
+        {
+          "label": "ACE inhibitor or ARB / ARNI, %",
+          "intervention": "73.3 / 14.3",
+          "control": "73.6 / 14.7"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "93.2",
+          "control": "93.0"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "69.3",
+          "control": "71.4"
+        },
+        {
+          "label": "Triple therapy, %",
+          "intervention": "58.7",
+          "control": "60.7"
+        },
+        {
+          "label": "ICD / biventricular pacemaker, %",
+          "intervention": "27.6 / 14.7",
+          "control": "27.9 / 14.6"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Median daily dose of trial medication",
+          "value": "9.2 mg vericiguat; 9.2 mg placebo"
+        },
+        {
+          "label": "On 10 mg target at ~12 months",
+          "value": "89.2% vericiguat vs 91.4% placebo"
+        }
+      ],
+      "table_source": "NEJM 2020;382:1883 — Table 1; Supplementary Appendix Table S1 (diabetes, AF, CAD, eGFR, SBP, NT-proBNP, background therapy, devices)"
+    },
+    {
+      "id": "victor",
+      "name": "VICTOR",
+      "year": 2025,
+      "category": "Other HFrEF drugs",
+      "phenotype": "HFrEF",
+      "doi": "10.1016/S0140-6736(25)01665-4",
+      "pmid": "40897189",
+      "title": "Vericiguat in patients with chronic heart failure and reduced ejection fraction (VICTOR): a double-blind, placebo-controlled, randomised, phase 3 trial",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 6105,
+      "follow_up": "median 18.5 months",
+      "population": "LVEF ≤40%, no HFH within 6 months and no outpatient IV diuretic within 3 months",
+      "intervention": "Vericiguat, target 10 mg od",
+      "control": "Placebo",
+      "primary_outcome": "CV death or HFH",
+      "result": "HR 0.93 (0.83–1.04), P=0.22",
+      "endpoint_met": false,
+      "direction": "neutral",
+      "secondary": "Nominal (not formally tested): CV death 9.6% vs 11.3%, HR 0.83 (0.71–0.97)",
+      "pdf": "2025-victor-butler-lancet.pdf",
+      "extracted_from": "full_text",
+      "demographics": [
+        {
+          "label": "Age, yr (median, IQR)",
+          "intervention": "68.0 (61.0–75.0)",
+          "control": "68.0 (61.0–75.0)"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "727 (23.8)",
+          "control": "713 (23.4)"
+        },
+        {
+          "label": "White / Asian / Black, %",
+          "intervention": "63.6 / 12.5 / 11.2",
+          "control": "65.3 / 11.9 / 10.3"
+        },
+        {
+          "label": "LVEF, % (mean, SD)",
+          "intervention": "30.5 (7.0)",
+          "control": "30.4 (7.0)"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR)",
+          "intervention": "1370 (826–2338)",
+          "control": "1381 (828–2430)"
+        },
+        {
+          "label": "NYHA II / III / IV, %",
+          "intervention": "79.0 / 20.8 / 0.2",
+          "control": "79.0 / 20.7 / 0.3"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "41.7",
+          "control": "43.0"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "37.2",
+          "control": "38.7"
+        },
+        {
+          "label": "Coronary artery disease, %",
+          "intervention": "61.0",
+          "control": "61.7"
+        },
+        {
+          "label": "eGFR, ml/min/1.73 m² (mean, SD)",
+          "intervention": "70.9 (23.8)",
+          "control": "70.8 (24.3)"
+        },
+        {
+          "label": "No previous HFH, %",
+          "intervention": "46.7",
+          "control": "48.3"
+        },
+        {
+          "label": "ACE-I or ARB / ARNI, %",
+          "intervention": "37.7 / 56.8",
+          "control": "38.9 / 55.1"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "77.2",
+          "control": "78.3"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "94.5",
+          "control": "94.4"
+        },
+        {
+          "label": "SGLT2i, %",
+          "intervention": "59.4",
+          "control": "58.9"
+        },
+        {
+          "label": "ICD / CRT, %",
+          "intervention": "32.5 / 15.2",
+          "control": "33.3 / 14.4"
+        }
+      ],
+      "arms": {
+        "intervention": "Vericiguat (n=3053)",
+        "control": "Placebo (n=3052)"
+      },
+      "doses": [
+        {
+          "label": "Vericiguat mean daily dose",
+          "value": "8.2 mg (SD 2.4); placebo nominal 8.5 mg (2.2)"
+        },
+        {
+          "label": "Reached target 10 mg",
+          "value": "2590 (84.9%) vericiguat vs 2699 (88.5%) placebo"
+        }
+      ],
+      "table_source": "Lancet 2025;406:1341 — Table 1; Results (dosing)",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 297
+        }
+      ],
+      "verified": "2026-10-24"
+    },
+    {
+      "id": "digit-hf",
+      "name": "DIGIT-HF",
+      "year": 2025,
+      "category": "Other HFrEF drugs",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJMoa2415471",
+      "pmid": "40879434",
+      "title": "Digitoxin in Patients with Heart Failure and Reduced Ejection Fraction",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 1212,
+      "follow_up": "median 36 months",
+      "population": "LVEF ≤40% + NYHA III–IV, or LVEF ≤30% + NYHA II; AF allowed",
+      "intervention": "Digitoxin, start 0.07 mg od, level-guided",
+      "control": "Placebo",
+      "primary_outcome": "All-cause death or first HF admission",
+      "result": "HR 0.82 (0.69–0.98), P=0.03",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Death HR 0.86 (0.69–1.07); HF admission HR 0.85 (0.69–1.05) — neither component significant alone",
+      "notes": "1240 randomised; 1212 in the modified ITT population.",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 304
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2025-digit-hf-bavendiek-nejm.pdf",
+      "arms": {
+        "intervention": "Digitoxin (n=613)",
+        "control": "Placebo (n=599)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "66.0±11.1",
+          "control": "65.8±11.4"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "122 (19.9)",
+          "control": "125 (20.9)"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "28.4±6.9",
+          "control": "28.9±6.7"
+        },
+        {
+          "label": "LVEF <30%, %",
+          "intervention": "51.4",
+          "control": "46.4"
+        },
+        {
+          "label": "NYHA II / III / IV, %",
+          "intervention": "29.5 / 66.6 / 3.9",
+          "control": "29.7 / 66.6 / 3.7"
+        },
+        {
+          "label": "Ischaemic, %",
+          "intervention": "53.1",
+          "control": "52.4"
+        },
+        {
+          "label": "Treated diabetes, %",
+          "intervention": "36.3",
+          "control": "38.6"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "27.6",
+          "control": "26.9"
+        },
+        {
+          "label": "Treated hypertension, %",
+          "intervention": "80.3",
+          "control": "78.4"
+        },
+        {
+          "label": "eGFR, ml/min/1.73 m² (mean±SD)",
+          "intervention": "65.0±23.0",
+          "control": "65.2±23.7"
+        },
+        {
+          "label": "SBP, mmHg (mean±SD)",
+          "intervention": "120.5±18.6",
+          "control": "121.4±18.8"
+        },
+        {
+          "label": "ACE inhibitor / ARB / ARNI, %",
+          "intervention": "36.2 / 18.4 / 40.5",
+          "control": "35.6 / 19.2 / 38.6"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "96.7",
+          "control": "94.7"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "76.0",
+          "control": "76.5"
+        },
+        {
+          "label": "SGLT2 inhibitor (recorded from Dec 2019), %",
+          "intervention": "19.7",
+          "control": "18.9"
+        },
+        {
+          "label": "Loop diuretic, %",
+          "intervention": "81.7",
+          "control": "82.0"
+        },
+        {
+          "label": "ICD / CRT, %",
+          "intervention": "67.7 / 26.4",
+          "control": "60.9 / 24.1"
+        },
+        {
+          "label": "NT-proBNP",
+          "intervention": "not reported",
+          "control": "not reported"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Serum digitoxin, week 6 (mean±SD; median)",
+          "value": "17.0±5.9 ng/ml; 16.5 (digitoxin arm)"
+        },
+        {
+          "label": "Serum digitoxin, month 12 (mean±SD; median)",
+          "value": "13.5±5.1 ng/ml; 13.8 (digitoxin arm)"
+        },
+        {
+          "label": "Dose change after week-6 level",
+          "value": "reduced 34.0%, unchanged 58.4%, increased 3.8% (digitoxin arm)"
+        }
+      ],
+      "table_source": "NEJM 2025;393:1155 — Table 1; Supplementary Appendix Tables S6 (diabetes, hypertension, diuretics) and S12 (concentrations, titration)"
+    },
+    {
+      "id": "charm-pres",
+      "name": "CHARM-Preserved",
+      "year": 2003,
+      "category": "HFpEF / LVEF >40% drugs",
+      "phenotype": "LVEF >40%",
+      "doi": "10.1016/S0140-6736(03)14285-7",
+      "pmid": "13678871",
+      "title": "Effects of candesartan in patients with chronic heart failure and preserved left-ventricular ejection fraction: the CHARM-Preserved Trial",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 3023,
+      "follow_up": "median 36.6 months",
+      "population": "NYHA II–IV, LVEF >40%",
+      "intervention": "Candesartan, target 32 mg od",
+      "control": "Placebo",
+      "primary_outcome": "CV death or HF admission",
+      "result": "HR 0.89 (0.77–1.03), P=0.118 (adjusted 0.86, P=0.051)",
+      "endpoint_met": false,
+      "direction": "neutral",
+      "secondary": "HF admission 230 vs 279 patients, P=0.017",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 41
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2003-charm-pres-yusuf-lancet.pdf",
+      "arms": {
+        "intervention": "Candesartan (n=1514)",
+        "control": "Placebo (n=1509)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean, SD)",
+          "intervention": "67.2 (11.1)",
+          "control": "67.1 (11.1)"
+        },
+        {
+          "label": "Women, n (%)",
+          "intervention": "594 (39.2)",
+          "control": "618 (41.0)"
+        },
+        {
+          "label": "European / Black / Other, %",
+          "intervention": "90.8 / 4.6 / 4.6",
+          "control": "92.3 / 3.8 / 3.9"
+        },
+        {
+          "label": "LVEF, % (mean, SD)",
+          "intervention": "54.0 (9.4)",
+          "control": "54.1 (9.4)"
+        },
+        {
+          "label": "LVEF 41–49 / 50–59 / ≥60%, %",
+          "intervention": "35.4 / 36.0 / 28.6",
+          "control": "35.5 / 33.9 / 30.6"
+        },
+        {
+          "label": "NYHA II / III / IV, %",
+          "intervention": "61.5 / 36.7 / 1.8",
+          "control": "60.0 / 38.7 / 1.3"
+        },
+        {
+          "label": "Ischaemic, %",
+          "intervention": "56.4",
+          "control": "56.5"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "28.7",
+          "control": "28.0"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "65.0",
+          "control": "63.6"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "29.0",
+          "control": "29.3"
+        },
+        {
+          "label": "SBP, mmHg (mean, SD)",
+          "intervention": "136.0 (18.6)",
+          "control": "136.3 (18.3)"
+        },
+        {
+          "label": "ACE inhibitor, %",
+          "intervention": "19.6",
+          "control": "18.6"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "55.9",
+          "control": "55.5"
+        },
+        {
+          "label": "Spironolactone, %",
+          "intervention": "11.3",
+          "control": "12.0"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "75.2",
+          "control": "74.3"
+        },
+        {
+          "label": "Digoxin, %",
+          "intervention": "28.5",
+          "control": "27.2"
+        }
+      ],
+      "doses": [
+        {
+          "label": "At target 32 mg at 6 months (patients on study drug)",
+          "value": "67% candesartan vs 79% placebo"
+        },
+        {
+          "label": "Mean daily dose at 6 months",
+          "value": "candesartan 25.0 mg; placebo 27.8 mg"
+        }
+      ],
+      "table_source": "Lancet 2003;362:777 — Table 1; Results"
+    },
+    {
+      "id": "pep-chf",
+      "name": "PEP-CHF",
+      "year": 2006,
+      "category": "HFpEF / LVEF >40% drugs",
+      "phenotype": "HFpEF",
+      "doi": "10.1093/eurheartj/ehl250",
+      "pmid": "16963472",
+      "title": "The perindopril in elderly people with chronic heart failure (PEP-CHF) study",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 850,
+      "follow_up": "median 2.1 years",
+      "population": "Age ≥70, HF on diuretics, echo suggesting diastolic dysfunction, no substantial LV systolic dysfunction or valve disease",
+      "intervention": "Perindopril 4 mg/day",
+      "control": "Placebo",
+      "primary_outcome": "All-cause mortality or unplanned HF hospitalisation",
+      "result": "HR 0.919 (0.700–1.208), P=0.545",
+      "endpoint_met": false,
+      "direction": "neutral",
+      "secondary": "At 1 year: HF hospitalisation HR 0.628 (0.408–0.966)",
+      "notes": "Underpowered (35%); ~27% crossed over to open-label ACE-I after 1 year.",
+      "extracted_from": "full_text",
+      "demographics": [
+        {
+          "label": "Age, yr (median, IQR)",
+          "intervention": "75 (72–79)",
+          "control": "75 (72–79)"
+        },
+        {
+          "label": "Women, %",
+          "intervention": "54",
+          "control": "57"
+        },
+        {
+          "label": "LVEF, % (median, IQR)",
+          "intervention": "65 (56–66)",
+          "control": "64 (56–66)"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR; subset)",
+          "intervention": "335 (160–1014), n=191",
+          "control": "453 (206–1045), n=184"
+        },
+        {
+          "label": "NYHA I–II / III–IV, %",
+          "intervention": "77 / 23",
+          "control": "74 / 26"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "21",
+          "control": "20"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "19",
+          "control": "22"
+        },
+        {
+          "label": "Prior hypertension, %",
+          "intervention": "79",
+          "control": "79"
+        },
+        {
+          "label": "Creatinine, µmol/L (median, IQR)",
+          "intervention": "95 (81–110)",
+          "control": "97 (84–111)"
+        },
+        {
+          "label": "Sitting SBP, mmHg (median, IQR)",
+          "intervention": "138 (128–150)",
+          "control": "140 (129–150)"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "55",
+          "control": "54"
+        },
+        {
+          "label": "Loop / thiazide diuretic, %",
+          "intervention": "47 / 54",
+          "control": "44 / 55"
+        },
+        {
+          "label": "Low-dose spironolactone, %",
+          "intervention": "9",
+          "control": "11"
+        },
+        {
+          "label": "Digoxin, %",
+          "intervention": "11",
+          "control": "13"
+        }
+      ],
+      "table_source": "Eur Heart J 2006;27:2338 — Table 1 (placebo column printed first); Results",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 39
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2006-pep-chf-cleland-ehj.pdf",
+      "arms": {
+        "intervention": "Perindopril (n=424)",
+        "control": "Placebo (n=426)"
+      },
+      "doses": [
+        {
+          "label": "Perindopril 4 mg",
+          "value": "9% failed titration to 4 mg; almost 90% on 4 mg at 1 year"
+        },
+        {
+          "label": "Off blinded treatment",
+          "value": "28% perindopril / 26% placebo after 1 year; 35% / 37% on open-label ACE-I by study end"
+        }
+      ]
+    },
+    {
+      "id": "topcat",
+      "name": "TOPCAT",
+      "year": 2014,
+      "category": "HFpEF / LVEF >40% drugs",
+      "phenotype": "LVEF ≥45%",
+      "doi": "10.1056/NEJMoa1313731",
+      "pmid": "24716680",
+      "title": "Spironolactone for Heart Failure with Preserved Ejection Fraction",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 3445,
+      "follow_up": "mean 3.3 years",
+      "population": "Symptomatic HF, LVEF ≥45%",
+      "intervention": "Spironolactone 15–45 mg od",
+      "control": "Placebo",
+      "primary_outcome": "CV death, aborted cardiac arrest or HFH",
+      "result": "HR 0.89 (0.77–1.04), P=0.14",
+      "endpoint_met": false,
+      "direction": "neutral",
+      "secondary": "HFH HR 0.83 (0.69–0.99); hyperkalaemia 18.7% vs 9.1%",
+      "notes": "Signal confined to LVEF <55% in later analyses and to the Americas region.",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 255
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2014-topcat-pitt-nejm.pdf",
+      "arms": {
+        "intervention": "Spironolactone (n=1722)",
+        "control": "Placebo (n=1723)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (median, IQR)",
+          "intervention": "68.7 (61.0–76.4)",
+          "control": "68.7 (60.7–75.5)"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "888 (51.6)",
+          "control": "887 (51.5)"
+        },
+        {
+          "label": "White, %",
+          "intervention": "88.6",
+          "control": "89.2"
+        },
+        {
+          "label": "LVEF, % (median, IQR)",
+          "intervention": "56 (51–61)",
+          "control": "56 (51–62)"
+        },
+        {
+          "label": "NYHA I / II / III / IV, %",
+          "intervention": "3.3 / 63.3 / 33.0 / 0.4",
+          "control": "3.1 / 64.1 / 32.1 / 0.5"
+        },
+        {
+          "label": "Enrolled via HF hospitalisation / raised NP stratum, %",
+          "intervention": "71.5 / 28.5",
+          "control": "71.5 / 28.5"
+        },
+        {
+          "label": "BNP, pg/ml (median; NP-stratum subset)",
+          "intervention": "236 (149–414)",
+          "control": "235 (141–410)"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median; NP-stratum subset)",
+          "intervention": "887 (537–1634)",
+          "control": "1017 (627–2258)"
+        },
+        {
+          "label": "Coronary artery disease, %",
+          "intervention": "57.4",
+          "control": "60.1"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "32.8",
+          "control": "32.2"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "35.5",
+          "control": "35.1"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "91.0",
+          "control": "91.9"
+        },
+        {
+          "label": "eGFR <60, %",
+          "intervention": "39.0",
+          "control": "38.3"
+        },
+        {
+          "label": "SBP, mmHg (median, IQR)",
+          "intervention": "130 (120–139)",
+          "control": "130 (120–140)"
+        },
+        {
+          "label": "BMI (median, IQR)",
+          "intervention": "31 (27–36)",
+          "control": "31 (27–36)"
+        },
+        {
+          "label": "ACE inhibitor or ARB, %",
+          "intervention": "84.3",
+          "control": "84.2"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "78.2",
+          "control": "77.3"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "81.4",
+          "control": "82.3"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Mean dose at 8 months",
+          "value": "spironolactone 25.0 mg/day; placebo 27.7 mg/day"
+        }
+      ],
+      "table_source": "NEJM 2014;370:1383 — Table 1; Supplementary Appendix Table S1 (comorbidities, medications); Results"
+    },
+    {
+      "id": "paragon-hf",
+      "name": "PARAGON-HF",
+      "year": 2019,
+      "category": "HFpEF / LVEF >40% drugs",
+      "phenotype": "LVEF ≥45%",
+      "doi": "10.1056/NEJMoa1908655",
+      "pmid": "31475794",
+      "title": "Angiotensin–Neprilysin Inhibition in Heart Failure with Preserved Ejection Fraction",
+      "design": "RCT, double-blind, active comparator, run-in",
+      "n": 4822,
+      "follow_up": "—",
+      "population": "NYHA II–IV, LVEF ≥45%, raised NPs, structural heart disease",
+      "intervention": "Sacubitril/valsartan 97/103 mg bd",
+      "control": "Valsartan 160 mg bd",
+      "primary_outcome": "Total HFH and CV death",
+      "result": "Rate ratio 0.87 (0.75–1.01), P=0.06",
+      "endpoint_met": false,
+      "direction": "neutral",
+      "secondary": "Total HFH rate ratio 0.85 (0.72–1.00); CV death HR 0.95 (0.79–1.16)",
+      "pdf": "2019-paragon-hf-solomon-nejm.pdf",
+      "extracted_from": "full_text",
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "72.7±8.3",
+          "control": "72.8±8.5"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "1241 (51.6)",
+          "control": "1238 (51.8)"
+        },
+        {
+          "label": "White / Black / Asian, %",
+          "intervention": "81.6 / 2.2 / 12.3",
+          "control": "81.4 / 2.1 / 13.0"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "57.6±7.8",
+          "control": "57.5±8.0"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR)",
+          "intervention": "904 (475–1596)",
+          "control": "915 (453–1625)"
+        },
+        {
+          "label": "NYHA II / III, %",
+          "intervention": "77.5 / 19.0",
+          "control": "77.0 / 19.8"
+        },
+        {
+          "label": "Ischaemic cause, %",
+          "intervention": "37.4",
+          "control": "34.5"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "43.5",
+          "control": "42.5"
+        },
+        {
+          "label": "AF or flutter, %",
+          "intervention": "32.2",
+          "control": "32.5"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "95.7",
+          "control": "95.4"
+        },
+        {
+          "label": "eGFR, ml/min/1.73 m² (mean±SD)",
+          "intervention": "63±19",
+          "control": "62±19"
+        },
+        {
+          "label": "BMI (mean±SD)",
+          "intervention": "30.2±4.9",
+          "control": "30.3±5.1"
+        },
+        {
+          "label": "ACE-I/ARB at screening, %",
+          "intervention": "86.2",
+          "control": "86.4"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "24.6",
+          "control": "27.1"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "79.9",
+          "control": "79.5"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "95.3",
+          "control": "95.9"
+        }
+      ],
+      "arms": {
+        "intervention": "Sacubitril/valsartan (n=2407)",
+        "control": "Valsartan (n=2389)"
+      },
+      "doses": [
+        {
+          "label": "On target dose at final visit (patients still on drug)",
+          "value": "82.0% sacubitril/valsartan vs 85.1% valsartan"
+        }
+      ],
+      "table_source": "NEJM 2019;381:1609 — Table 1; Results (adherence)",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 42
+        }
+      ],
+      "verified": "2026-10-24"
+    },
+    {
+      "id": "emperor-preserved",
+      "name": "EMPEROR-Preserved",
+      "year": 2021,
+      "category": "HFpEF / LVEF >40% drugs",
+      "phenotype": "LVEF >40%",
+      "doi": "10.1056/NEJMoa2107038",
+      "pmid": "34449189",
+      "title": "Empagliflozin in Heart Failure with a Preserved Ejection Fraction",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 5988,
+      "follow_up": "median 26.2 months",
+      "population": "NYHA II–IV, LVEF >40%",
+      "intervention": "Empagliflozin 10 mg od",
+      "control": "Placebo",
+      "primary_outcome": "CV death or HFH",
+      "result": "HR 0.79 (0.69–0.90), P<0.001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Total HFH HR 0.73 (0.61–0.88); effect mainly on HFH",
+      "pdf": "2021-emperor-preserved-anker-nejm.pdf",
+      "extracted_from": "full_text",
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "71.8±9.3",
+          "control": "71.9±9.6"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "1338 (44.6)",
+          "control": "1338 (44.7)"
+        },
+        {
+          "label": "White / Black / Asian, %",
+          "intervention": "76.3 / 4.4 / 13.8",
+          "control": "75.4 / 4.2 / 13.7"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "54.3±8.8",
+          "control": "54.3±8.8"
+        },
+        {
+          "label": "LVEF >40–<50 / 50–<60 / ≥60, %",
+          "intervention": "33.2 / 34.3 / 32.5",
+          "control": "33.0 / 34.4 / 32.5"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR)",
+          "intervention": "994 (501–1740)",
+          "control": "946 (498–1725)"
+        },
+        {
+          "label": "NYHA II / III, %",
+          "intervention": "81.1 / 18.4",
+          "control": "81.9 / 17.8"
+        },
+        {
+          "label": "Ischaemic, %",
+          "intervention": "36.0",
+          "control": "34.7"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "48.9",
+          "control": "49.2"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "51.5",
+          "control": "50.6"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "90.8",
+          "control": "90.4"
+        },
+        {
+          "label": "eGFR, ml/min/1.73 m² (mean±SD)",
+          "intervention": "60.6±19.8",
+          "control": "60.6±19.9"
+        },
+        {
+          "label": "BMI (mean±SD)",
+          "intervention": "29.77±5.8",
+          "control": "29.90±5.9"
+        },
+        {
+          "label": "RAS inhibitor ± neprilysin inhibitor / of which ARNI, %",
+          "intervention": "81.0 / 2.2",
+          "control": "80.4 / 2.3"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "37.3",
+          "control": "37.6"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "86.7",
+          "control": "85.9"
+        },
+        {
+          "label": "Digitalis, %",
+          "intervention": "9.8",
+          "control": "8.8"
+        }
+      ],
+      "arms": {
+        "intervention": "Empagliflozin (n=2997)",
+        "control": "Placebo (n=2991)"
+      },
+      "doses": [
+        {
+          "label": "Empagliflozin",
+          "value": "Fixed 10 mg od"
+        },
+        {
+          "label": "Discontinued for reasons other than death",
+          "value": "23% overall, similar between groups"
+        }
+      ],
+      "table_source": "NEJM 2021;385:1451 — Table 1; Supplementary Appendix Table S2 (cardiovascular medications)",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 244
+        }
+      ],
+      "verified": "2026-10-24"
+    },
+    {
+      "id": "deliver",
+      "name": "DELIVER",
+      "year": 2022,
+      "category": "HFpEF / LVEF >40% drugs",
+      "phenotype": "LVEF >40%",
+      "doi": "10.1056/NEJMoa2206286",
+      "pmid": "36027570",
+      "title": "Dapagliflozin in Heart Failure with Mildly Reduced or Preserved Ejection Fraction",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 6263,
+      "follow_up": "median 2.3 years",
+      "population": "LVEF >40% (including improved LVEF previously ≤40%)",
+      "intervention": "Dapagliflozin 10 mg od",
+      "control": "Placebo",
+      "primary_outcome": "Worsening HF or CV death",
+      "result": "HR 0.82 (0.73–0.92), P<0.001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Worsening HF HR 0.79 (0.69–0.91); CV death HR 0.88 (0.74–1.05)",
+      "pdf": "2022-deliver-solomon-nejm.pdf",
+      "extracted_from": "full_text",
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "71.8±9.6",
+          "control": "71.5±9.5"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "1364 (43.6)",
+          "control": "1383 (44.2)"
+        },
+        {
+          "label": "White / Asian / Black, %",
+          "intervention": "70.7 / 20.1 / 2.6",
+          "control": "71.0 / 20.6 / 2.5"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "54.0±8.6",
+          "control": "54.3±8.9"
+        },
+        {
+          "label": "LVEF ≤49 / 50–59 / ≥60, %",
+          "intervention": "34.1 / 36.2 / 29.7",
+          "control": "33.5 / 35.9 / 30.7"
+        },
+        {
+          "label": "Previous LVEF ≤40% (improved EF), %",
+          "intervention": "18.3",
+          "control": "18.5"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR) — in AF/flutter",
+          "intervention": "1408 (956–2256)",
+          "control": "1387 (965.5–2180.5)"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR) — not in AF/flutter",
+          "intervention": "729 (472–1299)",
+          "control": "704 (467–1265)"
+        },
+        {
+          "label": "NYHA II / III / IV, %",
+          "intervention": "73.9 / 25.8 / 0.3",
+          "control": "76.6 / 23.1 / 0.3"
+        },
+        {
+          "label": "Type 2 diabetes, %",
+          "intervention": "44.7",
+          "control": "44.9"
+        },
+        {
+          "label": "AF/flutter history, %",
+          "intervention": "56.1",
+          "control": "57.3"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "88.0",
+          "control": "89.3"
+        },
+        {
+          "label": "eGFR, ml/min/1.73 m² (mean±SD)",
+          "intervention": "61±19",
+          "control": "61±19"
+        },
+        {
+          "label": "SBP, mmHg (mean±SD)",
+          "intervention": "128±15",
+          "control": "128±15"
+        },
+        {
+          "label": "BMI ≥30, %",
+          "intervention": "44.6",
+          "control": "44.5"
+        },
+        {
+          "label": "ACE inhibitor / ARB / ARNI, %",
+          "intervention": "36.5 / 36.2 / 5.3",
+          "control": "36.7 / 36.4 / 4.3"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "82.8",
+          "control": "82.5"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "42.8",
+          "control": "42.4"
+        },
+        {
+          "label": "Loop diuretic, %",
+          "intervention": "76.7",
+          "control": "76.9"
+        }
+      ],
+      "arms": {
+        "intervention": "Dapagliflozin (n=3131)",
+        "control": "Placebo (n=3132)"
+      },
+      "doses": [
+        {
+          "label": "Dapagliflozin",
+          "value": "Fixed 10 mg od"
+        },
+        {
+          "label": "Discontinued for reasons other than death",
+          "value": "14.2% dapagliflozin vs 14.1% placebo"
+        }
+      ],
+      "table_source": "NEJM 2022;387:1089 — Table 1; Supplementary Appendix Table S4 (NT-proBNP, AF, background therapy)",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 245
+        }
+      ],
+      "verified": "2026-10-24"
+    },
+    {
+      "id": "finearts-hf",
+      "name": "FINEARTS-HF",
+      "year": 2024,
+      "category": "HFpEF / LVEF >40% drugs",
+      "phenotype": "LVEF ≥40%",
+      "doi": "10.1056/NEJMoa2407107",
+      "pmid": "39225278",
+      "title": "Finerenone in Heart Failure with Mildly Reduced or Preserved Ejection Fraction",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 6001,
+      "follow_up": "median 32 months",
+      "population": "LVEF ≥40%",
+      "intervention": "Finerenone, max 20 or 40 mg od (eGFR-dependent)",
+      "control": "Placebo",
+      "primary_outcome": "Total worsening HF events and CV death",
+      "result": "Rate ratio 0.84 (0.74–0.95), P=0.007",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Total worsening HF events RR 0.82 (0.71–0.94); CV death HR 0.93 (0.78–1.11); more hyperkalaemia",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 257
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2024-finearts-hf-solomon-nejm.pdf",
+      "arms": {
+        "intervention": "Finerenone (n=3003)",
+        "control": "Placebo (n=2998)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "71.9±9.6",
+          "control": "72.0±9.7"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "1355 (45.1)",
+          "control": "1377 (45.9)"
+        },
+        {
+          "label": "White / Asian / Black, %",
+          "intervention": "78.8 / 16.6 / 1.6",
+          "control": "79.0 / 16.6 / 1.3"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "52.6±7.8",
+          "control": "52.5±7.8"
+        },
+        {
+          "label": "LVEF <50 / 50–<60 / ≥60, %",
+          "intervention": "36.5 / 44.3 / 19.2",
+          "control": "36.0 / 44.9 / 19.1"
+        },
+        {
+          "label": "Previous LVEF <40%, %",
+          "intervention": "4.9",
+          "control": "4.2"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR)",
+          "intervention": "1053 (467–1937)",
+          "control": "1028 (433–1963)"
+        },
+        {
+          "label": "NYHA II / III / IV, %",
+          "intervention": "69.3 / 30.1 / 0.6",
+          "control": "68.9 / 30.4 / 0.8"
+        },
+        {
+          "label": "Type 2 diabetes, %",
+          "intervention": "40.5",
+          "control": "40.8"
+        },
+        {
+          "label": "AF on baseline ECG, %",
+          "intervention": "38.8",
+          "control": "37.6"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "87.9",
+          "control": "89.6"
+        },
+        {
+          "label": "eGFR, ml/min/1.73 m² (mean±SD)",
+          "intervention": "61.9±19.4",
+          "control": "62.3±20.0"
+        },
+        {
+          "label": "UACR, mg/g (median, IQR)",
+          "intervention": "18 (7–67)",
+          "control": "19 (7–66)"
+        },
+        {
+          "label": "Serum K⁺, mmol/L (mean±SD)",
+          "intervention": "4.4±0.5",
+          "control": "4.4±0.5"
+        },
+        {
+          "label": "SBP, mmHg (mean±SD)",
+          "intervention": "129.5±15.3",
+          "control": "129.3±15.3"
+        },
+        {
+          "label": "ACE inhibitor / ARB / ARNI, %",
+          "intervention": "36.1 / 34.9 / 8.5",
+          "control": "35.8 / 35.2 / 8.6"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "84.6",
+          "control": "85.2"
+        },
+        {
+          "label": "SGLT2 inhibitor, %",
+          "intervention": "13.1",
+          "control": "14.1"
+        },
+        {
+          "label": "Loop diuretic, %",
+          "intervention": "87.2",
+          "control": "87.4"
+        }
+      ],
+      "doses": [
+        {
+          "label": "On individualised target dose at end of trial (patients continuing therapy)",
+          "value": "68.4% finerenone vs 78.4% placebo"
+        },
+        {
+          "label": "Target",
+          "value": "20 mg if eGFR ≤60, 40 mg if eGFR >60"
+        }
+      ],
+      "table_source": "NEJM 2024;391:1475 — Table 1; Results"
+    },
+    {
+      "id": "step-hfpef",
+      "name": "STEP-HFpEF",
+      "year": 2023,
+      "category": "Obesity in HFpEF",
+      "phenotype": "HFpEF + obesity",
+      "doi": "10.1056/NEJMoa2306963",
+      "pmid": "37622681",
+      "title": "Semaglutide in Patients with Heart Failure with Preserved Ejection Fraction and Obesity",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 529,
+      "follow_up": "52 weeks",
+      "population": "HFpEF, BMI ≥30",
+      "intervention": "Semaglutide 2.4 mg weekly sc",
+      "control": "Placebo",
+      "primary_outcome": "Dual: change in KCCQ-CSS; % change in body weight",
+      "result": "KCCQ-CSS +7.8 points (4.8–10.9); weight −10.7 percentage points (−11.9 to −9.4); both P<0.001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "6MWD +20.3 m (8.6–32.1); hierarchical win ratio 1.72",
+      "notes": "Symptom/weight trial — not powered for HF events.",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 315
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2023-step-hfpef-kosiborod-nejm.pdf",
+      "arms": {
+        "intervention": "Semaglutide (n=263)",
+        "control": "Placebo (n=266)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (median, IQR)",
+          "intervention": "70 (62–75)",
+          "control": "69 (62–75)"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "149 (56.7)",
+          "control": "148 (55.6)"
+        },
+        {
+          "label": "White / Black, %",
+          "intervention": "97.0 / 3.0",
+          "control": "94.7 / 4.9"
+        },
+        {
+          "label": "BMI (median, IQR)",
+          "intervention": "37.2 (33.9–41.1)",
+          "control": "36.9 (33.3–41.6)"
+        },
+        {
+          "label": "LVEF, % (median, IQR)",
+          "intervention": "57.0 (50.0–60.0)",
+          "control": "57.0 (50.0–60.0)"
+        },
+        {
+          "label": "LVEF 45–<50 / 50–59 / ≥60, %",
+          "intervention": "14.1 / 43.0 / 43.0",
+          "control": "18.0 / 38.3 / 43.6"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR)",
+          "intervention": "414.4 (229.2–1014.0)",
+          "control": "499.8 (204.7–1025.0)"
+        },
+        {
+          "label": "NYHA II / III–IV, %",
+          "intervention": "69.6 / 30.4",
+          "control": "62.8 / 37.2"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "51.3",
+          "control": "52.6"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "82.1",
+          "control": "81.6"
+        },
+        {
+          "label": "HF hospitalisation within 1 year, %",
+          "intervention": "16.0",
+          "control": "14.7"
+        },
+        {
+          "label": "SBP, mmHg (median, IQR)",
+          "intervention": "133 (122–145)",
+          "control": "132 (120–142)"
+        },
+        {
+          "label": "ACE-I, ARB or ARNI, %",
+          "intervention": "79.8",
+          "control": "80.5"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "76.4",
+          "control": "81.6"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "33.8",
+          "control": "35.7"
+        },
+        {
+          "label": "SGLT2 inhibitor, %",
+          "intervention": "3.0",
+          "control": "4.1"
+        },
+        {
+          "label": "Loop diuretic, %",
+          "intervention": "60.1",
+          "control": "64.3"
+        },
+        {
+          "label": "Diabetes",
+          "intervention": "excluded",
+          "control": "excluded"
+        }
+      ],
+      "doses": [
+        {
+          "label": "On intended 2.4 mg at week 52 (patients still on treatment)",
+          "value": "185/221 (83.7%) semaglutide; placebo 219/224 (97.8%) on intended dose"
+        }
+      ],
+      "table_source": "NEJM 2023;389:1069 — Table 1; Results"
+    },
+    {
+      "id": "step-hfpef-dm",
+      "name": "STEP-HFpEF DM",
+      "year": 2024,
+      "category": "Obesity in HFpEF",
+      "phenotype": "HFpEF + obesity + T2DM",
+      "doi": "10.1056/NEJMoa2313917",
+      "pmid": "38587233",
+      "title": "Semaglutide in Patients with Obesity-Related Heart Failure and Type 2 Diabetes",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 616,
+      "follow_up": "52 weeks",
+      "population": "HFpEF, BMI ≥30, type 2 diabetes",
+      "intervention": "Semaglutide 2.4 mg weekly sc",
+      "control": "Placebo",
+      "primary_outcome": "Dual: change in KCCQ-CSS; % change in body weight",
+      "result": "KCCQ-CSS +7.3 points (4.1–10.4); weight −6.4 percentage points (−7.6 to −5.2); both P<0.001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "6MWD +14.3 m (3.7–24.9)",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 316
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2024-step-hfpef-dm-kosiborod-nejm.pdf",
+      "arms": {
+        "intervention": "Semaglutide (n=310)",
+        "control": "Placebo (n=306)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (median, IQR)",
+          "intervention": "69.0 (62.0–74.0)",
+          "control": "70.0 (63.0–75.0)"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "128 (41.3)",
+          "control": "145 (47.4)"
+        },
+        {
+          "label": "White / Asian / Black, %",
+          "intervention": "81.0 / 14.5 / 4.2",
+          "control": "87.6 / 10.1 / 1.6"
+        },
+        {
+          "label": "BMI (median, IQR)",
+          "intervention": "36.9 (33.6–41.5)",
+          "control": "36.9 (33.5–41.1)"
+        },
+        {
+          "label": "LVEF, % (median, IQR)",
+          "intervention": "57.0 (50.0–61.0)",
+          "control": "55.0 (50.0–60.0)"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR)",
+          "intervention": "477.8 (251.2–969.2)",
+          "control": "502.3 (240.2–1114.6)"
+        },
+        {
+          "label": "NYHA II / III–IV, %",
+          "intervention": "71.9 / 28.1",
+          "control": "69.3 / 30.7"
+        },
+        {
+          "label": "Diabetes duration, yr (median, IQR)",
+          "intervention": "8.0 (3.6–14.3)",
+          "control": "8.0 (4.1–15.2)"
+        },
+        {
+          "label": "HbA1c, % (median, IQR)",
+          "intervention": "6.7 (6.2–7.4)",
+          "control": "6.9 (6.2–7.7)"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "37.7",
+          "control": "41.2"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "82.3",
+          "control": "88.6"
+        },
+        {
+          "label": "HF hospitalisation within 1 year, %",
+          "intervention": "15.8",
+          "control": "20.6"
+        },
+        {
+          "label": "ACE-I, ARB or ARNI, %",
+          "intervention": "80.3",
+          "control": "82.7"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "82.9",
+          "control": "82.7"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "33.9",
+          "control": "31.0"
+        },
+        {
+          "label": "SGLT2 inhibitor, %",
+          "intervention": "34.5",
+          "control": "31.0"
+        },
+        {
+          "label": "Loop diuretic, %",
+          "intervention": "60.0",
+          "control": "61.1"
+        }
+      ],
+      "doses": [
+        {
+          "label": "On intended 2.4 mg at week 52 (patients still on treatment)",
+          "value": "209/260 (80.4%) semaglutide; placebo 248/260 (95.4%) on intended dose"
+        }
+      ],
+      "table_source": "NEJM 2024;390:1394 — Table 1; Results"
+    },
+    {
+      "id": "summit",
+      "name": "SUMMIT",
+      "year": 2024,
+      "category": "Obesity in HFpEF",
+      "phenotype": "HFpEF + obesity",
+      "doi": "10.1056/NEJMoa2410027",
+      "pmid": "39555826",
+      "title": "Tirzepatide for Heart Failure with Preserved Ejection Fraction and Obesity",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 731,
+      "follow_up": "median 104 weeks",
+      "population": "HF, LVEF ≥50%, BMI ≥30",
+      "intervention": "Tirzepatide up to 15 mg weekly sc",
+      "control": "Placebo",
+      "primary_outcome": "Dual: CV death or worsening HF; change in KCCQ-CSS at 52 weeks",
+      "result": "HR 0.62 (0.41–0.95), P=0.026; KCCQ-CSS +6.9 (3.3–10.6), P<0.001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Worsening HF HR 0.54 (0.34–0.85); CV death 8 vs 5 patients, HR 1.58 (0.52–4.83)",
+      "notes": "Few events; the composite is driven by worsening-HF events.",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 317
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2024-summit-packer-nejm.pdf",
+      "arms": {
+        "intervention": "Tirzepatide (n=364)",
+        "control": "Placebo (n=367)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "65.5±10.5",
+          "control": "65.0±10.9"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "200 (54.9)",
+          "control": "193 (52.6)"
+        },
+        {
+          "label": "White / Asian / Black, %",
+          "intervention": "70.3 / 15.9 / 6.0",
+          "control": "69.8 / 19.9 / 3.8"
+        },
+        {
+          "label": "BMI (mean±SD)",
+          "intervention": "38.3±6.4",
+          "control": "38.2±7.0"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "61.0±6.5",
+          "control": "60.6±6.2"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR)",
+          "intervention": "196 (56–488)",
+          "control": "169 (64–476)"
+        },
+        {
+          "label": "NYHA II / III–IV, %",
+          "intervention": "72.0 / 28.0",
+          "control": "73.0 / 27.0"
+        },
+        {
+          "label": "Type 2 diabetes, %",
+          "intervention": "47.8",
+          "control": "48.5"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "26.1",
+          "control": "24.8"
+        },
+        {
+          "label": "HF hospitalisation or urgent visit in prior 12 months, %",
+          "intervention": "47.0",
+          "control": "46.9"
+        },
+        {
+          "label": "eGFR, ml/min/1.73 m² (mean±SD)",
+          "intervention": "64.5±23.7",
+          "control": "64.3±23.5"
+        },
+        {
+          "label": "SBP, mmHg (mean±SD)",
+          "intervention": "127.9±13.1",
+          "control": "128.2±13.7"
+        },
+        {
+          "label": "RAS/neprilysin inhibitor, %",
+          "intervention": "80.5",
+          "control": "80.4"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "67.3",
+          "control": "71.7"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "36.0",
+          "control": "34.1"
+        },
+        {
+          "label": "SGLT2 inhibitor, %",
+          "intervention": "19.0",
+          "control": "15.5"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "73.4",
+          "control": "73.8"
+        }
+      ],
+      "doses": [
+        {
+          "label": "On target 15 mg at final visit (patients still on treatment)",
+          "value": "212/294 (72.1%) tirzepatide"
+        },
+        {
+          "label": "Discontinued trial regimen by end of trial",
+          "value": "19.2% tirzepatide vs 21.3% placebo"
+        }
+      ],
+      "table_source": "NEJM 2025;392:427 — Table 1; Results"
+    },
+    {
+      "id": "solvd-p",
+      "name": "SOLVD-Prevention",
+      "year": 1992,
+      "category": "Stage B / post-MI",
+      "phenotype": "Stage B",
+      "doi": "10.1056/NEJM199209033271003",
+      "pmid": "1463530",
+      "title": "Effect of Enalapril on Mortality and the Development of Heart Failure in Asymptomatic Patients with Reduced Left Ventricular Ejection Fractions",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 4228,
+      "follow_up": "mean 37.4 months",
+      "population": "Asymptomatic LVEF ≤35%, not on HF drug treatment",
+      "intervention": "Enalapril 2.5–20 mg/day",
+      "control": "Placebo",
+      "primary_outcome": "All-cause mortality",
+      "result": "Risk reduction 8% (−8 to 21), P=0.30",
+      "endpoint_met": false,
+      "direction": "neutral",
+      "secondary": "Death or development of HF −29% (21–36), P<0.001; death or HFH −20% (9–30)",
+      "notes": "Main evidence for ACE-I in stage B (LVEF ≤35%).",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 136
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "1992-solvd-p-investigators-nejm.pdf",
+      "arms": {
+        "intervention": "Enalapril (n=2111)",
+        "control": "Placebo (n=2117)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean)",
+          "intervention": "59.1",
+          "control": "59.1"
+        },
+        {
+          "label": "Male, %",
+          "intervention": "88.5",
+          "control": "88.6"
+        },
+        {
+          "label": "White / Black, %",
+          "intervention": "86.4 / 9.2",
+          "control": "86.5 / 9.7"
+        },
+        {
+          "label": "Ejection fraction (mean)",
+          "intervention": "0.28",
+          "control": "0.28"
+        },
+        {
+          "label": "NYHA I / II, %",
+          "intervention": "66.3 / 33.4",
+          "control": "67.1 / 32.7"
+        },
+        {
+          "label": "Ischaemic heart disease, %",
+          "intervention": "83.5",
+          "control": "82.9"
+        },
+        {
+          "label": "Myocardial infarction, %",
+          "intervention": "80.5",
+          "control": "79.4"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "15.4",
+          "control": "15.1"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "3.9",
+          "control": "4.0"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "36.8",
+          "control": "37.3"
+        },
+        {
+          "label": "Serum creatinine, mg/dl (mean)",
+          "intervention": "1.2",
+          "control": "1.2"
+        },
+        {
+          "label": "SBP, mmHg (mean)",
+          "intervention": "125.3",
+          "control": "125.6"
+        },
+        {
+          "label": "Neither digoxin nor diuretic, %",
+          "intervention": "74.9",
+          "control": "72.3"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "16.2",
+          "control": "17.0"
+        },
+        {
+          "label": "Digoxin, %",
+          "intervention": "11.7",
+          "control": "13.2"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "24.3",
+          "control": "23.7"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Final mean daily dose, all randomised",
+          "value": "enalapril 12.7 mg"
+        },
+        {
+          "label": "Mean daily dose, patients taking enalapril",
+          "value": "16.7 mg"
+        },
+        {
+          "label": "Dose at last visit (enalapril group)",
+          "value": "2.5 mg 1.9%; 5 mg 6.9%; 10 mg 11.1%; 20 mg 56.1%"
+        }
+      ],
+      "table_source": "NEJM 1992;327:685 — Table 1 (placebo column printed first; scanned PDF, read from page image); Results"
+    },
+    {
+      "id": "save",
+      "name": "SAVE",
+      "year": 1992,
+      "category": "Stage B / post-MI",
+      "phenotype": "Stage B (post-MI)",
+      "doi": "10.1056/NEJM199209033271001",
+      "pmid": "1386652",
+      "title": "Effect of Captopril on Mortality and Morbidity in Patients with Left Ventricular Dysfunction after Myocardial Infarction",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 2231,
+      "follow_up": "mean 42 months",
+      "population": "3–16 days post-MI, LVEF ≤40%, no overt HF or ischaemic symptoms",
+      "intervention": "Captopril",
+      "control": "Placebo",
+      "primary_outcome": "All-cause mortality",
+      "result": "20% vs 25%; risk reduction 19% (3–32), P=0.019",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Severe HF −37%; HF hospitalisation −22%; recurrent MI −25%",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 138
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "1992-save-pfeffer-nejm.pdf",
+      "arms": {
+        "intervention": "Captopril (n=1115)",
+        "control": "Placebo (n=1116)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean)",
+          "intervention": "59.3",
+          "control": "59.5"
+        },
+        {
+          "label": "Sex, M/F %",
+          "intervention": "83/17",
+          "control": "82/18"
+        },
+        {
+          "label": "Radionuclide LVEF, % (mean)",
+          "intervention": "31",
+          "control": "31"
+        },
+        {
+          "label": "Killip class I, %",
+          "intervention": "60",
+          "control": "59"
+        },
+        {
+          "label": "Mean days to randomisation",
+          "intervention": "11",
+          "control": "11"
+        },
+        {
+          "label": "Previous MI, %",
+          "intervention": "36",
+          "control": "35"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "21",
+          "control": "23"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "44",
+          "control": "42"
+        },
+        {
+          "label": "Thrombolytic therapy, %",
+          "intervention": "34",
+          "control": "32"
+        },
+        {
+          "label": "SBP, mmHg (mean)",
+          "intervention": "112",
+          "control": "113"
+        },
+        {
+          "label": "Beta-blocker (within 24 h of randomisation), %",
+          "intervention": "35",
+          "control": "36"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "35",
+          "control": "35"
+        },
+        {
+          "label": "Digitalis, %",
+          "intervention": "25",
+          "control": "27"
+        },
+        {
+          "label": "Aspirin, %",
+          "intervention": "59",
+          "control": "59"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Still taking study drug at last visit (survivors)",
+          "value": "70% captopril (619/887) vs 73% placebo (612/841)"
+        },
+        {
+          "label": "Reached target 150 mg/day (of those still on drug)",
+          "value": "79% captopril (486/619) vs 90% placebo (549/612)"
+        }
+      ],
+      "table_source": "NEJM 1992;327:669 — Table 1 (placebo column printed first; scanned PDF, read from page image); Results"
+    },
+    {
+      "id": "trace",
+      "name": "TRACE",
+      "year": 1995,
+      "category": "Stage B / post-MI",
+      "phenotype": "Stage B (post-MI)",
+      "doi": "10.1056/NEJM199512213332503",
+      "pmid": "7477219",
+      "title": "A Clinical Trial of the Angiotensin-Converting–Enzyme Inhibitor Trandolapril in Patients with Left Ventricular Dysfunction after Myocardial Infarction",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 1749,
+      "follow_up": "24–50 months",
+      "population": "Days 3–7 post-MI, echo LVEF ≤35%",
+      "intervention": "Trandolapril",
+      "control": "Placebo",
+      "primary_outcome": "All-cause death",
+      "result": "34.7% vs 42.3%; RR 0.78 (0.67–0.91), P=0.001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Progression to severe HF RR 0.71 (0.56–0.89)",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 137
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "1995-trace-ber-nejm.pdf",
+      "arms": {
+        "intervention": "Trandolapril (n=876)",
+        "control": "Placebo (n=873)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean)",
+          "intervention": "67.7",
+          "control": "67.3"
+        },
+        {
+          "label": "Male, %",
+          "intervention": "72",
+          "control": "71"
+        },
+        {
+          "label": "Wall-motion index (mean; entry ≤1.2 ≈ LVEF ≤35%)",
+          "intervention": "1.0",
+          "control": "1.0"
+        },
+        {
+          "label": "Previous heart failure, %",
+          "intervention": "21",
+          "control": "23"
+        },
+        {
+          "label": "Killip class ≥2 at randomisation, %",
+          "intervention": "21",
+          "control": "21"
+        },
+        {
+          "label": "NYHA class I, %",
+          "intervention": "42",
+          "control": "40"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "13",
+          "control": "14"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "23",
+          "control": "23"
+        },
+        {
+          "label": "Previous MI, %",
+          "intervention": "37",
+          "control": "34"
+        },
+        {
+          "label": "Thrombolysis, %",
+          "intervention": "45",
+          "control": "44"
+        },
+        {
+          "label": "Mean time from infarction to randomisation, days",
+          "intervention": "4.5",
+          "control": "4.5"
+        },
+        {
+          "label": "SBP, mmHg (mean)",
+          "intervention": "122",
+          "control": "120"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "17",
+          "control": "15"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "64",
+          "control": "68"
+        },
+        {
+          "label": "Digoxin or digitalis, %",
+          "intervention": "26",
+          "control": "29"
+        },
+        {
+          "label": "Aspirin, %",
+          "intervention": "92",
+          "control": "90"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Achieved trandolapril dose",
+          "value": "Not reported (titration 1 → 2 → 4 mg od described in Methods)"
+        }
+      ],
+      "table_source": "NEJM 1995;333:1670 — Table 1; Methods"
+    },
+    {
+      "id": "capricorn",
+      "name": "CAPRICORN",
+      "year": 2001,
+      "category": "Stage B / post-MI",
+      "phenotype": "Stage B (post-MI)",
+      "doi": "10.1016/S0140-6736(00)04560-8",
+      "pmid": "11356434",
+      "title": "Effect of carvedilol on outcome after myocardial infarction in patients with left-ventricular dysfunction: the CAPRICORN randomised trial",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 1959,
+      "follow_up": "until required events accrued",
+      "population": "Acute MI, LVEF ≤40%",
+      "intervention": "Carvedilol 6.25 → 25 mg bd",
+      "control": "Placebo",
+      "primary_outcome": "All-cause mortality or CV hospital admission",
+      "result": "HR 0.92 (0.80–1.07)",
+      "endpoint_met": false,
+      "direction": "neutral",
+      "secondary": "All-cause mortality HR 0.77 (0.60–0.98), P=0.03 (quoted by ESC 2026)",
+      "notes": "ESC 2026: IV diuretics for acute HF were allowed, so not all participants had truly asymptomatic LV dysfunction.",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 139
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2001-capricorn-dargie-lancet.pdf",
+      "arms": {
+        "intervention": "Carvedilol (n=975)",
+        "control": "Placebo (n=984)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean, range)",
+          "intervention": "63 (29–88)",
+          "control": "63 (25–90)"
+        },
+        {
+          "label": "Women, n (%)",
+          "intervention": "259 (27)",
+          "control": "260 (26)"
+        },
+        {
+          "label": "LVEF, % (mean, SD)",
+          "intervention": "32.9 (6.4)",
+          "control": "32.7 (6.4)"
+        },
+        {
+          "label": "Anterior infarct, %",
+          "intervention": "59",
+          "control": "54"
+        },
+        {
+          "label": "Previous MI, %",
+          "intervention": "31",
+          "control": "29"
+        },
+        {
+          "label": "Previous diabetes, %",
+          "intervention": "21",
+          "control": "23"
+        },
+        {
+          "label": "Previous hypertension, %",
+          "intervention": "55",
+          "control": "52"
+        },
+        {
+          "label": "SBP, mmHg (mean, SD)",
+          "intervention": "121.6 (17.3)",
+          "control": "120.7 (16.1)"
+        },
+        {
+          "label": "Heart rate, bpm (mean, SD)",
+          "intervention": "77.3 (11.4)",
+          "control": "77.2 (11.3)"
+        },
+        {
+          "label": "IV diuretics during index admission, %",
+          "intervention": "35",
+          "control": "33"
+        },
+        {
+          "label": "ACE inhibitor, %",
+          "intervention": "98",
+          "control": "97"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Dose reached (patients entering maintenance, carvedilol arm, n=940)",
+          "value": "25 mg bd 692 (74%); 12.5 mg bd 103 (11%); 6.25 mg bd 65 (7%)"
+        }
+      ],
+      "table_source": "Lancet 2001;357:1385 — Table 1; Results"
+    },
+    {
+      "id": "ephesus",
+      "name": "EPHESUS",
+      "year": 2003,
+      "category": "Stage B / post-MI",
+      "phenotype": "Stage B / C (post-MI)",
+      "doi": "10.1056/NEJMoa030207",
+      "pmid": "12668699",
+      "title": "Eplerenone, a Selective Aldosterone Blocker, in Patients with Left Ventricular Dysfunction after Myocardial Infarction",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 6632,
+      "follow_up": "mean 16 months",
+      "population": "Acute MI complicated by LV dysfunction and HF (ESC 2026: LVEF ≤40% with HF signs or diabetes)",
+      "intervention": "Eplerenone 25 → 50 mg od",
+      "control": "Placebo",
+      "primary_outcome": "Co-primary: (1) all-cause death; (2) CV death or CV hospitalisation",
+      "result": "Death RR 0.85 (0.75–0.96), P=0.008; CV death/hosp RR 0.87 (0.79–0.95), P=0.002",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Sudden cardiac death RR 0.79 (0.64–0.97); serious hyperkalaemia 5.5% vs 3.9%",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 143
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2003-ephesus-pitt-nejm.pdf",
+      "arms": {
+        "intervention": "Eplerenone (n=3319)",
+        "control": "Placebo (n=3313)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "64±11",
+          "control": "64±12"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "939 (28)",
+          "control": "979 (30)"
+        },
+        {
+          "label": "White, n (%)",
+          "intervention": "2995 (90)",
+          "control": "2989 (90)"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "33±6",
+          "control": "33±6"
+        },
+        {
+          "label": "Symptoms of heart failure, %",
+          "intervention": "90",
+          "control": "90"
+        },
+        {
+          "label": "Days from MI to randomisation (mean±SD)",
+          "intervention": "7.3±3.0",
+          "control": "7.3±3.0"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "32",
+          "control": "32"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "60",
+          "control": "61"
+        },
+        {
+          "label": "Reperfusion or revascularisation, %",
+          "intervention": "45",
+          "control": "45"
+        },
+        {
+          "label": "Serum creatinine, mg/dl (mean±SD)",
+          "intervention": "1.1±0.3",
+          "control": "1.1±0.3"
+        },
+        {
+          "label": "SBP, mmHg (mean±SD)",
+          "intervention": "119±17",
+          "control": "119±17"
+        },
+        {
+          "label": "ACE inhibitor or ARB, %",
+          "intervention": "86",
+          "control": "87"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "75",
+          "control": "75"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "60",
+          "control": "61"
+        },
+        {
+          "label": "Statin, %",
+          "intervention": "47",
+          "control": "47"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Mean dose-equivalent of study medication",
+          "value": "eplerenone 42.6 mg; placebo 43.5 mg"
+        }
+      ],
+      "table_source": "NEJM 2003;348:1309 — Table 1; Results"
+    },
+    {
+      "id": "madit-ii",
+      "name": "MADIT-II",
+      "year": 2002,
+      "category": "ICD",
+      "phenotype": "HFrEF (ischaemic)",
+      "doi": "10.1056/NEJMoa013474",
+      "pmid": "11907286",
+      "title": "Prophylactic Implantation of a Defibrillator in Patients with Myocardial Infarction and Reduced Ejection Fraction",
+      "design": "RCT, open, 3:2",
+      "n": 1232,
+      "follow_up": "mean 20 months",
+      "population": "Prior MI, LVEF ≤30%; no EP testing required",
+      "intervention": "ICD",
+      "control": "Conventional medical therapy",
+      "primary_outcome": "All-cause death",
+      "result": "14.2% vs 19.8%; HR 0.69 (0.51–0.93), P=0.016",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 342
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2002-madit-ii-moss-nejm.pdf",
+      "arms": {
+        "intervention": "ICD (n=742)",
+        "control": "Conventional therapy (n=490)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "64±10",
+          "control": "65±10"
+        },
+        {
+          "label": "Male, %",
+          "intervention": "84",
+          "control": "85"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "23±5",
+          "control": "23±6"
+        },
+        {
+          "label": "NYHA I / II / III / IV (highest in prior 3 months), %",
+          "intervention": "35 / 35 / 25 / 5",
+          "control": "39 / 34 / 23 / 4"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "33",
+          "control": "38"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "9",
+          "control": "8"
+        },
+        {
+          "label": "Treatment for hypertension, %",
+          "intervention": "53",
+          "control": "53"
+        },
+        {
+          "label": "QRS ≥0.12 s / LBBB, %",
+          "intervention": "50 / 19",
+          "control": "51 / 18"
+        },
+        {
+          "label": "Coronary bypass surgery, %",
+          "intervention": "58",
+          "control": "56"
+        },
+        {
+          "label": "ACE inhibitor, %",
+          "intervention": "68",
+          "control": "72"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "70",
+          "control": "70"
+        },
+        {
+          "label": "Amiodarone, %",
+          "intervention": "13",
+          "control": "10"
+        },
+        {
+          "label": "Digitalis, %",
+          "intervention": "57",
+          "control": "57"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "72",
+          "control": "81"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Dose reached",
+          "value": "Not applicable (device trial)"
+        }
+      ],
+      "table_source": "NEJM 2002;346:877 — Table 1 (medications at last follow-up)"
+    },
+    {
+      "id": "scd-heft",
+      "name": "SCD-HeFT",
+      "year": 2005,
+      "category": "ICD",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJMoa043399",
+      "pmid": "15659722",
+      "title": "Amiodarone or an Implantable Cardioverter–Defibrillator for Congestive Heart Failure",
+      "design": "RCT, three-arm; amiodarone and placebo double-blind",
+      "n": 2521,
+      "follow_up": "median 45.5 months",
+      "population": "NYHA II–III, LVEF ≤35%; 52% ischaemic, 48% non-ischaemic",
+      "intervention": "Single-lead, shock-only ICD",
+      "control": "Placebo (third arm: amiodarone)",
+      "primary_outcome": "All-cause death",
+      "result": "ICD vs placebo HR 0.77 (97.5% CI 0.62–0.96), P=0.007",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Amiodarone vs placebo HR 1.06 (0.86–1.30); benefit varied by NYHA class",
+      "extracted_from": "full_text",
+      "demographics": [
+        {
+          "label": "Age, yr (median, IQR)",
+          "intervention": "60.1 (51.9–69.2)",
+          "control": "59.7 (51.2–67.8)"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "190 (23)",
+          "control": "192 (23)"
+        },
+        {
+          "label": "Nonwhite, n (%)",
+          "intervention": "189 (23)",
+          "control": "204 (24)"
+        },
+        {
+          "label": "LVEF, % (median, IQR)",
+          "intervention": "24.0 (19.0–30.0)",
+          "control": "25.0 (20.0–30.0)"
+        },
+        {
+          "label": "NYHA II / III (whole trial)",
+          "intervention": "70% / 30% (text, all arms)",
+          "control": "70% / 30% (text, all arms)"
+        },
+        {
+          "label": "Ischaemic / non-ischaemic (whole trial)",
+          "intervention": "52% / 48% (text, all arms)",
+          "control": "52% / 48% (text, all arms)"
+        },
+        {
+          "label": "Diabetes, n (%)",
+          "intervention": "253 (31)",
+          "control": "271 (32)"
+        },
+        {
+          "label": "AF or flutter, n (%)",
+          "intervention": "141 (17)",
+          "control": "117 (14)"
+        },
+        {
+          "label": "Hypertension, n (%)",
+          "intervention": "453 (55)",
+          "control": "478 (56)"
+        },
+        {
+          "label": "Serum creatinine, mg/dl (median, IQR)",
+          "intervention": "1.1 (0.9–1.4)",
+          "control": "1.1 (0.9–1.4)"
+        },
+        {
+          "label": "SBP, mmHg (median, IQR)",
+          "intervention": "118 (104–131)",
+          "control": "120 (108–132)"
+        },
+        {
+          "label": "ACE inhibitor or ARB at enrolment, n (%)",
+          "intervention": "783 (94)",
+          "control": "827 (98)"
+        },
+        {
+          "label": "Beta-blocker at enrolment, n (%)",
+          "intervention": "576 (69)",
+          "control": "581 (69)"
+        },
+        {
+          "label": "Digoxin at enrolment, n (%)",
+          "intervention": "552 (67)",
+          "control": "589 (70)"
+        }
+      ],
+      "table_source": "NEJM 2005;352:225 — Table 1 (amiodarone column not shown); Results",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 340
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2005-scd-heft-bardy-nejm.pdf",
+      "arms": {
+        "intervention": "ICD (n=829)",
+        "control": "Placebo (n=847)"
+      },
+      "doses": [
+        {
+          "label": "Device",
+          "value": "Single-lead, shock-only ICD"
+        },
+        {
+          "label": "Amiodarone arm (third arm, n=845)",
+          "value": "median 300 mg/day at 3 months"
+        }
+      ]
+    },
+    {
+      "id": "danish",
+      "name": "DANISH",
+      "year": 2016,
+      "category": "ICD",
+      "phenotype": "HFrEF (non-ischaemic)",
+      "doi": "10.1056/NEJMoa1608029",
+      "pmid": "27571011",
+      "title": "Defibrillator Implantation in Patients with Nonischemic Systolic Heart Failure",
+      "design": "RCT, open",
+      "n": 1116,
+      "follow_up": "median 67.6 months",
+      "population": "Symptomatic non-ischaemic systolic HF, LVEF ≤35%; 58% had CRT",
+      "intervention": "ICD",
+      "control": "Usual care",
+      "primary_outcome": "All-cause death",
+      "result": "21.6% vs 23.4%; HR 0.87 (0.68–1.12), P=0.28",
+      "endpoint_met": false,
+      "direction": "neutral",
+      "secondary": "Sudden cardiac death HR 0.50 (0.31–0.82)",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 341
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2016-danish-ber-nejm.pdf",
+      "arms": {
+        "intervention": "ICD (n=556)",
+        "control": "Control (n=560)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (median, IQR)",
+          "intervention": "64 (56–72)",
+          "control": "63 (56–70)"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "151 (27)",
+          "control": "156 (28)"
+        },
+        {
+          "label": "LVEF, % (median, IQR)",
+          "intervention": "25 (20–30)",
+          "control": "25 (20–30)"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR)",
+          "intervention": "1244 (616–2321)",
+          "control": "1110 (547–2166)"
+        },
+        {
+          "label": "NYHA II / III / IV, n (%)",
+          "intervention": "297 (53) / 252 (45) / 7 (1)",
+          "control": "300 (54) / 253 (45) / 7 (1)"
+        },
+        {
+          "label": "QRS, ms (median, IQR)",
+          "intervention": "146 (114–166)",
+          "control": "145 (110–164)"
+        },
+        {
+          "label": "Idiopathic cause, n (%)",
+          "intervention": "424 (76)",
+          "control": "425 (76)"
+        },
+        {
+          "label": "Diabetes, n (%)",
+          "intervention": "99 (18)",
+          "control": "112 (20)"
+        },
+        {
+          "label": "Permanent AF, n (%)",
+          "intervention": "135 (24)",
+          "control": "113 (20)"
+        },
+        {
+          "label": "eGFR, ml/min/1.73 m² (median, IQR)",
+          "intervention": "74 (58–91)",
+          "control": "73 (58–92)"
+        },
+        {
+          "label": "SBP, mmHg (median, IQR)",
+          "intervention": "123 (110–139)",
+          "control": "124 (111–138)"
+        },
+        {
+          "label": "ACE inhibitor or ARB, n (%)",
+          "intervention": "533 (96)",
+          "control": "544 (97)"
+        },
+        {
+          "label": "Beta-blocker, n (%)",
+          "intervention": "509 (92)",
+          "control": "517 (92)"
+        },
+        {
+          "label": "MRA, n (%)",
+          "intervention": "326 (59)",
+          "control": "320 (57)"
+        },
+        {
+          "label": "CRT, n (%)",
+          "intervention": "322 (58)",
+          "control": "323 (58)"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Background HF drugs at baseline (whole trial; % of target dose)",
+          "value": "ACE-I/ARB mean 83.3%, 65.9% on target; beta-blocker mean 70.5%, 45.7% on target"
+        },
+        {
+          "label": "Background HF drugs at 24 months (whole trial)",
+          "value": "ACE-I/ARB mean 85.2%, 67.9% on target; beta-blocker mean 79.7%, 59.1% on target"
+        }
+      ],
+      "table_source": "NEJM 2016;375:1221 — Table 1; Supplementary Appendix Table S1 (doses as % of target, both arms combined)"
+    },
+    {
+      "id": "companion",
+      "name": "COMPANION",
+      "year": 2004,
+      "category": "CRT",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJMoa032423",
+      "pmid": "15152059",
+      "title": "Cardiac-Resynchronization Therapy with or without an Implantable Defibrillator in Advanced Chronic Heart Failure",
+      "design": "RCT, 1:2:2, open",
+      "n": 1520,
+      "follow_up": "—",
+      "population": "NYHA III–IV, QRS ≥120 ms, ischaemic or non-ischaemic",
+      "intervention": "CRT-P or CRT-D + optimal pharmacological therapy",
+      "control": "Optimal pharmacological therapy",
+      "primary_outcome": "All-cause death or all-cause hospitalisation",
+      "result": "CRT-P HR 0.81, P=0.014; CRT-D HR 0.80, P=0.01",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "All-cause death: CRT-D −36% (P=0.003), CRT-P −24% (P=0.059)",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 388
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2004-companion-bristow-nejm.pdf",
+      "arms": {
+        "intervention": "CRT-P (n=617) / CRT-D (n=595)",
+        "control": "Optimal pharmacological therapy (n=308)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (median)",
+          "intervention": "67 / 66",
+          "control": "68"
+        },
+        {
+          "label": "Male, %",
+          "intervention": "67 / 67",
+          "control": "69"
+        },
+        {
+          "label": "LVEF (median)",
+          "intervention": "0.20 / 0.22",
+          "control": "0.22"
+        },
+        {
+          "label": "NYHA III, % (remainder IV)",
+          "intervention": "87 / 86",
+          "control": "82"
+        },
+        {
+          "label": "QRS, ms (median)",
+          "intervention": "160 / 160",
+          "control": "158"
+        },
+        {
+          "label": "LBBB / RBBB, %",
+          "intervention": "69 / 12; 73 / 10",
+          "control": "70 / 9"
+        },
+        {
+          "label": "Ischaemic cardiomyopathy, %",
+          "intervention": "54 / 55",
+          "control": "59"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "39 / 41",
+          "control": "45"
+        },
+        {
+          "label": "SBP, mmHg (median)",
+          "intervention": "110 / 112",
+          "control": "112"
+        },
+        {
+          "label": "ACE inhibitor or ARB, %",
+          "intervention": "89 / 90",
+          "control": "89"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "68 / 68",
+          "control": "66"
+        },
+        {
+          "label": "Loop diuretic, %",
+          "intervention": "94 / 97",
+          "control": "94"
+        },
+        {
+          "label": "Spironolactone, %",
+          "intervention": "53 / 55",
+          "control": "55"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Dose reached",
+          "value": "Not applicable (device trial)"
+        }
+      ],
+      "table_source": "NEJM 2004;350:2140 — Table 1 (three arms; medians)"
+    },
+    {
+      "id": "care-hf",
+      "name": "CARE-HF",
+      "year": 2005,
+      "category": "CRT",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJMoa050496",
+      "pmid": "15753115",
+      "title": "The Effect of Cardiac Resynchronization on Morbidity and Mortality in Heart Failure",
+      "design": "RCT, open",
+      "n": 813,
+      "follow_up": "mean 29.4 months",
+      "population": "NYHA III–IV, LVEF ≤35%, QRS ≥120 ms (120–149 ms needed echo dyssynchrony)",
+      "intervention": "CRT-P + medical therapy",
+      "control": "Medical therapy alone",
+      "primary_outcome": "Death or unplanned major CV hospitalisation",
+      "result": "39% vs 55%; HR 0.63 (0.51–0.77), P<0.001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "All-cause death 20% vs 30%, HR 0.64 (0.48–0.85)",
+      "pdf": "2005-care-hf-cleland-nejm.pdf",
+      "extracted_from": "full_text",
+      "demographics": [
+        {
+          "label": "Age, yr (median, IQR)",
+          "intervention": "67 (60–73)",
+          "control": "66 (59–72)"
+        },
+        {
+          "label": "Male, n (%)",
+          "intervention": "304 (74)",
+          "control": "293 (73)"
+        },
+        {
+          "label": "LVEF, % (median, IQR)",
+          "intervention": "25 (21–29)",
+          "control": "25 (22–29)"
+        },
+        {
+          "label": "QRS, ms (median, IQR)",
+          "intervention": "160 (152–180)",
+          "control": "160 (152–180)"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR)",
+          "intervention": "1920 (744–4288)",
+          "control": "1806 (719–3949)"
+        },
+        {
+          "label": "NYHA IV, %",
+          "intervention": "6",
+          "control": "7"
+        },
+        {
+          "label": "Ischaemic heart disease, %",
+          "intervention": "40",
+          "control": "36"
+        },
+        {
+          "label": "GFR, ml/min/1.73 m² (median, IQR)",
+          "intervention": "60 (46–73)",
+          "control": "61 (46–73)"
+        },
+        {
+          "label": "ACE-I or ARB, %",
+          "intervention": "95",
+          "control": "95"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "70",
+          "control": "74"
+        },
+        {
+          "label": "Spironolactone, %",
+          "intervention": "54",
+          "control": "59"
+        },
+        {
+          "label": "High-dose loop diuretic, %",
+          "intervention": "43",
+          "control": "44"
+        }
+      ],
+      "arms": {
+        "intervention": "CRT (n=409)",
+        "control": "Medical therapy (n=404)"
+      },
+      "table_source": "NEJM 2005;352:1539 — Table 1 (sex reported as male)",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 392
+        }
+      ],
+      "verified": "2026-10-24"
+    },
+    {
+      "id": "madit-crt",
+      "name": "MADIT-CRT",
+      "year": 2009,
+      "category": "CRT",
+      "phenotype": "HFrEF (mild)",
+      "doi": "10.1056/NEJMoa0906431",
+      "pmid": "19723701",
+      "title": "Cardiac-Resynchronization Therapy for the Prevention of Heart-Failure Events",
+      "design": "RCT, 3:2",
+      "n": 1820,
+      "follow_up": "mean 2.4 years",
+      "population": "NYHA I–II, LVEF ≤30%, QRS ≥130 ms",
+      "intervention": "CRT-D",
+      "control": "ICD alone",
+      "primary_outcome": "All-cause death or non-fatal HF event",
+      "result": "17.2% vs 25.3%; HR 0.66 (0.52–0.84), P=0.001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Driven by 41% fewer HF events, mainly QRS ≥150 ms; no mortality difference",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 397
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2009-madit-crt-moss-nejm.pdf",
+      "arms": {
+        "intervention": "CRT-D (n=1089)",
+        "control": "ICD only (n=731)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "65±11",
+          "control": "64±11"
+        },
+        {
+          "label": "Male, n (%)",
+          "intervention": "814 (74.7)",
+          "control": "553 (75.6)"
+        },
+        {
+          "label": "White / Black, %",
+          "intervention": "90.4 / 8.0",
+          "control": "90.7 / 7.7"
+        },
+        {
+          "label": "LVEF (mean±SD)",
+          "intervention": "0.24±0.05",
+          "control": "0.24±0.05"
+        },
+        {
+          "label": "Ischaemic NYHA I / ischaemic NYHA II / non-ischaemic NYHA II, %",
+          "intervention": "14.0 / 41.0 / 45.1",
+          "control": "15.5 / 39.4 / 45.1"
+        },
+        {
+          "label": "LBBB / RBBB, %",
+          "intervention": "69.9 / 12.5",
+          "control": "71.3 / 12.6"
+        },
+        {
+          "label": "QRS ≥150 ms, %",
+          "intervention": "64.2",
+          "control": "65.1"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "30.2",
+          "control": "30.6"
+        },
+        {
+          "label": "AF >1 month before enrolment, %",
+          "intervention": "11.1",
+          "control": "12.6"
+        },
+        {
+          "label": "Treatment for hypertension, %",
+          "intervention": "63.7",
+          "control": "63.2"
+        },
+        {
+          "label": "Creatinine, mg/dl (mean±SD)",
+          "intervention": "1.2±0.4",
+          "control": "1.2±0.4"
+        },
+        {
+          "label": "SBP, mmHg (mean±SD)",
+          "intervention": "124±17",
+          "control": "121±18"
+        },
+        {
+          "label": "ACE inhibitor / ARB, %",
+          "intervention": "77.0 / 20.8",
+          "control": "77.0 / 20.2"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "93.3",
+          "control": "93.2"
+        },
+        {
+          "label": "Aldosterone antagonist, %",
+          "intervention": "32.3",
+          "control": "30.9"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "75.7",
+          "control": "72.9"
+        },
+        {
+          "label": "Digitalis, %",
+          "intervention": "26.7",
+          "control": "24.2"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Dose reached",
+          "value": "Not applicable (device trial)"
+        }
+      ],
+      "table_source": "NEJM 2009;361:1329 — Table 1 (ICD-only column printed first)"
+    },
+    {
+      "id": "raft",
+      "name": "RAFT",
+      "year": 2010,
+      "category": "CRT",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJMoa1009540",
+      "pmid": "21073365",
+      "title": "Cardiac-Resynchronization Therapy for Mild-to-Moderate Heart Failure",
+      "design": "RCT",
+      "n": 1798,
+      "follow_up": "mean 40 months",
+      "population": "NYHA II–III, LVEF ≤30%, QRS ≥120 ms or paced ≥200 ms",
+      "intervention": "CRT-D",
+      "control": "ICD alone",
+      "primary_outcome": "All-cause death or HFH",
+      "result": "33.2% vs 40.3%; HR 0.75 (0.64–0.87), P<0.001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Death HR 0.75 (0.62–0.91); more adverse events at 30 days (124 vs 58)",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 398
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2010-raft-tang-nejm.pdf",
+      "arms": {
+        "intervention": "ICD–CRT (n=894)",
+        "control": "ICD (n=904)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "66.1±9.3",
+          "control": "66.2±9.4"
+        },
+        {
+          "label": "Male, n (%)",
+          "intervention": "758 (84.8)",
+          "control": "732 (81.0)"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "22.6±5.4",
+          "control": "22.6±5.1"
+        },
+        {
+          "label": "NYHA II / III, %",
+          "intervention": "79.2 / 20.8",
+          "control": "80.8 / 19.2"
+        },
+        {
+          "label": "Ischaemic, %",
+          "intervention": "68.7",
+          "control": "64.9"
+        },
+        {
+          "label": "Intrinsic QRS, ms (mean±SD)",
+          "intervention": "157±23.6",
+          "control": "158.3±24.0"
+        },
+        {
+          "label": "LBBB / RBBB / ventricular paced, %",
+          "intervention": "72.9 / 7.6 / 7.6",
+          "control": "71.1 / 10.3 / 7.4"
+        },
+        {
+          "label": "Permanent AF or flutter, %",
+          "intervention": "12.8",
+          "control": "12.7"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "32.8",
+          "control": "34.6"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "45.0",
+          "control": "43.9"
+        },
+        {
+          "label": "HF hospitalisation in previous 6 months, %",
+          "intervention": "26.6",
+          "control": "24.7"
+        },
+        {
+          "label": "ACE inhibitor or ARB, %",
+          "intervention": "96.1",
+          "control": "97.1"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "90.4",
+          "control": "89.0"
+        },
+        {
+          "label": "Spironolactone, %",
+          "intervention": "41.6",
+          "control": "41.8"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "84.7",
+          "control": "83.6"
+        },
+        {
+          "label": "Digoxin, %",
+          "intervention": "33.7",
+          "control": "35.3"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Dose reached",
+          "value": "Not applicable (device trial)"
+        }
+      ],
+      "table_source": "NEJM 2010;363:2385 — Table 1 (ICD column printed first)"
+    },
+    {
+      "id": "budapest-crt",
+      "name": "BUDAPEST-CRT Upgrade",
+      "year": 2023,
+      "category": "CRT",
+      "phenotype": "HFrEF, RV-pacing",
+      "doi": "10.1093/eurheartj/ehad591",
+      "pmid": "37632437",
+      "title": "Upgrade of right ventricular pacing to cardiac resynchronization therapy in heart failure: a randomized trial",
+      "design": "RCT, 3:2, open",
+      "n": 360,
+      "follow_up": "median 12.4 months",
+      "population": "NYHA II–IVa HFrEF with pacemaker or ICD, RV pacing ≥20%, paced QRS ≥150 ms",
+      "intervention": "Upgrade to CRT-D",
+      "control": "ICD",
+      "primary_outcome": "Death, HFH or <15% LVESV reduction at 12 months",
+      "result": "OR 0.11 (0.06–0.19), P<.001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "Death or HFH 10% vs 32%, HR 0.27 (0.16–0.47)",
+      "pdf": "2023-budapest-crt-merkely-ehj.pdf",
+      "extracted_from": "full_text",
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "72.9±7.3",
+          "control": "72.6±8.3"
+        },
+        {
+          "label": "Male, n (%)",
+          "intervention": "185 (86.1)",
+          "control": "135 (93.1)"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "24.7±6.8",
+          "control": "25.0±6.3"
+        },
+        {
+          "label": "NYHA II / III / IVa, %",
+          "intervention": "48.8 / 47.0 / 4.2",
+          "control": "44.1 / 53.8 / 2.1"
+        },
+        {
+          "label": "Ischaemic aetiology, %",
+          "intervention": "59.1",
+          "control": "56.6"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "38.6",
+          "control": "31.0"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "54.0",
+          "control": "60.0"
+        },
+        {
+          "label": "HFH in prior 12 months, %",
+          "intervention": "47.0",
+          "control": "53.1"
+        },
+        {
+          "label": "ACE-I / ARB / ARNI, %",
+          "intervention": "73.0 / 20.0 / 5.1",
+          "control": "74.5 / 15.9 / 6.9"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "91.6",
+          "control": "90.3"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "62.3",
+          "control": "62.8"
+        },
+        {
+          "label": "Loop diuretic, %",
+          "intervention": "79.1",
+          "control": "81.4"
+        }
+      ],
+      "arms": {
+        "intervention": "CRT-D upgrade (n=215)",
+        "control": "ICD (n=145)"
+      },
+      "table_source": "Eur Heart J 2023;44:4259 — Table 1 (sex reported as male)",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 412
+        }
+      ],
+      "verified": "2026-10-24"
+    },
+    {
+      "id": "affirm-ahf",
+      "name": "AFFIRM-AHF",
+      "year": 2020,
+      "category": "Iron deficiency",
+      "phenotype": "HFrEF, post-acute",
+      "doi": "10.1016/S0140-6736(20)32339-4",
+      "pmid": "33197395",
+      "title": "Ferric carboxymaltose for iron deficiency at discharge after acute heart failure: a multicentre, double-blind, randomised, controlled trial",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 1132,
+      "follow_up": "52 weeks",
+      "population": "Hospitalised for acute HF, LVEF <50%, iron deficiency (ferritin <100, or 100–299 with TSAT <20%)",
+      "intervention": "IV ferric carboxymaltose",
+      "control": "Placebo",
+      "primary_outcome": "Total HFH and CV death",
+      "result": "RR 0.79 (0.62–1.01), P=0.059",
+      "endpoint_met": false,
+      "direction": "neutral",
+      "secondary": "Total HFH RR 0.74 (0.58–0.94); CV death HR 0.96 (0.70–1.32)",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 496
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2020-affirm-ahf-ponikowski-lancet.pdf",
+      "arms": {
+        "intervention": "Ferric carboxymaltose (n=558)",
+        "control": "Placebo (n=550)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean, SD)",
+          "intervention": "71.2 (10.8)",
+          "control": "70.9 (11.1)"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "244 (44)",
+          "control": "250 (45)"
+        },
+        {
+          "label": "White, %",
+          "intervention": "95",
+          "control": "95"
+        },
+        {
+          "label": "LVEF, % (mean, SD)",
+          "intervention": "32.6 (9.6)",
+          "control": "32.7 (10.0)"
+        },
+        {
+          "label": "LVEF <25 / 25–39 / 40–49%, %",
+          "intervention": "19 / 52 / 30",
+          "control": "22 / 44 / 33"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR)",
+          "intervention": "4743 (2781–8128)",
+          "control": "4684 (2785–8695)"
+        },
+        {
+          "label": "NYHA I / II / III / IV, %",
+          "intervention": "3 / 46 / 49 / 3",
+          "control": "1 / 44 / 50 / 4"
+        },
+        {
+          "label": "Ischaemic cause, %",
+          "intervention": "47",
+          "control": "47"
+        },
+        {
+          "label": "Newly diagnosed HF at index admission, %",
+          "intervention": "27",
+          "control": "30"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "41",
+          "control": "44"
+        },
+        {
+          "label": "AF or flutter, %",
+          "intervention": "56",
+          "control": "55"
+        },
+        {
+          "label": "Hypertension, %",
+          "intervention": "84",
+          "control": "86"
+        },
+        {
+          "label": "eGFR <60, %",
+          "intervention": "52",
+          "control": "52"
+        },
+        {
+          "label": "Haemoglobin, g/dL (mean, SD)",
+          "intervention": "12.3 (1.6)",
+          "control": "12.1 (1.6)"
+        },
+        {
+          "label": "Ferritin, ng/mL (mean, SD)",
+          "intervention": "83.9 (62.2)",
+          "control": "88.5 (68.6)"
+        },
+        {
+          "label": "TSAT, % (mean, SD)",
+          "intervention": "15.2 (8.3)",
+          "control": "14.2 (7.5)"
+        },
+        {
+          "label": "ACE inhibitor / ARB / ARNI, %",
+          "intervention": "53 / 17 / 6",
+          "control": "51 / 18 / 7"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "81",
+          "control": "84"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "67",
+          "control": "64"
+        },
+        {
+          "label": "Loop diuretic, %",
+          "intervention": "87",
+          "control": "85"
+        },
+        {
+          "label": "ICD / CRT, %",
+          "intervention": "12 / 6",
+          "control": "12 / 5"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Mean total ferric carboxymaltose dose",
+          "value": "1352 mg (SD 568), up to 24 weeks"
+        }
+      ],
+      "table_source": "Lancet 2020;396:1895 — Table 1; Results"
+    },
+    {
+      "id": "ironman",
+      "name": "IRONMAN",
+      "year": 2022,
+      "category": "Iron deficiency",
+      "phenotype": "HFrEF",
+      "doi": "10.1016/S0140-6736(22)02083-9",
+      "pmid": "36347265",
+      "title": "Intravenous ferric derisomaltose in patients with heart failure and iron deficiency in the UK (IRONMAN): an investigator-initiated, prospective, randomised, open-label, blinded-endpoint trial",
+      "design": "RCT, open label, blinded endpoint (PROBE)",
+      "n": 1137,
+      "follow_up": "median 2.7 years",
+      "population": "LVEF ≤45%, TSAT <20% or ferritin <100 µg/L",
+      "intervention": "IV ferric derisomaltose",
+      "control": "Usual care",
+      "primary_outcome": "Recurrent HFH and CV death",
+      "result": "RR 0.82 (0.66–1.02), P=0.070",
+      "endpoint_met": false,
+      "direction": "neutral",
+      "notes": "COVID-19 sensitivity analysis was prespecified; open-label design.",
+      "pdf": "2022-ironman-kalra-lancet.pdf",
+      "extracted_from": "full_text",
+      "demographics": [
+        {
+          "label": "Age, yr (median, IQR)",
+          "intervention": "73.2 (66.7–80.1)",
+          "control": "73.5 (67.1–79.1)"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "142 (25)",
+          "control": "158 (28)"
+        },
+        {
+          "label": "White / Black / Asian, %",
+          "intervention": "91 / 2 / 6",
+          "control": "92 / 1 / 5"
+        },
+        {
+          "label": "LVEF, % (median, IQR)",
+          "intervention": "32 (25–37)",
+          "control": "35 (26–38)"
+        },
+        {
+          "label": "NYHA II / III / IV, %",
+          "intervention": "58 / 40 / 2",
+          "control": "56 / 42 / 2"
+        },
+        {
+          "label": "Ischaemic, %",
+          "intervention": "58",
+          "control": "56"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "44",
+          "control": "47"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "50",
+          "control": "44"
+        },
+        {
+          "label": "Haemoglobin, g/dL (median)",
+          "intervention": "12.1",
+          "control": "12.1"
+        },
+        {
+          "label": "TSAT, % (median)",
+          "intervention": "15",
+          "control": "15"
+        },
+        {
+          "label": "Ferritin, µg/L (median)",
+          "intervention": "49.0",
+          "control": "50.0"
+        },
+        {
+          "label": "eGFR, ml/min/1.73 m² (median)",
+          "intervention": "51.7",
+          "control": "50.1"
+        },
+        {
+          "label": "ACE-I/ARB/ARNI, %",
+          "intervention": "85",
+          "control": "88"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "88",
+          "control": "90"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "57",
+          "control": "54"
+        },
+        {
+          "label": "SGLT2i, %",
+          "intervention": "3",
+          "control": "2"
+        },
+        {
+          "label": "ICD / CRT, %",
+          "intervention": "16 / 22",
+          "control": "13 / 21"
+        }
+      ],
+      "arms": {
+        "intervention": "Ferric derisomaltose (n=569)",
+        "control": "Usual care (n=568)"
+      },
+      "doses": [
+        {
+          "label": "Mean total ferric derisomaltose dose",
+          "value": "Year 1 1978 mg (SD 949); year 2 427 mg (728); year 3 314 mg (702)"
+        }
+      ],
+      "table_source": "Lancet 2022;400:2199 — Table 1; Results (dosing)",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 879
+        }
+      ],
+      "verified": "2026-10-24"
+    },
+    {
+      "id": "heart-fid",
+      "name": "HEART-FID",
+      "year": 2023,
+      "category": "Iron deficiency",
+      "phenotype": "HFrEF",
+      "doi": "10.1056/NEJMoa2304968",
+      "pmid": "37632463",
+      "title": "Ferric Carboxymaltose in Heart Failure with Iron Deficiency",
+      "design": "RCT, double-blind, placebo-controlled",
+      "n": 3065,
+      "follow_up": "12 months (hierarchical)",
+      "population": "Ambulatory HF, LVEF ≤40%, iron deficiency",
+      "intervention": "IV ferric carboxymaltose, re-dosed 6-monthly as needed",
+      "control": "Placebo",
+      "primary_outcome": "Hierarchical: death (12 mo), HFH (12 mo), 6MWD change (6 mo)",
+      "result": "Win ratio 1.10 (99% CI 0.99–1.23), P=0.02 against a significance level of 0.01",
+      "endpoint_met": false,
+      "direction": "neutral",
+      "secondary": "Death 8.6% vs 10.3%",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 881
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2023-heart-fid-mentz-nejm.pdf",
+      "arms": {
+        "intervention": "Ferric carboxymaltose (n=1532)",
+        "control": "Placebo (n=1533)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "68.6±10.9",
+          "control": "68.6±11.2"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "506 (33.0)",
+          "control": "531 (34.6)"
+        },
+        {
+          "label": "White / Black, %",
+          "intervention": "86.4 / 10.6",
+          "control": "86.4 / 10.4"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "30.8±7.0",
+          "control": "30.6±7.3"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (median, IQR)",
+          "intervention": "1485.5 (727.1–3044.5)",
+          "control": "1423.6 (710.0–2883.8)"
+        },
+        {
+          "label": "NYHA II / III / IV, %",
+          "intervention": "52.0 / 46.4 / 1.4",
+          "control": "53.5 / 45.2 / 1.2"
+        },
+        {
+          "label": "Ischaemic, %",
+          "intervention": "61.2",
+          "control": "58.7"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "45.3",
+          "control": "45.1"
+        },
+        {
+          "label": "AF or flutter, %",
+          "intervention": "44.1",
+          "control": "43.3"
+        },
+        {
+          "label": "eGFR, ml/min/1.73 m² (mean±SD)",
+          "intervention": "58.7±21.8",
+          "control": "60.8±22.3"
+        },
+        {
+          "label": "Haemoglobin, g/dl (mean±SD)",
+          "intervention": "12.6±1.4",
+          "control": "12.5±1.4"
+        },
+        {
+          "label": "Ferritin, µg/L (mean±SD)",
+          "intervention": "56.0±47.3",
+          "control": "57.3±51.4"
+        },
+        {
+          "label": "TSAT, % (mean±SD)",
+          "intervention": "23.9±11.2",
+          "control": "23.0±10.3"
+        },
+        {
+          "label": "ACE inhibitor or ARB / ARNI, %",
+          "intervention": "58.8 / 30.1",
+          "control": "60.3 / 29.2"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "92.4",
+          "control": "92.6"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "56.0",
+          "control": "55.3"
+        },
+        {
+          "label": "SGLT2 inhibitor, %",
+          "intervention": "7.7",
+          "control": "7.2"
+        },
+        {
+          "label": "ICD / CRT, %",
+          "intervention": "32.3 / 15.0",
+          "control": "31.6 / 15.1"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Cumulative FCM dose, overall (mean±SD)",
+          "value": "2316.9±1366.0 mg"
+        },
+        {
+          "label": "Cumulative FCM dose, year 1 (mean±SD)",
+          "value": "1808.9±680.3 mg"
+        },
+        {
+          "label": "Re-dosing withheld for iron repletion at day 180 (FCM arm)",
+          "value": "1008/1232 (81.8%) given placebo instead"
+        }
+      ],
+      "table_source": "NEJM 2023;389:975 — Table 1; Supplementary Appendix Tables S2 (ischaemic, diabetes, AF, eGFR) and S3 (dosing)"
+    },
+    {
+      "id": "castle-af",
+      "name": "CASTLE-AF",
+      "year": 2018,
+      "category": "Atrial fibrillation",
+      "phenotype": "HFrEF + AF",
+      "doi": "10.1056/NEJMoa1707855",
+      "pmid": "29385358",
+      "title": "Catheter Ablation for Atrial Fibrillation with Heart Failure",
+      "design": "RCT, open",
+      "n": 363,
+      "follow_up": "median 37.8 months",
+      "population": "Symptomatic paroxysmal/persistent AF, NYHA II–IV, LVEF ≤35%, ICD in situ",
+      "intervention": "Catheter ablation",
+      "control": "Medical therapy (rate or rhythm control)",
+      "primary_outcome": "All-cause death or worsening-HF hospitalisation",
+      "result": "28.5% vs 44.6%; HR 0.62 (0.43–0.87), P=0.007",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "All-cause death HR 0.53 (0.32–0.86)",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 674
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2018-castle-af-marrouche-nejm.pdf",
+      "arms": {
+        "intervention": "Ablation (n=179)",
+        "control": "Medical therapy (n=184)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (median, range)",
+          "intervention": "64 (56–71)",
+          "control": "64 (56–73.5)"
+        },
+        {
+          "label": "Male, n (%)",
+          "intervention": "156 (87)",
+          "control": "155 (84)"
+        },
+        {
+          "label": "LVEF, % (median, IQR)",
+          "intervention": "32.5 (25.0–38.0)",
+          "control": "31.5 (27.0–37.0)"
+        },
+        {
+          "label": "NYHA I / II / III / IV, %",
+          "intervention": "11 / 58 / 29 / 2",
+          "control": "11 / 61 / 27 / 1"
+        },
+        {
+          "label": "Ischaemic, n (%)",
+          "intervention": "72 (40)",
+          "control": "96 (52)"
+        },
+        {
+          "label": "Paroxysmal / persistent / long-standing persistent AF, %",
+          "intervention": "30 / 70 / 28",
+          "control": "35 / 65 / 30"
+        },
+        {
+          "label": "Diabetes, n (%)",
+          "intervention": "43 (24)",
+          "control": "67 (36)"
+        },
+        {
+          "label": "Hypertension, n (%)",
+          "intervention": "129 (72)",
+          "control": "136 (74)"
+        },
+        {
+          "label": "Previous MI, n (%)",
+          "intervention": "48 (27)",
+          "control": "66 (36)"
+        },
+        {
+          "label": "ACE inhibitor or ARB, n (%) — of 177 / 180 with data",
+          "intervention": "166 (94)",
+          "control": "164 (91)"
+        },
+        {
+          "label": "Beta-blocker, n (%) — of 177 / 180 with data",
+          "intervention": "165 (93)",
+          "control": "171 (95)"
+        },
+        {
+          "label": "Diuretic incl. spironolactone, n (%) — of 177 / 180 with data",
+          "intervention": "165 (93)",
+          "control": "167 (93)"
+        },
+        {
+          "label": "Digitalis, n (%) — of 177 / 180 with data",
+          "intervention": "31 (18)",
+          "control": "56 (31)"
+        },
+        {
+          "label": "Amiodarone, n (%) — of 177 / 180 with data",
+          "intervention": "55 (31)",
+          "control": "46 (26)"
+        },
+        {
+          "label": "CRT-D / ICD, %",
+          "intervention": "27 / 73",
+          "control": "28 / 72"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Dose reached",
+          "value": "Not applicable (procedural trial); HF drug doses not recorded (Table S2 footnote)"
+        }
+      ],
+      "table_source": "NEJM 2018;378:417 — Table 1; Supplementary Appendix Table S4 (comorbidities, baseline medications; MRA not reported separately)"
+    },
+    {
+      "id": "coapt",
+      "name": "COAPT",
+      "year": 2018,
+      "category": "Secondary MR",
+      "phenotype": "HFrEF + SMR",
+      "doi": "10.1056/NEJMoa1806640",
+      "pmid": "30280640",
+      "title": "Transcatheter Mitral-Valve Repair in Patients with Heart Failure",
+      "design": "RCT, open",
+      "n": 614,
+      "follow_up": "24 months",
+      "population": "Moderate-to-severe or severe secondary MR, symptomatic despite maximal GDMT",
+      "intervention": "Transcatheter mitral repair (MitraClip) + GDMT",
+      "control": "GDMT alone",
+      "primary_outcome": "All HFH within 24 months",
+      "result": "35.8% vs 67.9% per patient-year; HR 0.53 (0.40–0.70), P<0.001",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "secondary": "All-cause death at 24 months HR 0.62 (0.46–0.82)",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 751
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2018-coapt-stone-nejm.pdf",
+      "arms": {
+        "intervention": "Device + GDMT (n=302)",
+        "control": "GDMT alone (n=312)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "71.7±11.8",
+          "control": "72.8±10.5"
+        },
+        {
+          "label": "Male, n (%)",
+          "intervention": "201 (66.6)",
+          "control": "192 (61.5)"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "31.3±9.1",
+          "control": "31.3±9.6"
+        },
+        {
+          "label": "NT-proBNP, pg/ml (mean±SD; subset)",
+          "intervention": "5174.3±6566.6",
+          "control": "5943.9±8437.6"
+        },
+        {
+          "label": "NYHA II / III / IVa, %",
+          "intervention": "42.7 / 51.0 / 6.0",
+          "control": "35.4 / 54.0 / 10.6"
+        },
+        {
+          "label": "Ischaemic, %",
+          "intervention": "60.9",
+          "control": "60.6"
+        },
+        {
+          "label": "MR grade 3+ / 4+, %",
+          "intervention": "49.0 / 51.0",
+          "control": "55.3 / 44.7"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "35.1",
+          "control": "39.4"
+        },
+        {
+          "label": "AF or flutter history, %",
+          "intervention": "57.3",
+          "control": "53.2"
+        },
+        {
+          "label": "Creatinine clearance ≤60 ml/min, %",
+          "intervention": "71.6",
+          "control": "75.2"
+        },
+        {
+          "label": "HF hospitalisation within 1 year, %",
+          "intervention": "58.3",
+          "control": "56.1"
+        },
+        {
+          "label": "Previous CRT / ICD, %",
+          "intervention": "38.1 / 30.1",
+          "control": "34.9 / 32.4"
+        },
+        {
+          "label": "ACE-I, ARB or ARNI, %",
+          "intervention": "71.5",
+          "control": "62.8"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "91.1",
+          "control": "89.7"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "50.7",
+          "control": "49.7"
+        },
+        {
+          "label": "Diuretic, %",
+          "intervention": "89.4",
+          "control": "88.8"
+        }
+      ],
+      "doses": [
+        {
+          "label": "ACE-I/ARB/ARNI at 1 year",
+          "value": "76.5% device vs 63.1% control"
+        },
+        {
+          "label": "Beta-blocker dose increased >100% or started, first 12 months",
+          "value": "8.6% device vs 3.8% control"
+        },
+        {
+          "label": "Doses",
+          "value": "Absolute GDMT doses not reported; COAPT required maximally tolerated GDMT before enrolment"
+        }
+      ],
+      "table_source": "NEJM 2018;379:2307 — Table 1; Supplementary Appendix Tables S6 (medications) and S7 (changes)"
+    },
+    {
+      "id": "mitra-fr",
+      "name": "MITRA-FR",
+      "year": 2018,
+      "category": "Secondary MR",
+      "phenotype": "HFrEF + SMR",
+      "doi": "10.1056/NEJMoa1805374",
+      "pmid": "30145927",
+      "title": "Percutaneous Repair or Medical Treatment for Secondary Mitral Regurgitation",
+      "design": "RCT, open",
+      "n": 304,
+      "follow_up": "12 months",
+      "population": "Severe secondary MR (EROA >20 mm² or RVol >30 ml), LVEF 15–40%",
+      "intervention": "Percutaneous mitral repair + medical therapy",
+      "control": "Medical therapy alone",
+      "primary_outcome": "Death or unplanned HFH at 12 months",
+      "result": "54.6% vs 51.3%; OR 1.16 (0.73–1.84), P=0.53",
+      "endpoint_met": false,
+      "direction": "neutral",
+      "extracted_from": "full_text",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 714
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2018-mitra-fr-obadia-nejm.pdf",
+      "arms": {
+        "intervention": "Percutaneous repair (n=152)",
+        "control": "Medical therapy (n=152)"
+      },
+      "demographics": [
+        {
+          "label": "Age, yr (mean±SD)",
+          "intervention": "70.1±10.1",
+          "control": "70.6±9.9"
+        },
+        {
+          "label": "Male, n (%)",
+          "intervention": "120 (78.9)",
+          "control": "107 (70.4)"
+        },
+        {
+          "label": "LVEF, % (mean±SD)",
+          "intervention": "33.3±6.5",
+          "control": "32.9±6.7"
+        },
+        {
+          "label": "LVEDV, ml/m² (mean±SD)",
+          "intervention": "136.2±37.4",
+          "control": "134.5±33.1"
+        },
+        {
+          "label": "EROA, mm² (mean±SD)",
+          "intervention": "31±10",
+          "control": "31±11"
+        },
+        {
+          "label": "NT-proBNP, ng/L (median, IQR; subset)",
+          "intervention": "3407 (1948–6790)",
+          "control": "3292 (1937–6343)"
+        },
+        {
+          "label": "NYHA II / III / IV, n (%)",
+          "intervention": "56 (36.8) / 82 (53.9) / 14 (9.2)",
+          "control": "44 (28.9) / 96 (63.2) / 12 (7.9)"
+        },
+        {
+          "label": "Ischaemic cardiomyopathy, %",
+          "intervention": "62.5",
+          "control": "56.3"
+        },
+        {
+          "label": "Atrial fibrillation, %",
+          "intervention": "34.5",
+          "control": "32.7"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "32.9",
+          "control": "25.7"
+        },
+        {
+          "label": "GFR, ml/min (mean±SD)",
+          "intervention": "48.8±19.7",
+          "control": "50.2±20.1"
+        },
+        {
+          "label": "SBP, mmHg (mean±SD)",
+          "intervention": "109±16",
+          "control": "108±18"
+        },
+        {
+          "label": "ACE-I/ARB / ARNI, %",
+          "intervention": "73.0 / 10.0",
+          "control": "74.3 / 12.1"
+        },
+        {
+          "label": "Beta-blocker, %",
+          "intervention": "88.2",
+          "control": "90.8"
+        },
+        {
+          "label": "MRA, %",
+          "intervention": "56.6",
+          "control": "53.0"
+        },
+        {
+          "label": "Loop diuretic, %",
+          "intervention": "99.3",
+          "control": "98.0"
+        },
+        {
+          "label": "ICD / CRT-D, %",
+          "intervention": "31.8 / 30.5",
+          "control": "37.5 / 23.0"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Doses",
+          "value": "Not reported; medical therapy adjusted at investigators' discretion during follow-up"
+        }
+      ],
+      "table_source": "NEJM 2018;379:2297 — Table 1; Supplementary Appendix Table S2 (medical therapy)"
+    },
+    {
+      "id": "strong-hf",
+      "name": "STRONG-HF",
+      "year": 2022,
+      "category": "Care pathways",
+      "phenotype": "All LVEF",
+      "doi": "10.1016/S0140-6736(22)02076-1",
+      "pmid": "36356631",
+      "title": "Safety, tolerability and efficacy of up-titration of guideline-directed medical therapies for acute heart failure (STRONG-HF): a multinational, open-label, randomised, trial",
+      "design": "RCT, open label",
+      "n": 1078,
+      "follow_up": "180 days (stopped early)",
+      "population": "Admitted with acute HF, age 18–85, not on full-dose GDMT; stratified by LVEF ≤40% vs >40%",
+      "intervention": "High-intensity care: up-titration to 100% doses within 2 weeks; 4 visits over 2 months",
+      "control": "Usual care",
+      "primary_outcome": "HF readmission or all-cause death to day 180",
+      "result": "15.2% vs 23.3%; adjusted risk difference 8.1% (2.9–13.2), P=0.0021; risk ratio 0.66 (0.50–0.86)",
+      "endpoint_met": true,
+      "direction": "improvement",
+      "extracted_from": "full_text",
+      "demographics": [
+        {
+          "label": "Age, yr (mean, SD)",
+          "intervention": "62.9 (13.5)",
+          "control": "63.0 (13.7)"
+        },
+        {
+          "label": "Female, n (%)",
+          "intervention": "216 (40)",
+          "control": "200 (37)"
+        },
+        {
+          "label": "White, n (%)",
+          "intervention": "418 (77)",
+          "control": "414 (77)"
+        },
+        {
+          "label": "LVEF at baseline, % (mean, SD)",
+          "intervention": "36.7 (12.57)",
+          "control": "35.9 (12.47)"
+        },
+        {
+          "label": "LVEF ≤40 / >40%, %",
+          "intervention": "67 / 33",
+          "control": "68 / 32"
+        },
+        {
+          "label": "NT-proBNP at baseline, ng/L (mean, SD)",
+          "intervention": "4120.8 (3676.59)",
+          "control": "3929.2 (3213.36)"
+        },
+        {
+          "label": "NYHA I / II / III / IV one month before admission, %",
+          "intervention": "6 / 29 / 43 / 23",
+          "control": "7 / 33 / 40 / 20"
+        },
+        {
+          "label": "Ischaemic, %",
+          "intervention": "48",
+          "control": "48"
+        },
+        {
+          "label": "Diabetes, %",
+          "intervention": "28",
+          "control": "30"
+        },
+        {
+          "label": "History of AF or flutter, %",
+          "intervention": "44",
+          "control": "48"
+        },
+        {
+          "label": "Before randomisation: ACE-I / ARB / ARNI, %",
+          "intervention": "38 / 19 / 8",
+          "control": "39 / 14 / 9"
+        },
+        {
+          "label": "Before randomisation: beta-blocker, %",
+          "intervention": "34",
+          "control": "37"
+        },
+        {
+          "label": "Before randomisation: MRA, %",
+          "intervention": "94",
+          "control": "96"
+        },
+        {
+          "label": "Before randomisation: loop diuretic, %",
+          "intervention": "96",
+          "control": "95"
+        }
+      ],
+      "doses": [
+        {
+          "label": "Full dose by day 90 — RAS inhibitor",
+          "value": "278/505 (55%) vs 11/497 (2%)"
+        },
+        {
+          "label": "Full dose by day 90 — beta-blocker",
+          "value": "249 (49%) vs 20 (4%)"
+        },
+        {
+          "label": "Full dose by day 90 — MRA",
+          "value": "423 (84%) vs 231 (46%)"
+        },
+        {
+          "label": "Definition of full doses",
+          "value": "Supplementary appendix p 5"
+        }
+      ],
+      "table_source": "Lancet 2022;400:1938 — Table 1; Results (day-90 doses)",
+      "guideline_refs": [
+        {
+          "doc": "esc-hf-2026",
+          "ref": 311
+        }
+      ],
+      "verified": "2026-10-24",
+      "pdf": "2022-strong-hf-mebazaa-lancet.pdf",
+      "arms": {
+        "intervention": "High-intensity care (n=542)",
+        "control": "Usual care (n=536)"
+      }
+    }
+  ]
+}

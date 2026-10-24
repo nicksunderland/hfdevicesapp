@@ -3,6 +3,9 @@ import sources from '../../data/sources.json';
 
 const { rec } = Astro.props;
 
+const raw = import.meta.env.BASE_URL;
+const base = raw.endsWith('/') ? raw : raw + '/';
+
 const CLASS_STYLE = { 'I': 'k1', 'IIa': 'k2a', 'IIb': 'k2b', 'III': 'k3' };
 const DIR_STYLE = { 'improvement': 'dir-improve', 'neutral': 'dir-neutral', 'detrimental': 'dir-detriment' };
 const STALE_DAYS = 365;
@@ -70,6 +73,7 @@ let popoutSeq = 0;
         ) : (
           <span class={`chip ${chipClass(b)}`}>{chipLabel(b)}</span>
         )}
+        {b.lvef && <span class="ef-tag">LVEF {b.lvef}</span>}
         {b.qualifier && <span class="qual">{b.qualifier}</span>}
 
         {sourceLabel(src) && (
@@ -82,7 +86,7 @@ let popoutSeq = 0;
 
         {b.trials?.map(t => (
           <div class="trial-block">
-            <span class="trial">{t.name}{t.n ? ` · n=${t.n}` : ''}{t.doi && <a class="doi" href={`https://doi.org/${t.doi}`} target="_blank" rel="noopener noreferrer" title={`DOI: ${t.doi}`}>↗</a>}</span>
+            <span class="trial">{t.trial_id ? <a class="tlink" href={`${base}trials/#${t.trial_id}`} title="Full PICO, demographics and doses on the Key trials page">{t.name}</a> : t.name}{t.n ? ` · n=${t.n}` : ''}{t.doi && <a class="doi" href={`https://doi.org/${t.doi}`} target="_blank" rel="noopener noreferrer" title={`DOI: ${t.doi}`}>↗</a>}</span>
             {t.population && <div class="pico"><b>P</b>{t.population}</div>}
             <div class="pico"><b>I</b>{t.intervention}</div>
             <div class="pico"><b>C</b>{t.control}</div>
@@ -94,6 +98,11 @@ let popoutSeq = 0;
         {b.quote && <span class="ep"><i>“{b.quote}”</i></span>}
         {b.notes && <span class="ep">{b.notes}</span>}
         {b.caveat && <span class="caveat">{b.caveat}</span>}
+        {b.supersedes?.map(o => (
+          <span class="supersedes">
+            was {o.class ? `${o.class}${o.level ? ` ${o.level}` : ''}` : 'no recommendation'}{o.population ? ` (${o.population})` : ''} · {sourceLabel(o)}
+          </span>
+        ))}
       </div>
       );
     })}

@@ -10,9 +10,12 @@ const sourceCount = Object.keys(sources).length;
   <div class="card">
     <h3>Purpose</h3>
     <p>This site is a working reference for the pharmacological and device management of
-    heart failure, structured according to left ventricular ejection fraction band (HFrEF,
-    HFmrEF, and HFpEF) rather than by drug class or trial name, reflecting the manner in
-    which such decisions are made in clinical practice. Each recommendation is presented
+    heart failure, structured according to the 2026 ESC phenotypes — HFrEF (LVEF below 50%)
+    and HFpEF (50% and above) — rather than by drug class or trial name, reflecting the manner
+    in which such decisions are made in clinical practice. The 2021 HFmrEF band no longer
+    exists; where a recommendation formerly graded for it has been absorbed into HFrEF, the
+    former grade is shown beneath the current one. Asymptomatic stages A (at risk) and B
+    (pre-heart failure) have their own page. Each recommendation is presented
     with its Class and Level of evidence, the guideline document and section from which it
     is derived, and the supporting trial evidence. The Gaps page is a deliberate exception
     to this format: it sets out, in prose, those areas in which the guidelines are silent or
@@ -22,7 +25,9 @@ const sourceCount = Object.keys(sources).length;
   <div class="card">
     <h3>Sourcing and provenance</h3>
     <p>{sourceCount} source documents are recorded in this site's source registry, comprising
-    current ESC guidelines and their focused updates, NICE guidance, and the DVLA's
+    current ESC guidelines (including the 2026 ESC heart failure guideline, which
+    regraded every recommendation on a new A / B1 / B2 / C evidence scale), superseded ESC
+    documents retained for provenance, NICE guidance, and the DVLA's
     fitness-to-drive standards. No recommendation is included without a specific document
     and section reference. Where a guideline is silent on a given question, that silence is
     recorded as a finding in its own right, rather than inferred from an adjacent ejection
@@ -42,6 +47,11 @@ const sourceCount = Object.keys(sources).length;
     missed primary endpoint, and red for harm. This is intended to avoid the ambiguity of an
     unstructured effect-size description. Where the originating publication can be
     identified, the trial name is linked to its DOI.</p>
+    <p>The Key trials page sets out each landmark trial in the same format, together with its
+    design, baseline characteristics and the doses actually reached. Baseline values are
+    transcribed per arm exactly as the paper reports them; trials for which only the abstract
+    could be obtained are labelled as such, and their baseline tables are left empty rather
+    than filled from secondary sources.</p>
   </div>
 
   <div class="card">

@@ -1,5 +1,82 @@
 # Changelog
 
+## 2026-10-24 (later) — Key trials: full-text baseline tables and doses
+
+All 50 trial papers and 13 supplementary appendices obtained (RESHAPE-HF2 removed from the page).
+Every trial card now shows the baseline characteristics table per arm, transcribed as printed, and
+the doses actually reached, each with its table/page source. PICO and results unchanged.
+Transcription checks: every number matched against the source text (only OCR misreads in scanned
+papers failed, resolved from page images); every "n (%)" checked against arm size to detect swapped
+columns (none). Corrections: PARADIGM-HF's achieved sacubitril/valsartan dose is not reported in the
+supplement either; CONSENSUS does report a final mean enalapril dose (18.4 mg).
+
+## 2026-10-24 — ESC 2026 HF guideline; new pages: Prevention (stage A/B), Key trials
+
+New source: `esc-hf-2026` (2026 ESC Guidelines for the management of heart failure). `esc-hf-2021`
+and `esc-hf-2023-update` are kept and marked `partially_superseded_by: esc-hf-2026`. Reviewed
+row-by-row in PROPOSED.md first; the judgement calls made while applying it are listed in
+`REVIEW-2026-10-esc-hf.md`.
+
+**Classification** — HFmrEF removed. Recommendation tables are now two columns: HFrEF (LVEF <50%)
+and HFpEF (≥50%). Every former HFmrEF grade is kept as a `supersedes` (“was …”) line on the HFrEF
+cell. Per-recommendation LVEF thresholds (≤35%, ≤40%, <45%, ≥45%) are shown as an `lvef` tag.
+The EF strip, legend and About page are updated to match.
+
+**Evidence levels** — ESC 2026 uses A / B1 / B2 / C and regraded everything. Validator and legend
+accept B1/B2; older documents keep plain B.
+
+**Pharmacotherapy** — SGLT2i and MRA I A regardless of LVEF (MRA: steroidal for HFrEF, steroidal or
+finerenone for HFpEF); ACE-I or ARNI I A, switch to ARNI I B1, ARB I A; ACE-I/ARB/ARNI IIb C in HFpEF;
+loop diuretics I A; ivabradine IIa B1 (+ IIa C if beta-blocker intolerant); vericiguat IIb B1 at
+LVEF <45%; hydralazine/ISDN IIa B2 (+ IIb C); digoxin row becomes cardiac glycoside (digoxin or
+digitoxin) IIa B1 at LVEF ≤40%. New rows: FMT up-titration (I C); continuation of FMT including
+improved LVEF (I C) with gradual withdrawal (IIb C). Doses checked against Table 11 (ramipril,
+losartan, spironolactone starts; trandolapril, finerenone, digitoxin added).
+
+**Devices** — ICD ischaemic I B1, non-ischaemic IIa B1; new: secondary prevention I A (any LVEF),
+<40 days post-MI III B1, NYHA IV III C, wearable defibrillator IIb C, generator-replacement shared
+decision IIa C. CRT strata regraded (LBBB 130–149 and non-LBBB ≥150 IIa C, non-LBBB 130–149 IIb C);
+new: CRT rather than RV pacing for high-degree AV block IIa B1 (LVEF <50%), parallel FMT and CRT
+planning IIb C, AV-node ablation + CRT IIa B1. New rows: RV-pacing review (IIa C), conduction system
+pacing (no recommendation), interatrial shunt (no recommendation).
+
+**Comorbidity** — IV iron I B1 / IIa B1; exercise I B1 / I B2 (+ rehab after DHF IIa B1); HF
+management programme I B1 (+ education I A, adherence I B2); rapid up-titration I B2; vaccination
+IIa C; NP-guided titration still no recommendation. AF ablation and TEER keep their AF 2024 / Valve
+2025 grades with the HF 2026 grades alongside (IIa C; I B1 + IIb C). New rows: semaglutide or
+tirzepatide IIa B1 (LVEF ≥45%, BMI ≥30) with bariatric surgery IIb C; PA-pressure monitoring
+IIa B1 and non-invasive telemonitoring IIb B1; NSAIDs/COX-2 III B2.
+
+**New page: Prevention (stage A/B)** — `data/hf-prevention.json`: Rec Tables 1–2 (BP <130, lifestyle,
+SGLT2i and finerenone in T2DM/CKD, GLP-1 RA, statin; stage B ACE-I/ARB ≤40%, beta-blocker <50%,
+post-MI eplerenone).
+
+**New page: Key trials** — `data/hf-trials.json`, 51 trials: PICO, design, primary result,
+`endpoint_met`, secondary results, ESC 2026 reference number. Full text was obtainable for 9
+(baseline table per arm and achieved doses transcribed); the other 42 are from PubMed abstracts and
+are labelled as such, with empty baseline tables. PDFs in `trials/` (git-ignored); `trials/README.md`
+lists the naming scheme and the 42 still to download. Trial names in recommendation cells link to
+their card (`trial_id`).
+
+**Beyond guidelines** — finerenone, semaglutide, tirzepatide and digitoxin moved into graded rows;
+omecamtiv mecarbil added (no recommendation). Corrected a wrong DOI on the pooled semaglutide analysis
+(pointed to SELECT; now 10.1016/S0140-6736(24)01643-X).
+
+**Gaps** — rewritten: 12 entries, all new or rewritten (LVEF 41–49% reclassification, MRA
+population mismatch, improved EF, device thresholds vs the wider HFrEF band, ESC-vs-ESC grading
+differences, CSP, GLP-1 outcomes, iron-deficiency definition, stage B evidence, vericiguat).
+
+**Cardio-Renal-Metabolic** — ESC 2026 HF-prevention grades added as alternatives in the T2DM cells.
+
+**Corrections found while verifying** — `quoted_in_guideline` re-set against the new source (the
+2026 text does not quote the SGLT2i HRs; it does quote SCD-HeFT, MADIT-II, MADIT-CRT, COMPANION,
+VICTOR, DIGIT-HF, CAPRICORN figures). ESC 2026 describes the SCD-HeFT 23% as “vs amiodarone”; the
+paper reports it vs placebo — shown as a caveat.
+
+`verified` set to 2026-10-24 on every row checked against ESC 2026. Rows sourced to Pacing 2021,
+VA 2022, AF 2024, Valve 2025, KDIGO and DVLA were not re-read against their own documents and keep
+their earlier date.
+
 ## 2026-08-26 — new tab: Cardio-Renal-Metabolic
 
 New sources: `esc-dmvcd-2023` (2023 ESC Guidelines on cardiovascular disease in patients with

@@ -28,7 +28,7 @@ function dirClass(direction) {
       {dataset.rows.map(row => (
         <tr class={row.watch ? 'watch' : undefined}>
           <td class="therapy">{row.therapy}</td>
-          <td class="drug">
+          <td class="drug" data-label="Drug · dose">
             {row.drugs?.map(d => (
               <div>
                 <b>{d.name}</b>
@@ -38,8 +38,8 @@ function dirClass(direction) {
             ))}
             {row.drug_note && <div class="note">{row.drug_note}</div>}
           </td>
-          <td><span class="nil">{row.target_population}</span></td>
-          <td>
+          <td data-label="Target population"><span class="nil">{row.target_population}</span></td>
+          <td data-label="Evidence">
             {row.trials?.map(t => (
               <div class="trial-block">
                 <span class="trial">{t.name}{t.n ? ` · n=${t.n}` : ''}{t.doi && <a class="doi" href={`https://doi.org/${t.doi}`} target="_blank" rel="noopener noreferrer" title={`DOI: ${t.doi}`}>↗</a>}</span>
@@ -52,7 +52,7 @@ function dirClass(direction) {
             ))}
             {row.notes && <span class="ep" style="margin-top:4px">{row.notes}</span>}
           </td>
-          <td>
+          <td data-label="Status">
             <span class="stage">{row.status}</span>
             {row.status_detail && <span class="ep" style="margin-top:4px">{row.status_detail}</span>}
             {row.verified && <span class="src">verified {row.verified}</span>}

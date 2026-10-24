@@ -5,67 +5,99 @@
   "drugColumnLabel": "Agent",
   "mixedGrading": true,
   "columns": [
-    { "key": "ckd", "label": "Chronic kidney disease" },
-    { "key": "t2dm", "label": "T2DM / glycaemic-independent CVD" }
+    {
+      "key": "ckd",
+      "label": "Chronic kidney disease"
+    },
+    {
+      "key": "t2dm",
+      "label": "T2DM / glycaemic-independent CVD"
+    }
   ],
   "rows": [
     {
       "therapy": "ACE-I / ARB",
       "therapy_note": "Dosing as per Pharmacotherapy",
-      "criteria": ["See Pharmacotherapy page for HF-specific dosing and titration"],
+      "criteria": [
+        "See Pharmacotherapy page for HF-specific dosing and titration"
+      ],
       "recommendations": {
         "ckd": {
-          "class": "I", "level": "B",
-          "chip_label": "1B", "chip_style": "k1",
+          "class": "I",
+          "level": "B",
+          "chip_label": "1B",
+          "chip_style": "k1",
           "qualifier": "with diabetes, moderately-to-severely increased albuminuria (KDIGO)",
           "verbatim": "We recommend starting RASi (ACEi or ARB) for people with CKD and moderately-to-severely increased albuminuria (G1–G4, A2 and A3) with diabetes.",
-          "trials": [{
-            "name": "RENAAL / IDNT",
-            "doi": "10.1056/NEJMoa011161",
-            "population": "T2DM with diabetic nephropathy/proteinuria",
-            "intervention": "Losartan (RENAAL) or irbesartan (IDNT)",
-            "control": "Placebo, added to conventional antihypertensive treatment",
-            "outcome": "Doubling of serum creatinine, end-stage renal disease, or death",
-            "result": "Reduced, independent of blood-pressure lowering",
-            "direction": "improvement",
-            "quoted_in_guideline": false
-          }],
+          "trials": [
+            {
+              "name": "RENAAL / IDNT",
+              "doi": "10.1056/NEJMoa011161",
+              "population": "T2DM with diabetic nephropathy/proteinuria",
+              "intervention": "Losartan (RENAAL) or irbesartan (IDNT)",
+              "control": "Placebo, added to conventional antihypertensive treatment",
+              "outcome": "Doubling of serum creatinine, end-stage renal disease, or death",
+              "result": "Reduced, independent of blood-pressure lowering",
+              "direction": "improvement",
+              "quoted_in_guideline": false
+            }
+          ],
           "alternatives": [
             {
-              "class": "I", "level": "B",
-              "chip_label": "1B", "chip_style": "k1",
+              "class": "I",
+              "level": "B",
+              "chip_label": "1B",
+              "chip_style": "k1",
               "qualifier": "without diabetes, severely increased albuminuria (KDIGO)",
               "verbatim": "We recommend starting renin-angiotensin-system inhibitors (RASi) (ACEi or ARB) for people with CKD and severely increased albuminuria (G1–G4, A3) without diabetes."
             },
             {
-              "class": "IIa", "level": "C",
-              "chip_label": "2C", "chip_style": "k2a",
+              "class": "IIa",
+              "level": "C",
+              "chip_label": "2C",
+              "chip_style": "k2a",
               "qualifier": "without diabetes, moderately increased albuminuria (KDIGO)",
               "verbatim": "We suggest starting RASi (ACEi or ARB) for people with CKD and moderately increased albuminuria (G1–G4, A2) without diabetes."
             },
             {
-              "class": "I", "level": "A",
+              "class": "I",
+              "level": "A",
               "qualifier": "T2DM + CKD (ESC)",
               "verbatim": "The maximum tolerated dose of an ACE-I or ARB is recommended.",
-              "source": { "doc": "esc-dmvcd-2023", "section": "Recommendations for patients with chronic kidney disease and diabetes" }
+              "source": {
+                "doc": "esc-dmvcd-2023",
+                "section": "Recommendations for patients with chronic kidney disease and diabetes"
+              }
             },
             {
-              "class": "I", "level": null,
-              "chip_label": "Offer", "chip_style": "k1",
+              "class": "I",
+              "level": null,
+              "chip_label": "Offer",
+              "chip_style": "k1",
               "qualifier": "CKD + diabetes, ACR ≥3 mg/mmol (NICE)",
               "verbatim": "For adults with CKD and diabetes (type 1 or type 2) offer an ARB or an ACE inhibitor (titrated to the highest licensed dose that the person can tolerate) if ACR is 3 mg/mmol or more.",
-              "source": { "doc": "nice-ckd-2021", "section": "1.6.6" }
+              "source": {
+                "doc": "nice-ckd-2021",
+                "section": "1.6.6"
+              }
             }
           ],
           "caveat": "Agent matters within the class, not just \"ACE-I or ARB\": ESC's own HFrEF guideline names the ARBs with HF outcome evidence as candesartan, losartan, and valsartan, while its diabetes-CVD guideline names the ARBs with the renal outcome trials cited here as irbesartan and losartan (plus telmisartan for slowing progression from microalbuminuria), and the ACE-I renal trial as captopril rather than the enalapril used in the HFrEF trials. Losartan is the only agent named on both lists; candesartan and valsartan aren't named among the renal-trial agents, and irbesartan/telmisartan aren't named among the HFrEF-trial agents. Avoid combining an ACE-I, ARB, and direct renin inhibitor (KDIGO 1B; ESC recommends against combined ARB+ACE-I use, Class III B).",
-          "source": { "doc": "kdigo-ckd-2024", "section": "3.6.3" },
+          "source": {
+            "doc": "kdigo-ckd-2024",
+            "section": "3.6.3"
+          },
           "verified": "2026-08-26"
         },
         "t2dm": {
-          "class": "I", "level": "A",
+          "class": "I",
+          "level": "A",
           "notes": "No CKD-independent outcome trial identified; ESC frames ACE-I/ARB as first-line antihypertensive combination therapy in diabetes rather than an independent cardiometabolic-outcome recommendation. This recommendation doesn't name a specific agent, unlike the HF and CKD trial evidence (see the CKD column caveat).",
           "verbatim": "It is recommended to initiate treatment with a combination of an RAS inhibitor and a CCB or thiazide/thiazide-like diuretic.",
-          "source": { "doc": "esc-dmvcd-2023", "section": "Recommendations for blood pressure in patients with diabetes" },
+          "source": {
+            "doc": "esc-dmvcd-2023",
+            "section": "Recommendations for blood pressure in patients with diabetes"
+          },
           "verified": "2026-08-26"
         }
       }
@@ -75,59 +107,98 @@
       "therapy_note": "Dosing as per Pharmacotherapy",
       "recommendations": {
         "ckd": {
-          "class": "I", "level": "A",
-          "chip_label": "1A", "chip_style": "k1",
+          "class": "I",
+          "level": "A",
+          "chip_label": "1A",
+          "chip_style": "k1",
           "qualifier": "adults with CKD: eGFR ≥20 + albuminuria, or heart failure irrespective of albuminuria (KDIGO)",
           "verbatim": "We recommend treating adults with CKD with an SGLT2i for the following: eGFR ≥20 mL/min per 1.73 m² with urine ACR ≥200 mg/g (≥20 mg/mmol), or heart failure, irrespective of level of albuminuria.",
-          "trials": [{
-            "name": "DAPA-CKD / EMPA-KIDNEY / CREDENCE",
-            "doi": "10.1056/NEJMoa2024816",
-            "population": "CKD with or without T2D (DAPA-CKD, EMPA-KIDNEY) or T2D with albuminuric CKD (CREDENCE)",
-            "intervention": "SGLT2 inhibitor (dapagliflozin, empagliflozin, or canagliflozin)",
-            "control": "Placebo",
-            "outcome": "Kidney disease progression, kidney failure, or CV/renal death",
-            "result": "Consistent relative risk reduction of roughly 30-40% across all three trials",
-            "direction": "improvement",
-            "quoted_in_guideline": false
-          }],
+          "trials": [
+            {
+              "name": "DAPA-CKD / EMPA-KIDNEY / CREDENCE",
+              "doi": "10.1056/NEJMoa2024816",
+              "population": "CKD with or without T2D (DAPA-CKD, EMPA-KIDNEY) or T2D with albuminuric CKD (CREDENCE)",
+              "intervention": "SGLT2 inhibitor (dapagliflozin, empagliflozin, or canagliflozin)",
+              "control": "Placebo",
+              "outcome": "Kidney disease progression, kidney failure, or CV/renal death",
+              "result": "Consistent relative risk reduction of roughly 30-40% across all three trials",
+              "direction": "improvement",
+              "quoted_in_guideline": false
+            }
+          ],
           "alternatives": [
             {
-              "class": "IIa", "level": "B",
-              "chip_label": "2B", "chip_style": "k2a",
+              "class": "IIa",
+              "level": "B",
+              "chip_label": "2B",
+              "chip_style": "k2a",
               "qualifier": "eGFR 20-45, ACR <200 mg/g (KDIGO)",
               "verbatim": "We suggest treating adults with eGFR 20 to 45 mL/min per 1.73 m² with urine ACR <200 mg/g (<20 mg/mmol) with an SGLT2i."
             },
             {
-              "class": "I", "level": "A",
+              "class": "I",
+              "level": "A",
               "qualifier": "T2DM + CKD, eGFR ≥20 (ESC)",
               "verbatim": "A SGLT2 inhibitor (canagliflozin, empagliflozin, or dapagliflozin) is recommended in patients with T2DM and CKD with an eGFR ≥20 mL/min/1.73 m2 to reduce the risk of CVD and kidney failure.",
-              "source": { "doc": "esc-dmvcd-2023", "section": "Recommendations for patients with chronic kidney disease and diabetes" }
+              "source": {
+                "doc": "esc-dmvcd-2023",
+                "section": "Recommendations for patients with chronic kidney disease and diabetes"
+              }
             },
             {
-              "class": "I", "level": null,
-              "chip_label": "Offer", "chip_style": "k1",
+              "class": "I",
+              "level": null,
+              "chip_label": "Offer",
+              "chip_style": "k1",
               "qualifier": "T2DM, eGFR >30 (NICE)",
               "verbatim": "For adults with type 2 diabetes and an estimated glomerular filtration rate (eGFR) above 30 ml/min/1.73 m2: Offer modified-release metformin and an SGLT-2 inhibitor.",
-              "source": { "doc": "nice-t2dm-2026", "section": "1.18.1" }
+              "source": {
+                "doc": "nice-t2dm-2026",
+                "section": "1.18.1"
+              }
             }
           ],
-          "source": { "doc": "kdigo-ckd-2024", "section": "3.7.2" },
+          "source": {
+            "doc": "kdigo-ckd-2024",
+            "section": "3.7.2"
+          },
           "verified": "2026-08-26"
         },
         "t2dm": {
-          "class": "I", "level": "A",
+          "class": "I",
+          "level": "A",
           "qualifier": "T2DM + ASCVD, independent of HbA1c or concomitant therapy (ESC)",
           "verbatim": "SGLT2 inhibitors with proven CV benefit are recommended in patients with T2DM and ASCVD to reduce CV events, independent of baseline or target HbA1c and independent of concomitant glucose-lowering medication.",
           "alternatives": [
             {
-              "class": "I", "level": null,
-              "chip_label": "Offer", "chip_style": "k1",
+              "class": "I",
+              "level": null,
+              "chip_label": "Offer",
+              "chip_style": "k1",
               "qualifier": "T2DM + ASCVD, alongside semaglutide (NICE)",
               "verbatim": "For adults with type 2 diabetes and atherosclerotic cardiovascular disease, offer: modified-release metformin, and an SGLT-2 inhibitor, and subcutaneous semaglutide (Ozempic), up to 1 mg once a week, for its cardiovascular, renal and glycaemic benefits.",
-              "source": { "doc": "nice-t2dm-2026", "section": "1.15.1" }
+              "source": {
+                "doc": "nice-t2dm-2026",
+                "section": "1.15.1"
+              }
+            },
+            {
+              "class": "I",
+              "level": "A",
+              "qualifier": "ESC 2026 HF: T2DM with multiple ASCVD risk factors or ASCVD — to prevent HF",
+              "verbatim": "An SGLT2-I is recommended in patients with T2DM at risk of HF (multiple ASCVD risk factors or established ASCVD) to reduce the risk of HF and CV death.",
+              "verbatim_refs": "103",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "4.1.1 · Rec Table 1"
+              },
+              "verified": "2026-10-24"
             }
           ],
-          "source": { "doc": "esc-dmvcd-2023", "section": "Recommendation Table 8" },
+          "source": {
+            "doc": "esc-dmvcd-2023",
+            "section": "Recommendation Table 8"
+          },
           "verified": "2026-08-26"
         }
       }
@@ -135,101 +206,168 @@
     {
       "therapy": "MRA (nonsteroidal)",
       "therapy_note": "Finerenone — chemically distinct from the steroidal MRA on Pharmacotherapy; on Beyond Guidelines for HF",
-      "criteria": ["No ESC/NICE HF recommendation exists — included here for its independent CKD evidence"],
+      "criteria": [
+        "No ESC/NICE HF recommendation exists — included here for its independent CKD evidence"
+      ],
       "recommendations": {
         "ckd": {
-          "class": "IIa", "level": "A",
-          "chip_label": "2A", "chip_style": "k2a",
+          "class": "IIa",
+          "level": "A",
+          "chip_label": "2A",
+          "chip_style": "k2a",
           "qualifier": "T2D, eGFR >25, albuminuria despite maximum tolerated RASi (KDIGO)",
           "verbatim": "We suggest a nonsteroidal mineralocorticoid receptor antagonist with proven kidney or cardiovascular benefit for adults with T2D, an eGFR >25 mL/min per 1.73 m², normal serum potassium concentration, and albuminuria (>30 mg/g [>3 mg/mmol]) despite maximum tolerated dose of RAS inhibitor (RASi).",
-          "trials": [{
-            "name": "FIDELIO-DKD / FIGARO-DKD",
-            "doi": "10.1056/NEJMoa2025845",
-            "population": "T2D with CKD and albuminuria, on maximum tolerated RASi",
-            "intervention": "Finerenone",
-            "control": "Placebo",
-            "outcome": "CKD progression and CV events",
-            "result": "Reduced CKD progression (FIDELIO-DKD) and CV events (FIGARO-DKD)",
-            "direction": "improvement",
-            "quoted_in_guideline": false
-          }],
+          "trials": [
+            {
+              "name": "FIDELIO-DKD / FIGARO-DKD",
+              "doi": "10.1056/NEJMoa2025845",
+              "population": "T2D with CKD and albuminuria, on maximum tolerated RASi",
+              "intervention": "Finerenone",
+              "control": "Placebo",
+              "outcome": "CKD progression and CV events",
+              "result": "Reduced CKD progression (FIDELIO-DKD) and CV events (FIGARO-DKD)",
+              "direction": "improvement",
+              "quoted_in_guideline": false
+            }
+          ],
           "alternatives": [
             {
-              "class": "I", "level": "A",
+              "class": "I",
+              "level": "A",
               "qualifier": "T2DM + CKD, on top of ACE-I/ARB (ESC)",
               "verbatim": "Finerenone is recommended in addition to an ACE-I or ARB in patients with T2DM and eGFR >60 mL/min/1.73 m2 with a UACR ≥30 mg/mmol (≥300 mg/g), or eGFR 25-60 mL/min/1.73 m2 and UACR ≥3 mg/mmol (≥30 mg/g) to reduce CV events and kidney failure.",
-              "source": { "doc": "esc-dmvcd-2023", "section": "Recommendations for patients with chronic kidney disease and diabetes" }
+              "source": {
+                "doc": "esc-dmvcd-2023",
+                "section": "Recommendations for patients with chronic kidney disease and diabetes"
+              }
             }
           ],
           "notes": "NICE addresses finerenone only via a separate technology appraisal (TA877, 2023) rather than grading it directly in the CKD guideline itself — not reproduced here as we don't hold that TA's text.",
-          "source": { "doc": "kdigo-ckd-2024", "section": "3.8.1" },
+          "source": {
+            "doc": "kdigo-ckd-2024",
+            "section": "3.8.1"
+          },
           "verified": "2026-08-26"
         },
         "t2dm": {
-          "class": null, "level": null,
+          "class": null,
+          "level": null,
           "notes": "No CKD-independent recommendation identified. Finerenone's cardiovascular benefit has only been demonstrated in patients with concurrent CKD and albuminuria (FIDELIO-DKD, FIGARO-DKD) — it is not graded for diabetes alone.",
-          "source": { "doc": "kdigo-ckd-2024", "section": "3.8.1" },
-          "verified": "2026-08-26"
+          "source": {
+            "doc": "kdigo-ckd-2024",
+            "section": "3.8.1"
+          },
+          "verified": "2026-08-26",
+          "alternatives": [
+            {
+              "class": "I",
+              "level": "A",
+              "qualifier": "ESC 2026 HF: T2DM + CKD — to prevent HF (still CKD-dependent)",
+              "verbatim": "Finerenone is recommended in patients with T2DM and CKD to reduce the risk of HF.",
+              "verbatim_refs": "105–108",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "4.1.4.3 · Rec Table 1"
+              },
+              "verified": "2026-10-24"
+            }
+          ]
         }
       }
     },
     {
       "therapy": "GLP-1 / GIP receptor agonist",
       "therapy_note": "On Beyond Guidelines for HFpEF; included here for independent CKD/T2DM grading",
-      "criteria": ["No ESC/NICE HF recommendation exists — included here for its independent CKD/T2DM evidence"],
+      "criteria": [
+        "No ESC/NICE HF recommendation exists — included here for its independent CKD/T2DM evidence"
+      ],
       "recommendations": {
         "ckd": {
-          "class": "I", "level": "B",
-          "chip_label": "1B", "chip_style": "k1",
+          "class": "I",
+          "level": "B",
+          "chip_label": "1B",
+          "chip_style": "k1",
           "qualifier": "T2D + CKD, glycaemic targets not met on metformin + SGLT2i (KDIGO)",
           "verbatim": "In adults with T2D and CKD who have not achieved individualized glycemic targets despite use of metformin and SGLT2 inhibitor treatment, or who are unable to use those medications, we recommend a long-acting GLP-1 RA.",
-          "trials": [{
-            "name": "FLOW",
-            "doi": "10.1056/NEJMoa2403347",
-            "population": "T2D with CKD",
-            "intervention": "Semaglutide 1 mg weekly subcutaneous",
-            "control": "Placebo",
-            "outcome": "Kidney disease progression, kidney failure, or CV/renal death",
-            "result": "Reduced",
-            "direction": "improvement",
-            "quoted_in_guideline": false
-          }],
-          "alternatives": [
+          "trials": [
             {
-              "class": "I", "level": "A",
-              "qualifier": "eGFR >15, for glycaemic control (ESC)",
-              "verbatim": "A GLP-1 RA is recommended at eGFR >15 mL/min/1.73 m2 to achieve adequate glycaemic control, due to low risk of hypoglycaemia and beneficial effects on weight, CV risk, and albuminuria.",
-              "source": { "doc": "esc-dmvcd-2023", "section": "Recommendations for patients with chronic kidney disease and diabetes" }
+              "name": "FLOW",
+              "doi": "10.1056/NEJMoa2403347",
+              "population": "T2D with CKD",
+              "intervention": "Semaglutide 1 mg weekly subcutaneous",
+              "control": "Placebo",
+              "outcome": "Kidney disease progression, kidney failure, or CV/renal death",
+              "result": "Reduced",
+              "direction": "improvement",
+              "quoted_in_guideline": false
             }
           ],
-          "source": { "doc": "kdigo-ckd-2024", "section": "3.9.1" },
+          "alternatives": [
+            {
+              "class": "I",
+              "level": "A",
+              "qualifier": "eGFR >15, for glycaemic control (ESC)",
+              "verbatim": "A GLP-1 RA is recommended at eGFR >15 mL/min/1.73 m2 to achieve adequate glycaemic control, due to low risk of hypoglycaemia and beneficial effects on weight, CV risk, and albuminuria.",
+              "source": {
+                "doc": "esc-dmvcd-2023",
+                "section": "Recommendations for patients with chronic kidney disease and diabetes"
+              }
+            }
+          ],
+          "source": {
+            "doc": "kdigo-ckd-2024",
+            "section": "3.9.1"
+          },
           "verified": "2026-08-26"
         },
         "t2dm": {
-          "class": "I", "level": "A",
+          "class": "I",
+          "level": "A",
           "qualifier": "T2DM + ASCVD, independent of HbA1c or concomitant therapy (ESC)",
           "verbatim": "GLP-1 RAs with proven CV benefit are recommended in patients with T2DM and ASCVD to reduce CV events, independent of baseline or target HbA1c and independent of concomitant glucose-lowering medication.",
-          "trials": [{
-            "name": "LEADER",
-            "doi": "10.1056/NEJMoa1603827",
-            "population": "T2DM with high cardiovascular risk",
-            "intervention": "Liraglutide",
-            "control": "Placebo",
-            "outcome": "CV death, non-fatal MI, or non-fatal stroke",
-            "result": "Reduced",
-            "direction": "improvement",
-            "quoted_in_guideline": false
-          }],
-          "alternatives": [
+          "trials": [
             {
-              "class": "I", "level": null,
-              "chip_label": "Offer", "chip_style": "k1",
-              "qualifier": "T2DM + ASCVD, semaglutide specifically (NICE)",
-              "verbatim": "For adults with type 2 diabetes and atherosclerotic cardiovascular disease, offer: modified-release metformin, and an SGLT-2 inhibitor, and subcutaneous semaglutide (Ozempic), up to 1 mg once a week, for its cardiovascular, renal and glycaemic benefits.",
-              "source": { "doc": "nice-t2dm-2026", "section": "1.15.1" }
+              "name": "LEADER",
+              "doi": "10.1056/NEJMoa1603827",
+              "population": "T2DM with high cardiovascular risk",
+              "intervention": "Liraglutide",
+              "control": "Placebo",
+              "outcome": "CV death, non-fatal MI, or non-fatal stroke",
+              "result": "Reduced",
+              "direction": "improvement",
+              "quoted_in_guideline": false
             }
           ],
-          "source": { "doc": "esc-dmvcd-2023", "section": "Recommendation Table 8" },
+          "alternatives": [
+            {
+              "class": "I",
+              "level": null,
+              "chip_label": "Offer",
+              "chip_style": "k1",
+              "qualifier": "T2DM + ASCVD, semaglutide specifically (NICE)",
+              "verbatim": "For adults with type 2 diabetes and atherosclerotic cardiovascular disease, offer: modified-release metformin, and an SGLT-2 inhibitor, and subcutaneous semaglutide (Ozempic), up to 1 mg once a week, for its cardiovascular, renal and glycaemic benefits.",
+              "source": {
+                "doc": "nice-t2dm-2026",
+                "section": "1.15.1"
+              }
+            },
+            {
+              "class": "IIa",
+              "level": "A",
+              "qualifier": "ESC 2026 HF: GLP-1 RA, T2DM + ≥1 additional CV risk factor — to prevent HF",
+              "verbatim": "A GLP-1 RA should be considered in patients with T2DM and at least one other additional CV risk factor to reduce the risk of HF or CV death.",
+              "verbatim_refs": "71,113,114",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "4.1.1 · Rec Table 1"
+              },
+              "verified": "2026-10-24"
+            }
+          ],
+          "source": {
+            "doc": "esc-dmvcd-2023",
+            "section": "Recommendation Table 8"
+          },
           "verified": "2026-08-26"
         }
       }

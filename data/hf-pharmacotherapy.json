@@ -1,22 +1,29 @@
 {
   "id": "hf-pharmacotherapy",
   "title": "Core pharmacotherapy",
-  "subtitle": "Class / Level · trial PICO(R) and direction",
+  "subtitle": "ESC 2026 · FMT (foundational) then AMT (additional) · Class / Level · trial PICO(R)",
   "axis": "ef",
   "rows": [
     {
       "therapy": "SGLT2 inhibitor",
-      "therapy_note": "Regardless of diabetes status",
+      "therapy_note": "FMT — all phenotypes",
       "drugs": [
-        { "name": "Dapagliflozin", "start": "10 mg od", "target": "10 mg od" },
-        { "name": "Empagliflozin", "start": "10 mg od", "target": "10 mg od" }
+        {
+          "name": "Dapagliflozin",
+          "start": "10 mg od",
+          "target": "10 mg od"
+        },
+        {
+          "name": "Empagliflozin",
+          "start": "10 mg od",
+          "target": "10 mg od"
+        }
       ],
       "drug_note": "No titration",
       "recommendations": {
         "hfref": {
-          "class": "I", "level": "A",
-          "verbatim": "Dapagliflozin or empagliflozin are recommended for patients with HFrEF to reduce the risk of HF hospitalization and death.",
-          "verbatim_refs": "108,109",
+          "class": "I",
+          "level": "A",
           "trials": [
             {
               "name": "DAPA-HF",
@@ -27,7 +34,9 @@
               "outcome": "CV death or worsening HF (hospitalisation / urgent IV therapy)",
               "result": "HR 0.74 (0.65-0.85) — 26% relative risk reduction",
               "direction": "improvement",
-              "quoted_in_guideline": true
+              "quoted_in_guideline": false,
+              "trial_id": "dapa-hf",
+              "endpoint_met": true
             },
             {
               "name": "EMPEROR-Reduced",
@@ -38,46 +47,61 @@
               "outcome": "CV death or HF hospitalisation",
               "result": "HR 0.75 (0.65-0.86) — 25% relative risk reduction",
               "direction": "improvement",
-              "quoted_in_guideline": true
-            }
-          ],
-          "source": { "doc": "esc-hf-2021", "section": "5.3.5" },
-          "verified": "2026-08-26"
-        },
-        "hfmref": {
-          "class": "I", "level": "A",
-          "trials": [
+              "quoted_in_guideline": false,
+              "trial_id": "emperor-reduced",
+              "endpoint_met": true
+            },
             {
               "name": "EMPEROR-Preserved + DELIVER",
               "doi": "10.1056/NEJMoa2107038",
-              "population": "Pooled meta-analysis, LVEF >40%",
+              "population": "LVEF 41–49% now HFrEF; pooled EMPEROR-Preserved + DELIVER, LVEF >40%",
               "intervention": "Empagliflozin or dapagliflozin + OMT",
               "control": "Placebo + OMT",
               "outcome": "CV death or first HF hospitalisation",
               "result": "HR 0.80 (0.73-0.87) — 20% relative risk reduction",
               "direction": "improvement",
-              "quoted_in_guideline": true
+              "quoted_in_guideline": false
             },
             {
               "name": "EMPEROR-Preserved + DELIVER",
               "doi": "10.1056/NEJMoa2107038",
-              "population": "Pooled meta-analysis, LVEF >40%",
+              "population": "LVEF 41–49% now HFrEF; pooled EMPEROR-Preserved + DELIVER, LVEF >40%",
               "intervention": "Empagliflozin or dapagliflozin + OMT",
               "control": "Placebo + OMT",
               "outcome": "HF hospitalisation",
               "result": "HR 0.74 (0.67-0.83) — 26% relative risk reduction",
               "direction": "improvement",
-              "quoted_in_guideline": true
+              "quoted_in_guideline": false
             }
           ],
-          "verbatim": "An SGLT2 inhibitor (dapagliflozin or empagliflozin) is recommended in patients with HFmrEF to reduce the risk of HF hospitalization or CV death.",
-          "verbatim_refs": "6,8",
-          "caveat": "CV death not significantly reduced (HR 0.88, 0.77-1.00, P=.052). Benefit is driven by hospitalisation.",
-          "source": { "doc": "esc-hf-2023-update", "section": "Table 1" },
-          "verified": "2026-08-26"
+          "verbatim": "An SGLT2-I (dapagliflozin or empagliflozin) is recommended in patients with symptomatic HF independent of LVEF to reduce the risk of HFH or CV death.",
+          "verbatim_refs": "241–245,326",
+          "caveat": "CV death alone was reduced only in the trials enrolling LVEF ≤40%; in LVEF >40% the composite is driven by HFH (§6.1.2.1). That now applies to the 41–49% part of this column.",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.2.1 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "5.3.5",
+              "class": "I",
+              "level": "A",
+              "population": "HFrEF ≤40%"
+            },
+            {
+              "doc": "esc-hf-2023-update",
+              "section": "Table 1",
+              "class": "I",
+              "level": "A",
+              "population": "HFmrEF 41–49%"
+            }
+          ]
         },
         "hfpef": {
-          "class": "I", "level": "A",
+          "class": "I",
+          "level": "A",
           "trials": [
             {
               "name": "EMPEROR-Preserved",
@@ -88,7 +112,9 @@
               "outcome": "CV death or HF hospitalisation",
               "result": "HR 0.79 (0.69-0.90)",
               "direction": "improvement",
-              "quoted_in_guideline": true
+              "quoted_in_guideline": false,
+              "trial_id": "emperor-preserved",
+              "endpoint_met": true
             },
             {
               "name": "DELIVER",
@@ -99,200 +125,207 @@
               "outcome": "CV death or worsening HF",
               "result": "HR 0.82 (0.73-0.92)",
               "direction": "improvement",
-              "quoted_in_guideline": true
+              "quoted_in_guideline": false,
+              "trial_id": "deliver",
+              "endpoint_met": true
             }
           ],
-          "verbatim": "An SGLT2 inhibitor (dapagliflozin or empagliflozin) is recommended in patients with HFpEF to reduce the risk of HF hospitalization or CV death.",
-          "verbatim_refs": "6,8",
-          "caveat": "Same limitation as HFmrEF — no reduction in CV death.",
-          "source": { "doc": "esc-hf-2023-update", "section": "Table 2" },
-          "verified": "2026-08-26"
+          "verbatim": "An SGLT2-I (dapagliflozin or empagliflozin) is recommended in patients with symptomatic HF independent of LVEF to reduce the risk of HFH or CV death.",
+          "verbatim_refs": "241–245,326",
+          "caveat": "No reduction in CV death alone; benefit driven by HFH.",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.2.1 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2023-update",
+              "section": "Table 2",
+              "class": "I",
+              "level": "A",
+              "population": "HFpEF"
+            }
+          ]
         }
       }
     },
     {
-      "therapy": "ARNI",
-      "drugs": [{ "name": "Sacubitril/valsartan", "start": "49/51 mg bd", "target": "97/103 mg bd" }],
-      "drug_note": "36 h ACE-I washout",
+      "therapy": "MRA",
+      "therapy_note": "FMT — all phenotypes. Steroidal for HFrEF; steroidal or non-steroidal for HFpEF",
+      "drugs": [
+        {
+          "name": "Spironolactone",
+          "start": "12.5–25 mg od",
+          "target": "50 mg od"
+        },
+        {
+          "name": "Eplerenone",
+          "start": "25 mg od",
+          "target": "50 mg od"
+        },
+        {
+          "name": "Finerenone (HFpEF)",
+          "start": "10–20 mg od",
+          "target": "20–40 mg od"
+        }
+      ],
+      "drug_note": "Caution if K⁺ ≥5.0 mmol/L or impaired kidney function; not tested below eGFR 25. Finerenone 10→20 mg if eGFR ≤60, 20→40 mg if >60.",
       "recommendations": {
         "hfref": {
-          "class": "I", "level": "B",
-          "trials": [{
-            "name": "PARADIGM-HF",
-            "doi": "10.1056/NEJMoa1409077",
-            "population": "NYHA II-IV, elevated natriuretic peptides, tolerated an ACE-I/ARB run-in period",
-            "intervention": "Sacubitril/valsartan 97/103 mg bd",
-            "control": "Enalapril 10 mg bd",
-            "outcome": "CV death or HF hospitalisation (primary); all-cause death (secondary)",
-            "result": "Superior to enalapril — HR 0.80 (0.73-0.87) primary endpoint",
-            "direction": "improvement",
-            "quoted_in_guideline": false
-          }],
-          "verbatim": "Sacubitril/valsartan is recommended as a replacement for an ACE-I in patients with HFrEF to reduce the risk of HF hospitalization and death.",
-          "verbatim_refs": "105",
-          "notes": "Enrolled LVEF ≤40%, changed to ≤35% during the study.",
-          "source": { "doc": "esc-hf-2021", "section": "5.3.4" },
-          "verified": "2026-08-26"
-        },
-        "hfmref": {
-          "class": "IIb", "level": "C",
-          "trials": [{
-            "name": "PARAGON-HF",
-            "doi": "10.1056/NEJMoa1908655",
-            "population": "LVEF ≥45%; below-median EF (≤57%) subgroup analysed",
-            "intervention": "Sacubitril/valsartan",
-            "control": "Valsartan",
-            "outcome": "CV death and total HF hospitalisation",
-            "result": "-22% in the below-median EF stratum; trial missed its primary endpoint overall",
-            "direction": "neutral",
-            "quoted_in_guideline": true
-          }],
-          "verbatim": "Sacubitril/valsartan may be considered for patients with HFmrEF to reduce the risk of HF hospitalization and death.",
-          "verbatim_refs": "13,247",
-          "caveat": "Trial missed its primary endpoint overall; a significant EF-by-treatment interaction was observed. Enrolled EF ≥45%.",
-          "source": { "doc": "esc-hf-2021", "section": "7.3.5" },
-          "verified": "2026-08-26"
+          "class": "I",
+          "level": "A",
+          "qualifier": "steroidal MRA",
+          "trials": [
+            {
+              "name": "RALES",
+              "doi": "10.1056/NEJM199909023411001",
+              "population": "Severe HFrEF, NYHA III-IV",
+              "intervention": "Spironolactone",
+              "control": "Placebo",
+              "outcome": "All-cause mortality",
+              "result": "-30%",
+              "direction": "improvement",
+              "quoted_in_guideline": false,
+              "trial_id": "rales",
+              "endpoint_met": true
+            },
+            {
+              "name": "EMPHASIS-HF",
+              "doi": "10.1056/NEJMoa1009492",
+              "population": "Mild HFrEF, NYHA II",
+              "intervention": "Eplerenone",
+              "control": "Placebo",
+              "outcome": "CV death or HF hospitalisation",
+              "result": "-37%",
+              "direction": "improvement",
+              "quoted_in_guideline": false,
+              "trial_id": "emphasis-hf",
+              "endpoint_met": true
+            }
+          ],
+          "verbatim": "An MRA (sMRA for HFrEF and sMRA/nsMRA for HFpEF) is recommended in patients with symptomatic HF independent of LVEF to reduce the risk of HFH or CV death.",
+          "verbatim_refs": "43,254–257",
+          "caveat": "Eplerenone was studied only to LVEF 35%, RALES enrolled severe HFrEF; there is no dedicated sMRA trial at LVEF 36–49%. The only positive MRA trial enrolling LVEF 40–49% used finerenone, which the recommendation names for HFpEF only (footnote c).",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.2.2 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "5.3.3",
+              "class": "I",
+              "level": "A",
+              "population": "HFrEF ≤40%"
+            },
+            {
+              "doc": "esc-hf-2021",
+              "section": "7.3.4",
+              "class": "IIb",
+              "level": "C",
+              "population": "HFmrEF 41–49%"
+            }
+          ]
         },
         "hfpef": {
-          "class": null, "level": null,
-          "notes": "PARAGON-HF neutral overall; no recommendation made.",
-          "source": { "doc": "esc-hf-2021", "section": "8.4" },
-          "verified": "2026-08-26"
+          "class": "I",
+          "level": "A",
+          "qualifier": "steroidal or non-steroidal MRA",
+          "trials": [
+            {
+              "name": "TOPCAT",
+              "doi": "10.1056/NEJMoa1313731",
+              "population": "Enrolled LVEF ≥45%; retrospective analysis restricted to LVEF <55%",
+              "intervention": "Spironolactone",
+              "control": "Placebo",
+              "outcome": "HF hospitalisation",
+              "result": "Reduced in the LVEF <55% subgroup; trend for CV but not all-cause mortality",
+              "direction": "neutral",
+              "quoted_in_guideline": false,
+              "trial_id": "topcat",
+              "endpoint_met": false
+            },
+            {
+              "name": "FINEARTS-HF",
+              "n": 6001,
+              "doi": "10.1056/NEJMoa2407107",
+              "population": "Enrolled LVEF ≥40%; recommendation applies to HFpEF ≥50%",
+              "intervention": "Finerenone 20→40 mg od (eGFR-dependent starting dose)",
+              "control": "Placebo",
+              "outcome": "CV death and total worsening HF events",
+              "result": "RR 0.84 (0.74-0.95, P=.007) — 16% relative risk reduction; ARR 2.8 events per 100 patient-years",
+              "direction": "improvement",
+              "quoted_in_guideline": false,
+              "trial_id": "finearts-hf",
+              "endpoint_met": true
+            }
+          ],
+          "verbatim": "An MRA (sMRA for HFrEF and sMRA/nsMRA for HFpEF) is recommended in patients with symptomatic HF independent of LVEF to reduce the risk of HFH or CV death.",
+          "verbatim_refs": "43,254–257",
+          "notes": "Evidence is a meta-analysis of TOPCAT + FINEARTS-HF in LVEF >40% (footnote c). Mortality alone was reduced only in HFrEF trials.",
+          "caveat": "Trial population ≠ recommendation population: TOPCAT enrolled LVEF ≥45% (signal at <55%), FINEARTS-HF LVEF ≥40%; the recommendation is for HFpEF ≥50%.",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.2.2 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "8.4",
+              "class": null,
+              "level": null,
+              "population": "HFpEF"
+            }
+          ]
         }
-      }
-    },
-    {
-      "therapy": "ACE inhibitor",
-      "drugs": [
-        { "name": "Ramipril", "start": "2.5 mg bd", "target": "5 mg bd" },
-        { "name": "Enalapril", "start": "2.5 mg bd", "target": "10-20 mg bd" },
-        { "name": "Lisinopril", "start": "2.5-5 mg od", "target": "20-35 mg od" },
-        { "name": "Captopril", "start": "6.25 mg tds", "target": "50 mg tds" }
-      ],
-      "recommendations": {
-        "hfref": {
-          "class": "I", "level": "A",
-          "trials": [{
-            "name": "CONSENSUS / SOLVD-Treatment",
-            "doi": "10.1056/NEJM198706043162301",
-            "population": "Severe (CONSENSUS, NYHA IV) to mild-moderate (SOLVD-Treatment, NYHA II-III) HFrEF",
-            "intervention": "Enalapril",
-            "control": "Placebo",
-            "outcome": "Mortality and morbidity",
-            "result": "Reduced all-cause mortality and HF hospitalisation",
-            "direction": "improvement",
-            "quoted_in_guideline": false
-          }],
-          "verbatim": "An ACE-I is recommended for patients with HFrEF to reduce the risk of HF hospitalization and death.",
-          "verbatim_refs": "110-113",
-          "notes": "First drug class shown to reduce mortality in HFrEF.",
-          "source": { "doc": "esc-hf-2021", "section": "5.3.1" },
-          "verified": "2026-08-26"
-        },
-        "hfmref": {
-          "class": "IIb", "level": "C",
-          "trials": [{
-            "name": "PEP-CHF",
-            "doi": "10.1093/eurheartj/ehl250",
-            "population": "LVEF >40%; outcomes not reported by LVEF subgroup",
-            "intervention": "Perindopril",
-            "control": "Placebo",
-            "outcome": "All-cause mortality / HF hospitalisation (overall trial)",
-            "result": "No HFmrEF-specific result reported",
-            "direction": "neutral",
-            "quoted_in_guideline": false
-          }],
-          "verbatim": "An ACE-I may be considered for patients with HFmrEF to reduce the risk of HF hospitalization and death.",
-          "verbatim_refs": "11",
-          "caveat": "No HFmrEF-specific trial exists. PEP-CHF included LVEF >40% but did not report outcomes by LVEF.",
-          "source": { "doc": "esc-hf-2021", "section": "7.3.1" },
-          "verified": "2026-08-26"
-        },
-        "hfpef": { "class": null, "level": null, "source": { "doc": "esc-hf-2021", "section": "8.4" }, "verified": "2026-08-26" }
-      }
-    },
-    {
-      "therapy": "ARB",
-      "therapy_note": "If ACE-I / ARNI intolerant",
-      "drugs": [
-        { "name": "Candesartan", "start": "4 mg od", "target": "32 mg od" },
-        { "name": "Valsartan", "start": "40 mg bd", "target": "160 mg bd" },
-        { "name": "Losartan", "start": "50 mg od", "target": "150 mg od" }
-      ],
-      "recommendations": {
-        "hfref": {
-          "class": "I", "level": "B",
-          "trials": [{
-            "name": "CHARM-Alternative / Val-HeFT",
-            "doi": "10.1016/S0140-6736(03)14284-5",
-            "population": "ACE-I intolerant (CHARM-Alternative) or added to standard therapy (Val-HeFT)",
-            "intervention": "Candesartan (CHARM-Alternative) or valsartan (Val-HeFT)",
-            "control": "Placebo",
-            "outcome": "HF hospitalisation and CV death",
-            "result": "Reduced",
-            "direction": "improvement",
-            "quoted_in_guideline": false
-          }],
-          "verbatim": "An ARB is recommended to reduce the risk of HF hospitalization and CV death in symptomatic patients unable to tolerate an ACE-I or ARNI (patients should also receive a beta-blocker and an MRA).",
-          "verbatim_refs": "138",
-          "caveat": "The class-level recommendation doesn't specify an agent, but the underlying trials do: candesartan, losartan, and valsartan are the ARBs ESC names as having HFrEF evidence — this doesn't extend automatically to irbesartan or telmisartan, which anchor the renal-outcome evidence instead (see Cardio-Renal-Metabolic).",
-          "source": { "doc": "esc-hf-2021", "section": "5.4.2" },
-          "verified": "2026-08-26"
-        },
-        "hfmref": {
-          "class": "IIb", "level": "C",
-          "trials": [{
-            "name": "CHARM-Preserved",
-            "doi": "10.1016/S0140-6736(03)14285-7",
-            "population": "LVEF >40%, HFmrEF stratum (retrospective)",
-            "intervention": "Candesartan",
-            "control": "Placebo",
-            "outcome": "Patients hospitalised for HF",
-            "result": "Reduced in the HFmrEF stratum; trial missed its overall primary endpoint",
-            "direction": "neutral",
-            "quoted_in_guideline": false
-          }],
-          "verbatim": "An ARB may be considered for patients with HFmrEF to reduce the risk of HF hospitalization and death.",
-          "verbatim_refs": "245",
-          "caveat": "Trial missed its primary endpoint; the HFmrEF finding is from a retrospective analysis.",
-          "source": { "doc": "esc-hf-2021", "section": "7.3.2" },
-          "verified": "2026-08-26"
-        },
-        "hfpef": { "class": null, "level": null, "source": { "doc": "esc-hf-2021", "section": "8.4" }, "verified": "2026-08-26" }
       }
     },
     {
       "therapy": "Beta-blocker",
       "drugs": [
-        { "name": "Bisoprolol", "start": "1.25 mg od", "target": "10 mg od" },
-        { "name": "Carvedilol", "start": "3.125 mg bd", "target": "25 mg bd" },
-        { "name": "Metoprolol succinate", "start": "12.5-25 mg od", "target": "200 mg od" },
-        { "name": "Nebivolol", "start": "1.25 mg od", "target": "10 mg od" }
+        {
+          "name": "Bisoprolol",
+          "start": "1.25 mg od",
+          "target": "10 mg od"
+        },
+        {
+          "name": "Carvedilol",
+          "start": "3.125 mg bd",
+          "target": "25 mg bd"
+        },
+        {
+          "name": "Metoprolol succinate",
+          "start": "12.5-25 mg od",
+          "target": "200 mg od"
+        },
+        {
+          "name": "Nebivolol",
+          "start": "1.25 mg od",
+          "target": "10 mg od"
+        }
       ],
-      "drug_note": "Initiate when clinically stable and euvolaemic",
+      "drug_note": "Nebivolol: not shown to reduce CV or all-cause death (Table 11 footnote). Carvedilol max 50 mg bd if >85 kg.",
       "recommendations": {
         "hfref": {
-          "class": "I", "level": "A",
-          "trials": [{
-            "name": "CIBIS-II / MERIT-HF / COPERNICUS",
-            "doi": "10.1016/S0140-6736(98)11181-9",
-            "population": "Mild-moderate (CIBIS-II, MERIT-HF: NYHA II-III) to severe (COPERNICUS: NYHA IIIb-IV) HFrEF",
-            "intervention": "Bisoprolol / metoprolol succinate / carvedilol",
-            "control": "Placebo",
-            "outcome": "All-cause mortality",
-            "result": "-34% (pooled across the three trials)",
-            "direction": "improvement",
-            "quoted_in_guideline": false
-          }],
-          "verbatim": "A beta-blocker is recommended for patients with stable HFrEF to reduce the risk of HF hospitalization and death.",
-          "verbatim_refs": "114-120",
-          "caveat": "IPD meta-analysis showed no benefit on admissions or mortality in the AF subgroup; ESC did not make a separate recommendation by rhythm.",
-          "source": { "doc": "esc-hf-2021", "section": "5.3.2" },
-          "verified": "2026-08-26"
-        },
-        "hfmref": {
-          "class": "IIb", "level": "C",
+          "class": "I",
+          "level": "A",
           "trials": [
+            {
+              "name": "CIBIS-II / MERIT-HF / COPERNICUS",
+              "doi": "10.1016/S0140-6736(98)11181-9",
+              "population": "Mild-moderate (CIBIS-II, MERIT-HF: NYHA II-III) to severe (COPERNICUS: NYHA IIIb-IV) HFrEF",
+              "intervention": "Bisoprolol / metoprolol succinate / carvedilol",
+              "control": "Placebo",
+              "outcome": "All-cause mortality",
+              "result": "-34% (pooled across the three trials)",
+              "direction": "improvement",
+              "quoted_in_guideline": false,
+              "trial_id": "cibis-ii",
+              "endpoint_met": true
+            },
             {
               "name": "BB-meta-HF (IPD)",
               "doi": "10.1093/eurheartj/ehx564",
@@ -313,201 +346,772 @@
               "outcome": "All-cause mortality or CV hospitalisation",
               "result": "No LVEF-by-treatment interaction — benefit not diminished at higher EF",
               "direction": "improvement",
-              "quoted_in_guideline": false
+              "quoted_in_guideline": false,
+              "trial_id": "seniors",
+              "endpoint_met": true
             }
           ],
-          "verbatim": "A beta-blocker may be considered for patients with HFmrEF to reduce the risk of HF hospitalization and death.",
-          "verbatim_refs": "12,119",
-          "notes": "Many HFmrEF patients have another indication (AF, angina).",
-          "source": { "doc": "esc-hf-2021", "section": "7.3.3" },
-          "verified": "2026-08-26"
+          "verbatim": "A beta-blocker is recommended in stable patients with symptomatic HFrEF to reduce the risk of HFH and death.",
+          "verbatim_refs": "36,287–293,330",
+          "notes": "IPD meta-analysis: similar CV and all-cause mortality reduction at LVEF <40% and 40–50% in sinus rhythm (§6.1.4.3).",
+          "caveat": "No benefit on admissions or mortality in the AF subgroup of the IPD meta-analysis; no RCT has tested beta-blockers specifically in HFrEF + AF (§6.1.4.3).",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.4.3 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "5.3.2",
+              "class": "I",
+              "level": "A",
+              "population": "HFrEF ≤40%"
+            },
+            {
+              "doc": "esc-hf-2021",
+              "section": "7.3.3",
+              "class": "IIb",
+              "level": "C",
+              "population": "HFmrEF 41–49%"
+            }
+          ]
         },
-        "hfpef": { "class": null, "level": null, "source": { "doc": "esc-hf-2021", "section": "8.4" }, "verified": "2026-08-26" }
+        "hfpef": {
+          "class": null,
+          "level": null,
+          "notes": "No recommendation. May be used for comorbidities (AF rate control, angina); effect on morbidity and mortality in HFpEF uncertain (§6.1.7).",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.7"
+          },
+          "verified": "2026-10-24"
+        }
       }
     },
     {
-      "therapy": "MRA",
-      "therapy_note": "Steroidal",
+      "therapy": "ARNI",
       "drugs": [
-        { "name": "Spironolactone", "start": "25 mg od", "target": "50 mg od" },
-        { "name": "Eplerenone", "start": "25 mg od", "target": "50 mg od" }
+        {
+          "name": "Sacubitril/valsartan",
+          "start": "49/51 mg bd",
+          "target": "97/103 mg bd"
+        }
       ],
-      "drug_note": "Caution if K+ >5.0 mmol/L or impaired renal function",
+      "drug_note": "Optional 24/26 mg bd start: prior symptomatic hypotension, ACE-I naïve, or eGFR 30–60. ≥36 h washout after an ACE-I.",
       "recommendations": {
         "hfref": {
-          "class": "I", "level": "A",
+          "class": "I",
+          "level": "A",
+          "qualifier": "ACE-I or ARNI as first-line RAS inhibition",
           "trials": [
             {
-              "name": "RALES",
-              "doi": "10.1056/NEJM199909023411001",
-              "population": "Severe HFrEF, NYHA III-IV",
-              "intervention": "Spironolactone",
-              "control": "Placebo",
-              "outcome": "All-cause mortality",
-              "result": "-30%",
+              "name": "PARADIGM-HF",
+              "doi": "10.1056/NEJMoa1409077",
+              "population": "NYHA II-IV, elevated natriuretic peptides, tolerated an ACE-I/ARB run-in period",
+              "intervention": "Sacubitril/valsartan 97/103 mg bd",
+              "control": "Enalapril 10 mg bd",
+              "outcome": "CV death or HF hospitalisation (primary); all-cause death (secondary)",
+              "result": "Superior to enalapril — HR 0.80 (0.73-0.87) primary endpoint",
               "direction": "improvement",
-              "quoted_in_guideline": false
-            },
-            {
-              "name": "EMPHASIS-HF",
-              "doi": "10.1056/NEJMoa1009492",
-              "population": "Mild HFrEF, NYHA II",
-              "intervention": "Eplerenone",
-              "control": "Placebo",
-              "outcome": "CV death or HF hospitalisation",
-              "result": "-37%",
-              "direction": "improvement",
-              "quoted_in_guideline": false
+              "quoted_in_guideline": false,
+              "trial_id": "paradigm-hf",
+              "endpoint_met": true
             }
           ],
-          "verbatim": "An MRA is recommended for patients with HFrEF to reduce the risk of HF hospitalization and death.",
-          "verbatim_refs": "121,122",
-          "source": { "doc": "esc-hf-2021", "section": "5.3.3" },
-          "verified": "2026-08-26"
-        },
-        "hfmref": {
-          "class": "IIb", "level": "C",
-          "trials": [{
-            "name": "TOPCAT",
-            "doi": "10.1056/NEJMoa1313731",
-            "population": "Enrolled LVEF ≥45%; retrospective analysis restricted to LVEF <55%",
-            "intervention": "Spironolactone",
-            "control": "Placebo",
-            "outcome": "HF hospitalisation",
-            "result": "Reduced in the LVEF <55% subgroup; trend for CV but not all-cause mortality",
-            "direction": "neutral",
-            "quoted_in_guideline": false
-          }],
-          "verbatim": "An MRA may be considered for patients with HFmrEF to reduce the risk of HF hospitalization and death.",
-          "verbatim_refs": "246",
-          "caveat": "Retrospective analysis of patients enrolled with LVEF ≥45%. Trend for CV but not all-cause mortality.",
-          "source": { "doc": "esc-hf-2021", "section": "7.3.4" },
-          "verified": "2026-08-26"
+          "verbatim": "An ACE-I or ARNI is recommended in patients with symptomatic HFrEF to reduce the risk of HFH and death.",
+          "verbatim_refs": "274–278",
+          "notes": "De novo ARNI (without prior ACE-I) is described as possibly efficacious in §6.1.4.1; not separately graded.",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.4.1 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "5.3.4",
+              "class": "I",
+              "level": "B",
+              "population": "HFrEF ≤40%, as replacement for ACE-I"
+            },
+            {
+              "doc": "esc-hf-2021",
+              "section": "7.3.5",
+              "class": "IIb",
+              "level": "C",
+              "population": "HFmrEF 41–49%"
+            }
+          ],
+          "alternatives": [
+            {
+              "class": "I",
+              "level": "B1",
+              "qualifier": "switch from ACE-I or ARB to ARNI",
+              "verbatim": "Switching from an ACE-I or ARB to an ARNI is recommended in patients with symptomatic HFrEF to reduce the risk of HFH and death.",
+              "verbatim_refs": "278",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "6.1.4.1 · Rec Table 5"
+              },
+              "verified": "2026-10-24"
+            }
+          ]
         },
         "hfpef": {
-          "class": null, "level": null,
-          "notes": "TOPCAT neutral overall; no recommendation.",
-          "source": { "doc": "esc-hf-2021", "section": "8.4" },
-          "verified": "2026-08-26"
+          "class": "IIb",
+          "level": "C",
+          "trials": [
+            {
+              "name": "PARAGON-HF",
+              "doi": "10.1056/NEJMoa1908655",
+              "population": "LVEF ≥45%; below-median EF (≤57%) subgroup analysed",
+              "intervention": "Sacubitril/valsartan",
+              "control": "Valsartan",
+              "outcome": "CV death and total HF hospitalisation",
+              "result": "-22% in the below-median EF stratum; trial missed its primary endpoint overall",
+              "direction": "neutral",
+              "quoted_in_guideline": false,
+              "trial_id": "paragon-hf",
+              "endpoint_met": false
+            }
+          ],
+          "verbatim": "ACE-I/ARB/ARNI may be considered in patients with symptomatic HFpEF to reduce the risk of HFH.",
+          "verbatim_refs": "39,40,42,319,332–337",
+          "notes": "Shared ACE-I/ARB/ARNI recommendation, mainly for HFH. Many HFpEF patients have a coexisting indication (hypertension, diabetes, CKD). PARAGON-HF + PARADIGM-HF meta-analysis: benefit below LVEF ~60–65%.",
+          "caveat": "PARAGON-HF enrolled LVEF ≥45% and missed its primary endpoint; the recommendation applies to HFpEF (≥50%).",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.7.1 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "8.4",
+              "class": null,
+              "level": null,
+              "population": "HFpEF"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "therapy": "ACE inhibitor",
+      "drugs": [
+        {
+          "name": "Ramipril",
+          "start": "1.25–2.5 mg bd",
+          "target": "5 mg bd"
+        },
+        {
+          "name": "Enalapril",
+          "start": "2.5 mg bd",
+          "target": "10–20 mg bd"
+        },
+        {
+          "name": "Lisinopril",
+          "start": "2.5–5 mg od",
+          "target": "20–35 mg od"
+        },
+        {
+          "name": "Captopril",
+          "start": "6.25 mg tds",
+          "target": "50 mg tds"
+        },
+        {
+          "name": "Trandolapril",
+          "start": "0.5 mg od",
+          "target": "4 mg od"
+        }
+      ],
+      "recommendations": {
+        "hfref": {
+          "class": "I",
+          "level": "A",
+          "qualifier": "ACE-I or ARNI",
+          "trials": [
+            {
+              "name": "CONSENSUS / SOLVD-Treatment",
+              "doi": "10.1056/NEJM198706043162301",
+              "population": "Severe (CONSENSUS, NYHA IV) to mild-moderate (SOLVD-Treatment, NYHA II-III) HFrEF",
+              "intervention": "Enalapril",
+              "control": "Placebo",
+              "outcome": "Mortality and morbidity",
+              "result": "Reduced all-cause mortality and HF hospitalisation",
+              "direction": "improvement",
+              "quoted_in_guideline": false,
+              "trial_id": "consensus",
+              "endpoint_met": true
+            }
+          ],
+          "verbatim": "An ACE-I or ARNI is recommended in patients with symptomatic HFrEF to reduce the risk of HFH and death.",
+          "verbatim_refs": "274–278",
+          "caveat": "No large RCT enrolled LVEF 41–49% exclusively (Rec Table 5 footnote e). PEACE subgroup: mortality reduction with trandolapril at LVEF 40–50% (§6.1.4.1).",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.4.1 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "5.3.1",
+              "class": "I",
+              "level": "A",
+              "population": "HFrEF ≤40%"
+            },
+            {
+              "doc": "esc-hf-2021",
+              "section": "7.3.1",
+              "class": "IIb",
+              "level": "C",
+              "population": "HFmrEF 41–49%"
+            }
+          ]
+        },
+        "hfpef": {
+          "class": "IIb",
+          "level": "C",
+          "trials": [
+            {
+              "name": "PEP-CHF",
+              "doi": "10.1093/eurheartj/ehl250",
+              "population": "Age ≥70, HF with preserved LV function",
+              "intervention": "Perindopril",
+              "control": "Placebo",
+              "outcome": "All-cause mortality / HF hospitalisation (overall trial)",
+              "result": "No HFmrEF-specific result reported",
+              "direction": "neutral",
+              "quoted_in_guideline": false,
+              "trial_id": "pep-chf",
+              "endpoint_met": false
+            }
+          ],
+          "verbatim": "ACE-I/ARB/ARNI may be considered in patients with symptomatic HFpEF to reduce the risk of HFH.",
+          "verbatim_refs": "39,40,42,319,332–337",
+          "notes": "Shared ACE-I/ARB/ARNI recommendation, mainly for HFH. Many HFpEF patients have a coexisting indication (hypertension, diabetes, CKD).",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.7 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "8.4",
+              "class": null,
+              "level": null,
+              "population": "HFpEF"
+            }
+          ]
+        }
+      },
+      "drug_note": "Captopril and trandolapril targets derive from post-MI trials (Table 11)."
+    },
+    {
+      "therapy": "ARB",
+      "therapy_note": "If ACE-I / ARNI intolerant",
+      "drugs": [
+        {
+          "name": "Candesartan",
+          "start": "4 mg od",
+          "target": "32 mg od"
+        },
+        {
+          "name": "Valsartan",
+          "start": "40 mg bd",
+          "target": "160 mg bd"
+        },
+        {
+          "name": "Losartan",
+          "start": "(12.5) 25–50 mg od",
+          "target": "150 mg od"
+        }
+      ],
+      "recommendations": {
+        "hfref": {
+          "class": "I",
+          "level": "A",
+          "qualifier": "if ACE-I and ARNI not tolerated",
+          "trials": [
+            {
+              "name": "CHARM-Alternative / Val-HeFT",
+              "doi": "10.1016/S0140-6736(03)14284-5",
+              "population": "ACE-I intolerant (CHARM-Alternative) or added to standard therapy (Val-HeFT)",
+              "intervention": "Candesartan (CHARM-Alternative) or valsartan (Val-HeFT)",
+              "control": "Placebo",
+              "outcome": "HF hospitalisation and CV death",
+              "result": "Reduced",
+              "direction": "improvement",
+              "quoted_in_guideline": false,
+              "trial_id": "charm-alt",
+              "endpoint_met": true
+            }
+          ],
+          "verbatim": "An ARB is recommended in patients with symptomatic HFrEF to reduce the risk of HFH and CV death if they are unable to tolerate an ACE-I or ARNI.",
+          "verbatim_refs": "284–286,331",
+          "notes": "No ARB has reduced all-cause mortality in any trial; combination with an ACE-I increases adverse effects (§6.1.4.2). CHARM retrospective analysis: fewer HFH with candesartan at LVEF 40–49%.",
+          "caveat": "The class-level recommendation doesn't specify an agent, but the underlying trials do: candesartan, losartan, and valsartan are the ARBs ESC names as having HFrEF evidence — this doesn't extend automatically to irbesartan or telmisartan, which anchor the renal-outcome evidence instead (see Cardio-Renal-Metabolic).",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.4.2 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "5.4.2",
+              "class": "I",
+              "level": "B",
+              "population": "HFrEF ≤40%"
+            },
+            {
+              "doc": "esc-hf-2021",
+              "section": "7.3.2",
+              "class": "IIb",
+              "level": "C",
+              "population": "HFmrEF 41–49%"
+            }
+          ]
+        },
+        "hfpef": {
+          "class": "IIb",
+          "level": "C",
+          "trials": [
+            {
+              "name": "CHARM-Preserved",
+              "doi": "10.1016/S0140-6736(03)14285-7",
+              "population": "Enrolled LVEF >40%; HFH reduction attenuated above LVEF ~60%",
+              "intervention": "Candesartan",
+              "control": "Placebo",
+              "outcome": "Patients hospitalised for HF",
+              "result": "Reduced in the HFmrEF stratum; trial missed its overall primary endpoint",
+              "direction": "neutral",
+              "quoted_in_guideline": false,
+              "trial_id": "charm-pres",
+              "endpoint_met": false
+            }
+          ],
+          "verbatim": "ACE-I/ARB/ARNI may be considered in patients with symptomatic HFpEF to reduce the risk of HFH.",
+          "verbatim_refs": "39,40,42,319,332–337",
+          "notes": "Shared ACE-I/ARB/ARNI recommendation, mainly for HFH. Many HFpEF patients have a coexisting indication (hypertension, diabetes, CKD). Meta-analysis of four ARB trials in HFpEF: no signal on CV death, all-cause death or HFH (§6.1.7.1).",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.7 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "8.4",
+              "class": null,
+              "level": null,
+              "population": "HFpEF"
+            }
+          ]
         }
       }
     },
     {
       "therapy": "Loop diuretic",
-      "therapy_note": "Symptom control only",
+      "therapy_note": "AMT — congestion",
       "drugs": [
-        { "name": "Furosemide" }, { "name": "Bumetanide" }, { "name": "Torasemide" }
+        {
+          "name": "Furosemide"
+        },
+        {
+          "name": "Bumetanide"
+        },
+        {
+          "name": "Torasemide"
+        }
       ],
       "drug_note": "Lowest effective dose",
       "recommendations": {
-        "hfref": { "class": "I", "level": "C", "verbatim": "Diuretics are recommended in patients with HFrEF with signs and/or symptoms of congestion to alleviate HF symptoms, improve exercise capacity, and reduce HF hospitalizations.", "verbatim_refs": "137", "notes": "Congestion — to relieve symptoms and signs. No mortality claim at any EF.", "source": { "doc": "esc-hf-2021", "section": "5.4.1" }, "verified": "2026-08-26" },
-        "hfmref": { "class": "I", "level": "C", "verbatim": "Diuretics are recommended in patients with congestion and HFmrEF in order to alleviate symptoms and signs.", "verbatim_refs": "137", "notes": "Same indication and same limitation.", "source": { "doc": "esc-hf-2021", "section": "7.3" }, "verified": "2026-08-26" },
-        "hfpef": { "class": "I", "level": "C", "verbatim": "Diuretics are recommended in congested patients with HFpEF in order to alleviate symptoms and signs.", "notes": "Same indication and same limitation.", "source": { "doc": "esc-hf-2021", "section": "8.4" }, "verified": "2026-08-26" }
+        "hfref": {
+          "class": "I",
+          "level": "A",
+          "verbatim": "Dynamic individualized dosing of loop diuretics according to volume status is recommended in patients with HF and signs and/or symptoms of congestion to alleviate HF symptoms, improve exercise capacity, and reduce the risk of HFH.",
+          "verbatim_refs": "327–329",
+          "notes": "Level A assigned by Task Force consensus for clear clinical effectiveness; no adequately powered RCT exists or is likely (footnote d). Use the lowest dose that maintains euvolaemia; avoid chronic thiazides in stable outpatients (§6.1.3.1).",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.3.1 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "5.4.1",
+              "class": "I",
+              "level": "C",
+              "population": "HFrEF ≤40%"
+            },
+            {
+              "doc": "esc-hf-2021",
+              "section": "7.3",
+              "class": "I",
+              "level": "C",
+              "population": "HFmrEF 41–49%"
+            }
+          ]
+        },
+        "hfpef": {
+          "class": "I",
+          "level": "A",
+          "verbatim": "Dynamic individualized dosing of loop diuretics according to volume status is recommended in patients with HF and signs and/or symptoms of congestion to alleviate HF symptoms, improve exercise capacity, and reduce the risk of HFH.",
+          "verbatim_refs": "327–329",
+          "notes": "Level A assigned by Task Force consensus for clear clinical effectiveness; no adequately powered RCT exists or is likely (footnote d). Use the lowest dose that maintains euvolaemia; avoid chronic thiazides in stable outpatients (§6.1.3.1).",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.3.1 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "8.4",
+              "class": "I",
+              "level": "C",
+              "population": "HFpEF"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "therapy": "FMT up-titration",
+      "therapy_note": "All HF",
+      "span_all": true,
+      "criteria": [
+        "At least every 1–2 weeks",
+        "Guided by symptoms, vital signs and laboratory findings",
+        "To RCT target doses (see drug columns), or highest tolerated"
+      ],
+      "recommendations": {
+        "all": {
+          "class": "I",
+          "level": "C",
+          "verbatim": "Uptitration of FMT at least every 1–2 weeks in patients with HF, guided by symptoms, vital signs, and laboratory findings, to achieve optimal target doses shown to be efficacious in RCTs is recommended to reduce the risk of HFH or death.",
+          "verbatim_refs": "274,311",
+          "notes": "No evidence favours any particular sequence of initiation. Changes in kidney function and asymptomatic hypotension should not by themselves trigger down-titration (§6.1.6).",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.6 · Rec Table 5"
+          },
+          "verified": "2026-10-24"
+        }
+      }
+    },
+    {
+      "therapy": "Continuation of FMT",
+      "therapy_note": "Including improved LVEF",
+      "span_all": true,
+      "criteria": [
+        "Improved LVEF: ≥10-point absolute rise and LVEF >40% (§3.3.1)",
+        "Withdrawal (IIb C) only if asymptomatic with complete normalisation of LV function, volumes and NPs, after specific treatment of a reversible cause"
+      ],
+      "recommendations": {
+        "all": {
+          "class": "I",
+          "level": "C",
+          "verbatim": "Continuation of FMT at the highest tolerated doses is recommended in all patients with HF, including those who become asymptomatic or with LVEF improvement, in order to reduce the risk of HFH and death.",
+          "verbatim_refs": "321",
+          "notes": "Improved LVEF is remission, not recovery: TRED-HF withdrawal led to relapse in 40% within 6 months (§6.1.8).",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.8 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "alternatives": [
+            {
+              "class": "IIb",
+              "level": "C",
+              "qualifier": "gradual withdrawal, highly selected",
+              "verbatim": "Gradual discontinuation of FMT under frequent clinical, laboratory, and imaging surveillance may be considered in highly selected patients who are asymptomatic with complete normalization of LV function and volume as well as natriuretic peptide levels after specific treatment of reversible causes of HF, in order to accommodate patient preference.",
+              "verbatim_refs": "325",
+              "notes": "Reversible causes named: Takotsubo, arrhythmia-associated HF, myocarditis, conduction-related HF (§6.1.8).",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "6.1.8 · Rec Table 5"
+              },
+              "verified": "2026-10-24"
+            }
+          ]
+        }
       }
     },
     {
       "therapy": "Ivabradine",
-      "therapy_note": "No HFmrEF or HFpEF recommendation exists",
-      "drugs": [{ "name": "Ivabradine", "start": "5 mg bd", "target": "7.5 mg bd" }],
+      "therapy_note": "AMT — sinus rhythm",
+      "drugs": [
+        {
+          "name": "Ivabradine",
+          "start": "5 mg bd",
+          "target": "7.5 mg bd"
+        }
+      ],
       "recommendations": {
         "hfref": {
-          "class": "IIa", "level": "B",
-          "qualifier": "Sinus rhythm, heart rate ≥70 bpm, LVEF ≤35%",
-          "trials": [{
-            "name": "SHIFT",
-            "doi": "10.1016/S0140-6736(10)61198-1",
-            "population": "Sinus rhythm, resting heart rate ≥70 bpm, HF hospitalisation within the previous 12 months",
-            "intervention": "Ivabradine 5→7.5 mg bd",
-            "control": "Placebo",
-            "outcome": "CV death or HF hospitalisation",
-            "result": "-18%",
-            "direction": "improvement",
-            "quoted_in_guideline": false
-          }],
-          "verbatim": "Ivabradine should be considered in symptomatic patients with LVEF ≤35%, in SR and a resting heart rate ≥70 b.p.m. despite treatment with an evidence-based dose of beta-blocker (or maximum tolerated dose below that), ACE-I/(or ARNI), and an MRA, to reduce the risk of HF hospitalization and CV death.",
-          "verbatim_refs": "139",
-          "source": { "doc": "esc-hf-2021", "section": "5.4.3" }, "verified": "2026-08-26"
+          "class": "IIa",
+          "level": "B1",
+          "lvef": "≤35%",
+          "trials": [
+            {
+              "name": "SHIFT",
+              "doi": "10.1016/S0140-6736(10)61198-1",
+              "population": "Sinus rhythm, resting heart rate ≥70 bpm, HF hospitalisation within the previous 12 months",
+              "intervention": "Ivabradine 5→7.5 mg bd",
+              "control": "Placebo",
+              "outcome": "CV death or HF hospitalisation",
+              "result": "-18%",
+              "direction": "improvement",
+              "quoted_in_guideline": false,
+              "trial_id": "shift",
+              "endpoint_met": true
+            }
+          ],
+          "verbatim": "Ivabradine should be considered for patients with symptomatic HFrEF, LVEF ≤35%, in sinus rhythm, resting heart rate >70 b.p.m., on the highest tolerated ACE-I/ARNI, MRA, SGLT2-I, and beta-blockers to reduce the risk of HFH or CV death.",
+          "verbatim_refs": "294",
+          "caveat": "Heart-rate threshold differs within the guideline: >70 b.p.m. in Rec Table 5, ≥70 in §6.1.5.1 and §9.2.1. Only 25% of SHIFT patients were on target-dose beta-blocker — uptitrate the beta-blocker first.",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.5.1 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "5.4.3",
+              "class": "IIa",
+              "level": "B",
+              "population": "LVEF ≤35%, SR, HR ≥70"
+            }
+          ],
+          "alternatives": [
+            {
+              "class": "IIa",
+              "level": "C",
+              "lvef": "≤35%",
+              "qualifier": "beta-blocker not tolerated",
+              "verbatim": "Ivabradine should be considered in patients with symptomatic HFrEF, LVEF ≤35%, in sinus rhythm, who are unable to tolerate a beta-blocker, on the highest tolerated ACE-I/ARNI and MRA to reduce the risk of HFH or CV death.",
+              "verbatim_refs": "294",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "6.1.5.1 · Rec Table 5"
+              },
+              "verified": "2026-10-24"
+            }
+          ]
         }
       }
     },
     {
       "therapy": "Vericiguat",
-      "therapy_note": "No HFmrEF or HFpEF recommendation exists",
-      "drugs": [{ "name": "Vericiguat", "start": "2.5 mg od", "target": "10 mg od" }],
+      "therapy_note": "AMT",
+      "drugs": [
+        {
+          "name": "Vericiguat",
+          "start": "2.5 mg od",
+          "target": "10 mg od"
+        }
+      ],
       "recommendations": {
         "hfref": {
-          "class": "IIb", "level": "B",
-          "qualifier": "Recent worsening HF despite optimal medical therapy",
-          "trials": [{
-            "name": "VICTORIA",
-            "doi": "10.1056/NEJMoa1915928",
-            "population": "Recent worsening HF (hospitalisation or IV diuretic within 3 months) despite OMT",
-            "intervention": "Vericiguat 2.5→10 mg od",
-            "control": "Placebo",
-            "outcome": "CV death or HF hospitalisation",
-            "result": "-10%",
-            "direction": "improvement",
-            "quoted_in_guideline": false
-          }],
-          "verbatim": "Vericiguat may be considered in patients in NYHA class II-IV who have had worsening HF despite treatment with an ACE-I (or ARNI), a beta-blocker and an MRA to reduce the risk of CV mortality or HF hospitalization.",
-          "verbatim_refs": "141",
-          "source": { "doc": "esc-hf-2021", "section": "5.4.6" }, "verified": "2026-08-26"
+          "class": "IIb",
+          "level": "B1",
+          "lvef": "<45%",
+          "trials": [
+            {
+              "name": "VICTORIA",
+              "doi": "10.1056/NEJMoa1915928",
+              "population": "Recent worsening HF (hospitalisation or IV diuretic within 3 months) despite OMT",
+              "intervention": "Vericiguat 2.5→10 mg od",
+              "control": "Placebo",
+              "outcome": "CV death or HF hospitalisation",
+              "result": "-10%",
+              "direction": "improvement",
+              "quoted_in_guideline": false,
+              "trial_id": "victoria",
+              "endpoint_met": true
+            },
+            {
+              "name": "VICTOR",
+              "trial_id": "victor",
+              "doi": "10.1016/S0140-6736(25)01665-4",
+              "population": "Ambulatory HFrEF, LVEF ≤40%, no recent worsening-HF event, contemporary FMT",
+              "intervention": "Vericiguat",
+              "control": "Placebo",
+              "outcome": "CV death or HFH",
+              "result": "HR 0.93 (0.83–1.04), P=.22",
+              "direction": "neutral",
+              "endpoint_met": false,
+              "quoted_in_guideline": true
+            }
+          ],
+          "verbatim": "Vericiguat may be considered in patients with symptomatic HFrEF and LVEF <45% despite treatment with optimal FMT to reduce the risk of HFH and CV death.",
+          "verbatim_refs": "295,297,298",
+          "notes": "The 2021 requirement for a recent worsening-HF event has been dropped. Pooled VICTORIA + VICTOR: reduction in all-cause death, a secondary endpoint (§6.1.5.2).",
+          "caveat": "VICTOR, in stable patients without recent worsening, missed its primary endpoint.",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.5.2 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "5.4.6",
+              "class": "IIb",
+              "level": "B",
+              "population": "NYHA II–IV with worsening HF"
+            }
+          ]
         }
       }
     },
     {
       "therapy": "Hydralazine / nitrate",
-      "therapy_note": "No HFmrEF or HFpEF recommendation exists",
+      "therapy_note": "AMT",
       "drugs": [
-        { "name": "Hydralazine", "start": "37.5 mg tds", "target": "75 mg tds" },
-        { "name": "Isosorbide dinitrate", "start": "20 mg tds", "target": "40 mg tds" }
+        {
+          "name": "Hydralazine",
+          "start": "37.5 mg tds",
+          "target": "75 mg tds"
+        },
+        {
+          "name": "Isosorbide dinitrate",
+          "start": "20 mg tds",
+          "target": "40 mg tds"
+        }
       ],
       "recommendations": {
         "hfref": {
-          "class": "IIa", "level": "B",
-          "qualifier": "Self-identified Black patients, LVEF ≤35%",
-          "trials": [{
-            "name": "A-HeFT",
-            "doi": "10.1056/NEJMoa042934",
-            "population": "Self-identified Black patients, NYHA III-IV",
-            "intervention": "Hydralazine + isosorbide dinitrate, added to standard therapy",
-            "control": "Placebo",
-            "outcome": "All-cause mortality",
-            "result": "-43%",
-            "direction": "improvement",
-            "quoted_in_guideline": false
-          }],
-          "verbatim": "Hydralazine and isosorbide dinitrate should be considered in self-identified black patients with LVEF ≤35% or with an LVEF <45% combined with a dilated left ventricle in NYHA class III-IV despite treatment with an ACE-I (or ARNI), a beta-blocker and an MRA to reduce the risk of HF hospitalization and death.",
-          "verbatim_refs": "142",
-          "source": { "doc": "esc-hf-2021", "section": "5.4.4" }, "verified": "2026-08-26"
+          "class": "IIa",
+          "level": "B2",
+          "lvef": "≤40%",
+          "qualifier": "self-identified black patients",
+          "trials": [
+            {
+              "name": "A-HeFT",
+              "doi": "10.1056/NEJMoa042934",
+              "population": "Self-identified Black patients, NYHA III-IV",
+              "intervention": "Hydralazine + isosorbide dinitrate, added to standard therapy",
+              "control": "Placebo",
+              "outcome": "All-cause mortality",
+              "result": "-43%",
+              "direction": "improvement",
+              "quoted_in_guideline": false,
+              "trial_id": "a-heft",
+              "endpoint_met": true
+            }
+          ],
+          "verbatim": "Hydralazine and isosorbide dinitrate should be considered in self-identified black patients with symptomatic HFrEF with LVEF ≤40% on top of optimal FMT to reduce the risk of HFH and death.",
+          "verbatim_refs": "300",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.5.3 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "5.4.4",
+              "class": "IIa",
+              "level": "B",
+              "population": "LVEF ≤35%, or <45% with dilated LV, NYHA III–IV"
+            }
+          ],
+          "alternatives": [
+            {
+              "class": "IIb",
+              "level": "C",
+              "lvef": "≤40%",
+              "qualifier": "ARNI, ACE-I and ARB all not tolerated",
+              "verbatim": "Hydralazine and isosorbide dinitrate may be considered in patients with symptomatic HFrEF with LVEF ≤40% who cannot tolerate ARNI, ACE-I, or ARB to reduce the risk of HFH and death.",
+              "verbatim_refs": "301",
+              "notes": "Based on V-HeFT I: men only, on digoxin and diuretics only (§6.1.5.3).",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "6.1.5.3 · Rec Table 5"
+              },
+              "verified": "2026-10-24"
+            }
+          ]
         }
       }
     },
     {
-      "therapy": "Digoxin",
-      "therapy_note": "No HFmrEF or HFpEF recommendation exists",
-      "drugs": [{ "name": "Digoxin", "start": "62.5 µg od", "target": "250 µg od" }],
+      "therapy": "Cardiac glycoside",
+      "therapy_note": "AMT",
+      "drugs": [
+        {
+          "name": "Digoxin",
+          "start": "62.5 µg od",
+          "target": "250 µg od"
+        },
+        {
+          "name": "Digitoxin",
+          "start": "0.07 mg od",
+          "target": "0.1 mg od"
+        }
+      ],
       "recommendations": {
         "hfref": {
-          "class": "IIb", "level": "B",
-          "qualifier": "Sinus rhythm, symptomatic despite optimal medical therapy",
-          "trials": [{
-            "name": "DIG",
-            "doi": "10.1056/NEJM199702203360801",
-            "population": "Sinus rhythm",
-            "intervention": "Digoxin 62.5→250 µg od",
-            "control": "Placebo",
-            "outcome": "All-cause mortality (primary); HF hospitalisation (secondary)",
-            "result": "Mortality neutral overall; HF hospitalisation reduced",
-            "direction": "neutral",
-            "quoted_in_guideline": false
-          }],
-          "verbatim": "Digoxin may be considered in patients with symptomatic HFrEF in sinus rhythm despite treatment with an ACE-I (or ARNI), a beta-blocker and an MRA, to reduce the risk of hospitalization (both all-cause and HF hospitalizations).",
-          "verbatim_refs": "144",
-          "caveat": "In the HFmrEF stratum there was a trend to excess CV death; ESC states insufficient data to recommend its use.",
-          "source": { "doc": "esc-hf-2021", "section": "5.4.5" }, "verified": "2026-08-26"
+          "class": "IIa",
+          "level": "B1",
+          "lvef": "≤40%",
+          "trials": [
+            {
+              "name": "DIG",
+              "doi": "10.1056/NEJM199702203360801",
+              "population": "Sinus rhythm",
+              "intervention": "Digoxin 62.5→250 µg od",
+              "control": "Placebo",
+              "outcome": "All-cause mortality (primary); HF hospitalisation (secondary)",
+              "result": "Mortality neutral overall; HF hospitalisation reduced",
+              "direction": "neutral",
+              "quoted_in_guideline": false,
+              "trial_id": "dig",
+              "endpoint_met": false
+            },
+            {
+              "name": "DIGIT-HF",
+              "trial_id": "digit-hf",
+              "doi": "10.1056/NEJMoa2415471",
+              "population": "LVEF ≤40% + NYHA III/IV, or LVEF ≤30% + NYHA II; AF permitted",
+              "intervention": "Digitoxin 0.07 mg od, titrated to serum 10.5–23.6 nmol/L",
+              "control": "Placebo",
+              "outcome": "All-cause death or HFH",
+              "result": "HR 0.82 (0.69–0.98), P=.03",
+              "direction": "improvement",
+              "endpoint_met": true,
+              "quoted_in_guideline": true
+            }
+          ],
+          "verbatim": "A cardiac glycoside (digoxin or digitoxin) should be considered in patients with symptomatic HFrEF with LVEF ≤40%, despite optimal FMT, to reduce the risk of HFH.",
+          "verbatim_refs": "303,304",
+          "notes": "Sinus-rhythm restriction removed; DIGIT-HF included AF. Neither component of the DIGIT-HF composite was significant alone.",
+          "caveat": "In the HFmrEF stratum there was a trend to excess CV death; ESC states insufficient data to recommend its use. (ESC 2021; 2026 restricts the recommendation to LVEF ≤40%.)",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "6.1.5.4 · Rec Table 5"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "5.4.5",
+              "class": "IIb",
+              "level": "B",
+              "population": "digoxin, sinus rhythm"
+            }
+          ]
         }
-      }
+      },
+      "drug_note": "Titrate to plasma levels; digoxin target <1.2 ng/mL. Digoxin renally cleared, digitoxin hepatically."
     }
   ]
 }

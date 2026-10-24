@@ -1,0 +1,424 @@
+{
+  "id": "hf-prevention",
+  "title": "Prevention · Stage A and Stage B",
+  "subtitle": "ESC 2026 · at risk (A) and pre-HF (B) — no symptoms or signs of HF",
+  "drugColumnLabel": "Drug · start → target",
+  "columns": [
+    {
+      "key": "stage_a",
+      "label": "Stage A · at risk"
+    },
+    {
+      "key": "stage_b",
+      "label": "Stage B · pre-HF"
+    }
+  ],
+  "rows": [
+    {
+      "therapy": "Blood pressure",
+      "therapy_note": "SBP target <130 mmHg",
+      "recommendations": {
+        "stage_a": {
+          "class": "I",
+          "level": "A",
+          "verbatim": "Strict blood pressure control (systolic blood pressure target <130 mmHg) is recommended in patients with hypertension or stage B HF to reduce the risk of HF.",
+          "verbatim_refs": "63–69,102",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.1.1 · Rec Table 1"
+          },
+          "verified": "2026-10-24",
+          "qualifier": "hypertension"
+        },
+        "stage_b": {
+          "class": "I",
+          "level": "A",
+          "verbatim": "Strict blood pressure control (systolic blood pressure target <130 mmHg) is recommended in patients with hypertension or stage B HF to reduce the risk of HF.",
+          "verbatim_refs": "63–69,102",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.1.1 · Rec Table 1"
+          },
+          "verified": "2026-10-24",
+          "qualifier": "stage B"
+        }
+      }
+    },
+    {
+      "therapy": "Lifestyle counselling",
+      "therapy_note": "Weight, diet, activity, smoking, alcohol, drugs",
+      "recommendations": {
+        "stage_a": {
+          "class": "I",
+          "level": "C",
+          "verbatim": "Counselling on healthy lifestyle choices including maintaining a healthy weight, consuming a well-balanced diet, avoiding sedentary behaviour, abstaining from smoking and heavy alcohol consumption as well as counselling against the use of drugs such as cocaine, amphetamines, and anabolic steroids is recommended for all patients with stage A or B HF to reduce the risk of HF progression.",
+          "verbatim_refs": "74,84,85,87,91,95–100,109–112",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.1.3 · Rec Table 1"
+          },
+          "verified": "2026-10-24"
+        },
+        "stage_b": {
+          "class": "I",
+          "level": "C",
+          "verbatim": "Counselling on healthy lifestyle choices including maintaining a healthy weight, consuming a well-balanced diet, avoiding sedentary behaviour, abstaining from smoking and heavy alcohol consumption as well as counselling against the use of drugs such as cocaine, amphetamines, and anabolic steroids is recommended for all patients with stage A or B HF to reduce the risk of HF progression.",
+          "verbatim_refs": "74,84,85,87,91,95–100,109–112",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.1.3 · Rec Table 1"
+          },
+          "verified": "2026-10-24"
+        }
+      }
+    },
+    {
+      "therapy": "ACE-I (ARB if intolerant)",
+      "drugs": [
+        {
+          "name": "Enalapril",
+          "start": "2.5 mg bd",
+          "target": "10–20 mg bd"
+        },
+        {
+          "name": "Captopril",
+          "start": "6.25 mg tds",
+          "target": "50 mg tds"
+        },
+        {
+          "name": "Trandolapril",
+          "start": "0.5 mg od",
+          "target": "4 mg od"
+        }
+      ],
+      "drug_note": "Agents and doses as in Table 11; captopril and trandolapril targets are post-MI derived.",
+      "recommendations": {
+        "stage_a": {
+          "class": null,
+          "level": null,
+          "notes": "No stage A recommendation for ACE-I/ARB beyond blood-pressure control.",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.1 · Rec Table 1"
+          },
+          "verified": "2026-10-24"
+        },
+        "stage_b": {
+          "class": "I",
+          "level": "A",
+          "verbatim": "An ACE-I or ARB (if intolerant to ACE-I) is recommended in patients with stage B HF and LVEF ≤40% to reduce the risk of HFH and death.",
+          "verbatim_refs": "135–138,144",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.2.1 · Rec Table 2"
+          },
+          "verified": "2026-10-24",
+          "lvef": "≤40%",
+          "trials": [
+            {
+              "name": "SOLVD-Prevention",
+              "trial_id": "solvd-p",
+              "doi": "10.1056/NEJM199209033271003",
+              "population": "Asymptomatic LVEF ≤35%, not on HF drug treatment",
+              "intervention": "Enalapril 2.5–20 mg/day",
+              "control": "Placebo",
+              "outcome": "All-cause mortality",
+              "result": "Risk reduction 8% (−8 to 21), P=0.30",
+              "direction": "neutral",
+              "endpoint_met": false,
+              "quoted_in_guideline": false
+            },
+            {
+              "name": "SAVE",
+              "trial_id": "save",
+              "doi": "10.1056/NEJM199209033271001",
+              "population": "3–16 days post-MI, LVEF ≤40%, no overt HF or ischaemic symptoms",
+              "intervention": "Captopril",
+              "control": "Placebo",
+              "outcome": "All-cause mortality",
+              "result": "20% vs 25%; risk reduction 19% (3–32), P=0.019",
+              "direction": "improvement",
+              "endpoint_met": true,
+              "quoted_in_guideline": false
+            },
+            {
+              "name": "TRACE",
+              "trial_id": "trace",
+              "doi": "10.1056/NEJM199512213332503",
+              "population": "Days 3–7 post-MI, echo LVEF ≤35%",
+              "intervention": "Trandolapril",
+              "control": "Placebo",
+              "outcome": "All-cause death",
+              "result": "34.7% vs 42.3%; RR 0.78 (0.67–0.91), P=0.001",
+              "direction": "improvement",
+              "endpoint_met": true,
+              "quoted_in_guideline": false
+            }
+          ],
+          "caveat": "Trial populations: SOLVD-Prevention LVEF ≤35%; SAVE post-MI ≤40%; TRACE post-MI ≤35%. Trials from the 1990s, before contemporary post-MI and comorbidity care (§4.2.1)."
+        }
+      }
+    },
+    {
+      "therapy": "Beta-blocker",
+      "drugs": [
+        {
+          "name": "Carvedilol",
+          "start": "3.125 mg bd",
+          "target": "25 mg bd"
+        },
+        {
+          "name": "Metoprolol succinate",
+          "start": "12.5–25 mg od",
+          "target": "200 mg od"
+        },
+        {
+          "name": "Bisoprolol",
+          "start": "1.25 mg od",
+          "target": "10 mg od"
+        }
+      ],
+      "drug_note": "Agents and doses as in Table 11 (HF trials). CAPRICORN used carvedilol 6.25 → 25 mg bd.",
+      "recommendations": {
+        "stage_a": {
+          "class": null,
+          "level": null,
+          "notes": "No stage A recommendation. REDUCE-AMI: no difference in HF risk with beta-blockers after MI with LVEF >50% (§4.1.4.2).",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.1 · Rec Table 1"
+          },
+          "verified": "2026-10-24"
+        },
+        "stage_b": {
+          "class": "I",
+          "level": "B1",
+          "verbatim": "A beta-blocker is recommended in patients with stage B HF and LVEF <50% to reduce the risk of HFH or death.",
+          "verbatim_refs": "35,139,140",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.2.1 · Rec Table 2"
+          },
+          "verified": "2026-10-24",
+          "lvef": "<50%",
+          "trials": [
+            {
+              "name": "CAPRICORN",
+              "trial_id": "capricorn",
+              "doi": "10.1016/S0140-6736(00)04560-8",
+              "population": "Acute MI, LVEF ≤40%",
+              "intervention": "Carvedilol 6.25 → 25 mg bd",
+              "control": "Placebo",
+              "outcome": "All-cause mortality (secondary; primary composite neutral)",
+              "result": "All-cause mortality HR 0.77 (0.60–0.98)",
+              "direction": "neutral",
+              "endpoint_met": false,
+              "quoted_in_guideline": true
+            }
+          ],
+          "caveat": "Use at LVEF 41–49% is described as not well studied but reasonable; the post-MI BETAMI–DANBLOCK + REBOOT-CNIC meta-analysis supports the mildly reduced range. CAPRICORN allowed IV diuretics, so not all participants were truly asymptomatic (§4.2.1)."
+        }
+      }
+    },
+    {
+      "therapy": "Eplerenone",
+      "therapy_note": "Post-MI",
+      "drugs": [
+        {
+          "name": "Eplerenone",
+          "start": "25 mg od",
+          "target": "50 mg od"
+        }
+      ],
+      "recommendations": {
+        "stage_a": {
+          "class": null,
+          "level": null,
+          "notes": "—",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.1 · Rec Table 1"
+          },
+          "verified": "2026-10-24"
+        },
+        "stage_b": {
+          "class": "I",
+          "level": "B1",
+          "verbatim": "Eplerenone is recommended in patients with LVEF ≤40% after myocardial infarction with signs of HF or diabetes to reduce the risk of HFH and death.",
+          "verbatim_refs": "143",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.2.1 · Rec Table 2"
+          },
+          "verified": "2026-10-24",
+          "lvef": "≤40%",
+          "qualifier": "post-MI with signs of HF or diabetes",
+          "trials": [
+            {
+              "name": "EPHESUS",
+              "trial_id": "ephesus",
+              "doi": "10.1056/NEJMoa030207",
+              "population": "Acute MI complicated by LV dysfunction and HF (ESC 2026: LVEF ≤40% with HF signs or diabetes)",
+              "intervention": "Eplerenone 25 → 50 mg od",
+              "control": "Placebo",
+              "outcome": "Co-primary: (1) all-cause death; (2) CV death or CV hospitalisation",
+              "result": "Death RR 0.85 (0.75–0.96), P=0.008; CV death/hosp RR 0.87 (0.79–0.95), P=0.002",
+              "direction": "improvement",
+              "endpoint_met": true,
+              "quoted_in_guideline": false
+            }
+          ],
+          "caveat": "Wording differs within the guideline: Rec Table 2 says signs of HF “or” diabetes; the §4.2.1 prose says LVEF ≤40% “and” diabetes. Patients with signs of HF are stage C, not B."
+        }
+      }
+    },
+    {
+      "therapy": "SGLT2 inhibitor",
+      "therapy_note": "T2DM",
+      "drugs": [
+        {
+          "name": "Dapagliflozin",
+          "target": "10 mg od"
+        },
+        {
+          "name": "Empagliflozin",
+          "target": "10 mg od"
+        }
+      ],
+      "recommendations": {
+        "stage_a": {
+          "class": "I",
+          "level": "A",
+          "verbatim": "An SGLT2-I is recommended in patients with T2DM at risk of HF (multiple ASCVD risk factors or established ASCVD) to reduce the risk of HF and CV death.",
+          "verbatim_refs": "103",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.1.1 · Rec Table 1"
+          },
+          "verified": "2026-10-24",
+          "qualifier": "T2DM with multiple ASCVD risk factors or ASCVD",
+          "alternatives": [
+            {
+              "class": "I",
+              "level": "A",
+              "verbatim": "An SGLT2-I is recommended in patients with T2DM and CKD to reduce the risk of HF or CV death.",
+              "verbatim_refs": "104",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "4.1.4.3 · Rec Table 1"
+              },
+              "verified": "2026-10-24",
+              "qualifier": "T2DM + CKD (as defined by DAPA-CKD, EMPA-KIDNEY, CREDENCE entry criteria)"
+            }
+          ]
+        },
+        "stage_b": {
+          "class": null,
+          "level": null,
+          "notes": "No stage B-specific recommendation; the stage A diabetes recommendations still apply.",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.2 · Rec Table 2"
+          },
+          "verified": "2026-10-24"
+        }
+      }
+    },
+    {
+      "therapy": "Finerenone",
+      "therapy_note": "T2DM + CKD",
+      "drugs": [
+        {
+          "name": "Finerenone"
+        }
+      ],
+      "drug_note": "ESC 2026 Table 11 gives HF dosing only (10–20 → 20–40 mg od by eGFR).",
+      "recommendations": {
+        "stage_a": {
+          "class": "I",
+          "level": "A",
+          "verbatim": "Finerenone is recommended in patients with T2DM and CKD to reduce the risk of HF.",
+          "verbatim_refs": "105–108",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.1.4.3 · Rec Table 1"
+          },
+          "verified": "2026-10-24",
+          "qualifier": "T2DM + CKD with albuminuria (FIDELIO-DKD / FIGARO-DKD entry criteria)",
+          "notes": "CKD as defined by trial entry (footnote d): FIDELIO-DKD — eGFR 25–60 + UACR 30–300 mg/g + retinopathy, or eGFR 25–75 + UACR 300–5000; FIGARO-DKD — eGFR 25–90 + UACR 30–<300, or eGFR >60 + UACR 300–5000."
+        },
+        "stage_b": {
+          "class": null,
+          "level": null,
+          "notes": "No stage B-specific recommendation.",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.2 · Rec Table 2"
+          },
+          "verified": "2026-10-24"
+        }
+      }
+    },
+    {
+      "therapy": "GLP-1 receptor agonist",
+      "therapy_note": "T2DM",
+      "recommendations": {
+        "stage_a": {
+          "class": "IIa",
+          "level": "A",
+          "verbatim": "A GLP-1 RA should be considered in patients with T2DM and at least one other additional CV risk factor to reduce the risk of HF or CV death.",
+          "verbatim_refs": "71,113,114",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.1.1 · Rec Table 1"
+          },
+          "verified": "2026-10-24",
+          "qualifier": "T2DM + ≥1 additional CV risk factor"
+        },
+        "stage_b": {
+          "class": null,
+          "level": null,
+          "notes": "No stage B-specific recommendation.",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.2 · Rec Table 2"
+          },
+          "verified": "2026-10-24"
+        }
+      }
+    },
+    {
+      "therapy": "Statin",
+      "recommendations": {
+        "stage_a": {
+          "class": "IIa",
+          "level": "A",
+          "verbatim": "Treatment with a statin should be considered in people at high risk of, or with established ASCVD, to reduce the risk of HF.",
+          "verbatim_refs": "75",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.1.1 · Rec Table 1"
+          },
+          "verified": "2026-10-24",
+          "qualifier": "high ASCVD risk or established ASCVD",
+          "notes": "Effect on HF is modest and mainly via CAD (§4.1.1)."
+        },
+        "stage_b": {
+          "class": null,
+          "level": null,
+          "notes": "—",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "4.2 · Rec Table 2"
+          },
+          "verified": "2026-10-24"
+        }
+      }
+    }
+  ],
+  "intro": "Neither stage has symptoms or signs of HF. Stage A (at risk): risk factors such as hypertension, diabetes, obesity, ASCVD, CKD or cardiotoxic exposure (§4.1). Stage B (pre-HF): a structural abnormality — e.g. LV hypertrophy, chamber enlargement, wall-motion or myocardial tissue abnormality, valve disease — or a functional one — e.g. reduced LV/RV systolic function, raised filling pressures, abnormal diastolic function (Figure 2). An asymptomatic LVEF <50% without another explanation is LV systolic dysfunction, for both sexes and at any age (§4.2.1).",
+  "intro_source": {
+    "doc": "esc-hf-2026",
+    "section": "3.3.2, 4.1, 4.2.1 · Figure 2"
+  }
+}

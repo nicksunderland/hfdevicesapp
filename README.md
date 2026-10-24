@@ -3,10 +3,13 @@
 A static site that renders clinical guideline recommendations from structured data.
 Content lives in `data/*.json`; the site is generated from it. Nobody edits HTML.
 
-Pages: Pharmacotherapy, Devices, Comorbidity, Cardio-Renal-Metabolic (HF drugs with
-independent grading in CKD/T2DM guidelines), Beyond guidelines (pipeline drugs), Gaps
-(where the evidence, or agreement between societies, runs out), Driving (DVLA restrictions),
-About.
+Pages: Pharmacotherapy, Prevention (stage A/B), Devices, Comorbidity, Cardio-Renal-Metabolic
+(HF drugs with independent grading in CKD/T2DM guidelines), Key trials (PICO, baseline
+characteristics and achieved doses), Beyond guidelines (pipeline drugs), Gaps (where the
+evidence, or agreement between societies, runs out), Driving (DVLA restrictions), About.
+
+Recommendation tables follow the ESC 2026 phenotypes: HFrEF (LVEF <50%) and HFpEF (≥50%).
+HFmrEF no longer exists; former HFmrEF grades are carried as `supersedes` on the HFrEF cell.
 
 ## Run it
 
@@ -54,9 +57,30 @@ recommendations via `alternatives`, each of which can carry its own `source`, `v
 the example — write a dedicated table component instead (see `DrivingTable.astro`) rather
 than forcing it through the chip/legend machinery.
 
-The column set defaults to the three EF bands, but a dataset can override it with its own
+The column set defaults to the two ESC 2026 phenotypes (`hfref`, `hfpef`), but a dataset can override it with its own
 `columns: [{ key, label }]` (see `data/hf-cardiorenal.json`, which uses `ckd`/`t2dm` instead
 of `hfref`/`hfmref`/`hfpef`) for tables organised on a different axis entirely.
+
+## Fields added for ESC 2026
+
+- `level` may be `B1` or `B2` (ESC 2026 split Level B). Older documents keep plain `B`.
+- `lvef` — the recommendation's own threshold, verbatim (`"≤35%"`, `"<45%"`). The HFrEF column
+  now spans LVEF <50%, so any narrower threshold must be stated here, not left implied by the column.
+- `supersedes` — `[{doc, section, class, level, population}]`: the grade(s) this recommendation
+  replaced. Rendered as a grey “was …” line. Use it whenever a row moves to a newer document, so
+  “2021 §7.3.4 IIb C → 2026 Rec Table 5 I A” stays visible.
+- `trial_id` on a trial entry links it to the Key trials page; the validator checks the id exists.
+- `intro` on a dataset renders a short definitions note above the table (used on Prevention).
+
+## Key trials (`data/hf-trials.json`)
+
+One entry per landmark trial: PICO, design, n, follow-up, primary result as reported,
+`endpoint_met`, `direction`, secondary results, and — from the full paper only — `demographics`
+(per arm, transcribed exactly as printed, never pooled or converted) and `doses` (achieved doses,
+discontinuation). `extracted_from` is `full_text` or `abstract`; abstract-only trials show empty
+baseline tables rather than numbers from a secondary source. PDFs live in `trials/` (see
+`trials/README.md` for naming and the list still to download); `guideline_refs` gives the ESC 2026
+reference number.
 
 ## Non-ESC grading (KDIGO, NICE, ...)
 
@@ -113,7 +137,10 @@ rather than approximate it. `class: null` rows don't get one — there's no tabl
 - A source key not present in `sources.json`
 - An invalid class or level, or a class with no level (skipped in favour of a `chip_style`
   check when `chip_label` is set — see Non-ESC grading above)
-- A trial missing `quoted_in_guideline`
+- A trial missing `quoted_in_guideline`, or a `trial_id` with no Key-trials entry
+- A `supersedes` entry with an unknown source or no section
+- Key-trials entries missing PICO fields, `endpoint_met`, a valid `direction`, or `table_source`
+  for any transcribed baseline data
 - A quote of 15 words or more
 - Rows not verified in over 12 months
 

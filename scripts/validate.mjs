@@ -2,15 +2,18 @@
 // Catches the failure modes that matter: a recommendation with no source,
 // an unknown source key, an invalid class, a stale verification date.
 
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const DATA = 'data';
 const sources = JSON.parse(readFileSync(join(DATA, 'sources.json'), 'utf8'));
 const VALID_CLASS = ['I', 'IIa', 'IIb', 'III', null];
-const VALID_LEVEL = ['A', 'B', 'C', null];
+// ESC 2026 split B into B1/B2; older documents keep plain B.
+const VALID_LEVEL = ['A', 'B', 'B1', 'B2', 'C', null];
 const VALID_CHIP_STYLE = ['k1', 'k2a', 'k2b', 'k3', 'k0'];
 const STALE_DAYS = 365;
+const trials = JSON.parse(readFileSync(join(DATA, 'hf-trials.json'), 'utf8'));
+const trialIds = new Set(trials.trials.map(t => t.id));
 
 let errors = 0, warnings = 0;
 const err = m => { console.error(`  ERROR  ${m}`); errors++; };
@@ -42,7 +45,15 @@ function checkRec(file, therapy, key, rec, parent = null) {
   else if (!sources[rec.source.doc]) err(`${where}: unknown source "${rec.source.doc}"`);
   if (rec.source?.doc && !rec.source.section) err(`${where}: no source.section`);
 
+  for (const o of rec.supersedes || []) {
+    if (!sources[o.doc]) err(`${where}: supersedes unknown source "${o.doc}"`);
+    if (!o.section) err(`${where}: supersedes entry with no section`);
+    if (!VALID_CLASS.includes(o.class ?? null)) err(`${where}: supersedes invalid class "${o.class}"`);
+  }
+
   for (const t of rec.trials || []) {
+    if (t.trial_id && !trialIds.has(t.trial_id))
+      err(`${where}: trial "${t.name}" links to unknown trial_id "${t.trial_id}"`);
     if (t.quoted_in_guideline === undefined)
       err(`${where}: trial "${t.name}" missing quoted_in_guideline`);
     if (t.quoted_in_guideline === null)
@@ -60,7 +71,7 @@ function checkRec(file, therapy, key, rec, parent = null) {
 }
 
 for (const file of readdirSync(DATA).filter(f => f.endsWith('.json'))) {
-  if (file === 'sources.json' || file === 'gaps.json') continue;
+  if (file === 'sources.json' || file === 'gaps.json' || file === 'hf-trials.json') continue;
   const ds = JSON.parse(readFileSync(join(DATA, file), 'utf8'));
   if (!ds.rows) continue;
   for (const row of ds.rows) {
@@ -68,6 +79,26 @@ for (const file of readdirSync(DATA).filter(f => f.endsWith('.json'))) {
     for (const [key, rec] of Object.entries(row.recommendations))
       checkRec(file, row.therapy, key, rec);
   }
+}
+
+// Key-trials dataset: every figure needs provenance, and a cited PDF must actually be on disk.
+const VALID_DIR = ['improvement', 'neutral', 'detrimental'];
+const seenIds = new Set();
+for (const t of trials.trials) {
+  const where = `hf-trials.json › ${t.id}`;
+  if (seenIds.has(t.id)) err(`${where}: duplicate id`);
+  seenIds.add(t.id);
+  for (const f of ['name', 'doi', 'year', 'population', 'intervention', 'control', 'primary_outcome', 'result'])
+    if (!t[f]) err(`${where}: missing ${f}`);
+  if (!VALID_DIR.includes(t.direction)) err(`${where}: invalid direction "${t.direction}"`);
+  if (typeof t.endpoint_met !== 'boolean') err(`${where}: endpoint_met must be true/false`);
+  if (!['full_text', 'abstract'].includes(t.extracted_from)) err(`${where}: extracted_from must be full_text or abstract`);
+  if (t.pdf && !existsSync(join('trials', t.pdf))) warn(`${where}: pdf "${t.pdf}" not present in trials/ (PDFs are not committed)`);
+  if (t.extracted_from === 'full_text' && !t.pdf) err(`${where}: full_text extraction with no pdf`);
+  if ((t.demographics || t.doses) && !t.table_source) err(`${where}: demographics/doses with no table_source`);
+  if (!t.demographics) warn(`${where}: demographics pending — paper not downloaded`);
+  if (t.guideline_refs) for (const r of t.guideline_refs)
+    if (!sources[r.doc]) err(`${where}: guideline_ref unknown source "${r.doc}"`);
 }
 
 console.log(`\n${errors} error(s), ${warnings} warning(s)`);

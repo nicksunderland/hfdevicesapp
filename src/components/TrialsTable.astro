@@ -1,0 +1,150 @@
+---
+import sources from '../../data/sources.json';
+
+const { dataset } = Astro.props;
+
+const DIR_STYLE = { 'improvement': 'dir-improve', 'neutral': 'dir-neutral', 'detrimental': 'dir-detriment' };
+function dirClass(direction) {
+  return DIR_STYLE[direction] || 'dir-neutral';
+}
+function refLabel(r) {
+  const s = sources[r.doc];
+  const name = s ? `${s.society} ${s.year}${s.short ? ` ${s.short}` : ''}` : r.doc;
+  return r.ref ? `${name} ref ${r.ref}` : name;
+}
+function slug(c) {
+  return c.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+}
+
+const groups = dataset.categories
+  .map(c => ({ name: c, trials: dataset.trials.filter(t => t.category === c) }))
+  .filter(g => g.trials.length);
+const total = dataset.trials.length;
+const withPdf = dataset.trials.filter(t => t.pdf).length;
+---
+
+<h2>
+  {dataset.title}
+  {dataset.subtitle && <span class="sub">{dataset.subtitle}</span>}
+</h2>
+
+<div class="legend">
+  <div class="legend-row">
+    <b>Result</b>
+    <span><span class="result dir-improve">green</span> primary endpoint met</span>
+    <span><span class="result dir-neutral">grey</span> missed / neutral</span>
+    <span><span class="result dir-detriment">red</span> harm</span>
+  </div>
+  <div class="legend-row">
+    <b>Source</b>
+    <span><span class="srcflag full">full text</span> baseline table and doses transcribed from the paper (and its supplement where noted)</span>
+    <span><span class="srcflag abs">abstract</span> PICO and result from the PubMed abstract; baseline table and doses pending the paper</span>
+  </div>
+  <div class="legend-row">
+    <span>{withPdf} of {total} papers downloaded. Baseline values are shown per arm exactly as published — not pooled,
+    rounded or converted (e.g. a trial reporting “male, n (%)” is shown that way). Effect sizes are the primary
+    publication's; whether the guideline quotes them is recorded on the recommendation pages.</span>
+  </div>
+</div>
+
+<div class="trial-filter" role="group" aria-label="Filter trials by category">
+  <button type="button" class="tf-btn" data-cat="all" aria-pressed="true">All ({total})</button>
+  {groups.map(g => (
+    <button type="button" class="tf-btn" data-cat={slug(g.name)} aria-pressed="false">{g.name} ({g.trials.length})</button>
+  ))}
+</div>
+
+{groups.map(g => (
+  <section class="trial-group" data-cat={slug(g.name)}>
+    <h3 class="tg-hd">{g.name}</h3>
+    {g.trials.map(t => (
+      <details class="tcard" id={t.id}>
+        <summary>
+          <span class="tc-name">
+            {t.name}
+            <a class="doi" href={`https://doi.org/${t.doi}`} target="_blank" rel="noopener noreferrer" title={`DOI: ${t.doi}`}>↗</a>
+            <small>{t.year} · n={t.n.toLocaleString('en-GB')}{t.phenotype ? ` · ${t.phenotype}` : ''}</small>
+          </span>
+          <span class="tc-pico">
+            <span class="pico"><b>P</b>{t.population}</span>
+            <span class="pico"><b>I</b>{t.intervention}</span>
+            <span class="pico"><b>C</b>{t.control}</span>
+          </span>
+          <span class="tc-out">
+            <span class="pico"><b>O</b>{t.primary_outcome}</span>
+            <span class="pico"><b>R</b><span class={`result ${dirClass(t.direction)}`}>{t.result}</span></span>
+          </span>
+          <span class="tc-flag">
+            <span class={`srcflag ${t.extracted_from === 'full_text' ? 'full' : 'abs'}`}>{t.extracted_from === 'full_text' ? 'full text' : 'abstract'}</span>
+            {!t.endpoint_met && <span class="ep">primary endpoint not met</span>}
+          </span>
+        </summary>
+
+        <div class="tc-body">
+          <div class="tc-col">
+            <h4>Design</h4>
+            <p>{t.design}{t.follow_up && t.follow_up !== '—' ? ` · follow-up ${t.follow_up}` : ''}</p>
+            {t.secondary && (<><h4>Secondary / components</h4><p>{t.secondary}</p></>)}
+            {t.notes && (<><h4>Notes</h4><p class="caveat">{t.notes}</p></>)}
+            <h4>Publication</h4>
+            <p class="tc-cite">{t.title}{t.pmid && <> · PMID <a href={`https://pubmed.ncbi.nlm.nih.gov/${t.pmid}/`} target="_blank" rel="noopener noreferrer">{t.pmid}</a></>}</p>
+            {t.guideline_refs?.length > 0 && <p class="src">Cited in {t.guideline_refs.map(refLabel).join('; ')}</p>}
+            <p class="src">
+              {t.pdf ? <>PDF: trials/{t.pdf}</> : <span class="stale">PDF not downloaded — save as trials/{t.pdf_expected}</span>}
+              · verified {t.verified}
+            </p>
+          </div>
+
+          <div class="tc-col">
+            <h4>Baseline characteristics</h4>
+            {t.demographics ? (
+              <table class="tc-demo">
+                {t.arms ? (
+                  <thead><tr><th></th><th>{t.arms.intervention}</th><th>{t.arms.control}</th></tr></thead>
+                ) : (
+                  <thead><tr><th></th><th>Overall</th></tr></thead>
+                )}
+                <tbody>
+                  {t.demographics.map(d => (
+                    <tr>
+                      <td>{d.label}</td>
+                      {d.overall !== undefined ? <td>{d.overall}</td> : <><td>{d.intervention}</td><td>{d.control}</td></>}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            ) : (
+              <p class="nil">Pending — requires the full paper (Table 1).</p>
+            )}
+
+            <h4>Doses reached</h4>
+            {t.doses ? (
+              <ul class="tight tc-doses">{t.doses.map(d => <li><b>{d.label}:</b> {d.value}</li>)}</ul>
+            ) : (
+              <p class="nil">Pending — requires the full paper or its supplementary appendix.</p>
+            )}
+            {t.table_source && <p class="src">Source: {t.table_source}</p>}
+          </div>
+        </div>
+      </details>
+    ))}
+  </section>
+))}
+
+<script>
+  // Open a trial card when arriving from a recommendation cell's link (#trial-id).
+  function openFromHash() {
+    const el = location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView({ block: 'start' }); }
+  }
+  window.addEventListener('hashchange', openFromHash);
+  openFromHash();
+
+  document.querySelectorAll('.tf-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const cat = btn.dataset.cat;
+      document.querySelectorAll('.tf-btn').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+      document.querySelectorAll('.trial-group').forEach(g => { g.hidden = cat !== 'all' && g.dataset.cat !== cat; });
+    });
+  });
+</script>

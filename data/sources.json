@@ -6,7 +6,10 @@
     "short": "HF",
     "file": "guidelines/esc-hf-2021.pdf",
     "status": "current",
-    "partially_superseded_by": ["esc-hf-2023-update"]
+    "partially_superseded_by": [
+      "esc-hf-2023-update",
+      "esc-hf-2026"
+    ]
   },
   "esc-hf-2023-update": {
     "title": "2023 Focused Update of the 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure",
@@ -14,6 +17,17 @@
     "year": 2023,
     "short": "HF update",
     "file": "guidelines/esc-hf-2023.pdf",
+    "status": "current",
+    "partially_superseded_by": [
+      "esc-hf-2026"
+    ]
+  },
+  "esc-hf-2026": {
+    "title": "2026 ESC Guidelines for the management of heart failure",
+    "society": "ESC",
+    "year": 2026,
+    "short": "HF",
+    "file": "guidelines/esc-hf-2026.pdf",
     "status": "current"
   },
   "esc-pace-2021": {

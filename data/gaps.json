@@ -3,44 +3,100 @@
   "title": "Where the guidelines are silent",
   "entries": [
     {
-      "heading": "The HFmrEF block is one Class I and five Class IIb",
-      "body": "Only the SGLT2 inhibitor clears Class I. Everything else derives from post hoc or subgroup analysis of trials that were statistically neutral overall. ESC gives no internal ranking among ACE-I, ARB, ARNI, beta-blocker and MRA — the choice between them is discretionary, not evidence-ordered.",
-      "source": { "doc": "esc-hf-2021", "section": "7.3" }
+      "heading": "LVEF 41–49% now gets Class I FMT without a trial of its own",
+      "body": "ESC 2026 folded HFmrEF into HFrEF, so beta-blockers, ACE-I/ARNI/ARB and MRAs moved from IIb C to Class I at LVEF 41–49% overnight. The guideline says plainly that no large prospective RCT has enrolled this range exclusively; the support is subgroup and individual-patient analyses (beta-blocker IPD at LVEF 40–50%, CHARM at 40–49%, a PEACE subgroup) plus the argument that the pathophysiology resembles HFrEF. The grade changed by reclassification, not by new evidence. Many of these patients are already on an ACE-I and beta-blocker for CAD, hypertension or post-MI dysfunction.",
+      "source": {
+        "doc": "esc-hf-2026",
+        "section": "6.1.4 · Rec Table 5 footnote e"
+      }
     },
     {
-      "heading": "No prospective RCT has enrolled HFmrEF exclusively",
-      "body": "And none is likely to. Dedicated CRT trials in this band were abandoned for poor recruitment, and equipoise for withholding a beta-blocker at EF 46% is hard to defend. Level C reflects trial design, not effect size.",
-      "source": { "doc": "esc-hf-2021", "section": "7.3.7" }
+      "heading": "The MRA recommendation and the MRA evidence describe different people",
+      "body": "The recommendation is a steroidal MRA for HFrEF and a steroidal or non-steroidal MRA for HFpEF. Eplerenone was only ever tested to LVEF 35%, and TOPCAT (spironolactone, LVEF ≥45%) was neutral overall. The one positive trial covering LVEF 40–49% used finerenone — which the recommendation names only for HFpEF. The HFpEF Class I itself rests on a meta-analysis of FINEARTS-HF and TOPCAT in LVEF >40%, applied to a phenotype that starts at 50%. Finerenone at LVEF 41–49% is therefore trial-supported but not covered by the wording.",
+      "source": {
+        "doc": "esc-hf-2026",
+        "section": "6.1.2.2 · Rec Table 5 footnote c"
+      }
     },
     {
-      "heading": "Most HFmrEF patients are on an ACE-I and beta-blocker for a different reason",
-      "body": "ESC §7.3.1 notes that many will also have CAD, hypertension, or post-MI LV systolic dysfunction and will therefore already be on an ACE-I. §7.3.3 adds AF or angina as beta-blocker indications. Since 50–60% of HFmrEF is ischaemic, those drugs usually arrive by a Class I comorbidity route. The inversion worth correcting in clinic: the IIb agents are present, the Class I SGLT2 inhibitor is missing.",
-      "source": { "doc": "esc-hf-2021", "section": "7.3.1, 7.3.3" }
+      "heading": "Improved EF has a definition but no evidence base for stopping",
+      "body": "ESC 2026 defines improved LVEF as a rise of at least 10 points to above 40%, and recommends continuing FMT at full dose (I C). Withdrawal is IIb C and only for complete normalisation after treatment of a reversible cause. The evidence is two small open-label studies pointing different ways: TRED-HF relapsed 40% within six months; CATHEDRAL-HF (60 patients, single centre) did not. The guideline calls this remission rather than recovery. A patient at 46% who was 28% is a treatment responder, not a new HFrEF diagnosis at 46%.",
+      "source": {
+        "doc": "esc-hf-2026",
+        "section": "3.3.1, 6.1.8"
+      }
     },
     {
-      "heading": "Recovered EF is not the same disease",
-      "body": "A patient at EF 46% who was previously 28% is a treatment responder, not a de-novo HFmrEF patient. ESC notes HFmrEF may include patients whose LVEF has improved from ≤40% or declined from ≥50%. Continue therapy — for the original indication.",
-      "source": { "doc": "esc-hf-2021", "section": "7.2" }
+      "heading": "Device thresholds stop at 35% while HFrEF now runs to 49%",
+      "body": "Every primary-prevention ICD and sinus-rhythm CRT recommendation still requires LVEF ≤35%, so the newly enlarged HFrEF column has a 36–49% band with no device indication. The one exception is CRT rather than RV pacing when ventricular pacing is needed for high-degree AV block (IIa B1), which applies across HFrEF. Upgrade for pacing-induced dysfunction remains capped at 35%: a patient at 40% with a high RV-pacing burden and no new AV-block indication has no codified trigger, although reviewing the RV-pacing proportion is now IIa C.",
+      "source": {
+        "doc": "esc-hf-2026",
+        "section": "6.2 · Rec Tables 6–7"
+      }
     },
     {
-      "heading": "The codified CRT-upgrade trigger for pacing-induced HF stops at LVEF 35%",
-      "body": "ESC gives a IIa B recommendation to upgrade to CRT in patients who develop symptomatic HF with LVEF ≤35% and a significant RV pacing burden (~20% by observational data, not a hard cutoff per the guideline's own footnote). What's still uncovered: a patient whose EF falls into the 36–49% band under high-burden RV pacing has no codified trigger at all — the guideline's own line stops exactly at the HFrEF/HFmrEF boundary.",
-      "source": { "doc": "esc-pace-2021", "section": "6.4" }
+      "heading": "ESC grades the same procedure differently in different guidelines",
+      "body": "AF catheter ablation in HFrEF is I B (suspected tachycardia-induced cardiomyopathy) and IIa B in the 2024 AF guideline, but IIa C, for tightly selected patients, in the 2026 HF guideline. Mitral TEER for ventricular secondary MR is I A in the 2025 Valve guideline and I B1 in the 2026 HF guideline. The TEER difference may reflect the new evidence-grading system rather than any new trial; the AF difference reflects different selection criteria. Both are correct citations, and both are shown on the Comorbidity page.",
+      "source": {
+        "doc": "esc-hf-2026",
+        "section": "9.1.1.5, 9.3.3.2"
+      }
     },
     {
-      "heading": "Finerenone is licensed for this population and absent from ESC",
-      "body": "FINEARTS-HF is the first dedicated positive MRA trial in EF ≥40%, and worked on a background of SGLT2 inhibition. Watch the next ESC update before finalising any local protocol.",
-      "source": null
+      "heading": "Conduction system pacing: no recommendation is possible",
+      "body": "No RCT with patient-centred outcomes has tested His-bundle or left-bundle-branch-area pacing in HFrEF, so ESC 2026 makes no recommendation either way. LBBAP is described as a feasible alternative when coronary-sinus CRT fails. Practice has run ahead of the evidence here.",
+      "source": {
+        "doc": "esc-hf-2026",
+        "section": "6.2.3"
+      }
     },
     {
-      "heading": "NICE and ESC disagree on MRA in HFpEF",
-      "body": "NICE's 2025 update recommends considering an MRA for HFpEF outright. ESC's position, unchanged since TOPCAT was reported neutral overall, is no recommendation either way. Neither society has revised this since — the disagreement is current, not stale.",
-      "source": { "doc": "nice-hf-2025", "section": "1.5.4" }
+      "heading": "GLP-1 receptor agonists: recommended for weight and symptoms, not outcomes",
+      "body": "Semaglutide and tirzepatide get IIa B1 for symptomatic HF with LVEF ≥45% and BMI ≥30, to reduce weight and improve exercise capacity and quality of life. STEP-HFpEF and STEP-HFpEF DM were symptom-and-weight trials. SUMMIT met its event endpoint on few events, almost all of them worsening HF, with no reduction in CV death. ESC lists morbidity and mortality effects as an open question. The 45% threshold comes from the trials, not the phenotype boundary.",
+      "source": {
+        "doc": "esc-hf-2026",
+        "section": "10.1 · Rec Table 18; 14"
+      }
+    },
+    {
+      "heading": "Iron deficiency is defined one way and was trialled another",
+      "body": "The Task Force now prefers TSAT <20% alone as the definition of iron deficiency in HF. Every outcome trial behind the IV-iron recommendation enrolled on the older definition (ferritin <100, or 100–299 with TSAT <20%), which includes patients who are probably not iron-deficient. AFFIRM-AHF, IRONMAN and HEART-FID each missed their primary endpoint; the HFH recommendation also cites pooled analyses. The site's criteria line shows both definitions.",
+      "source": {
+        "doc": "esc-hf-2026",
+        "section": "10.4"
+      }
+    },
+    {
+      "heading": "Stage B treatment rests on 1990s trials and a threshold they did not test",
+      "body": "ACE-I in stage B (LVEF ≤40%) comes from SOLVD-Prevention (≤35%, mortality neutral), SAVE and TRACE — all before contemporary post-MI care. The beta-blocker recommendation runs to LVEF <50%, although ESC describes the 41–49% range as not well studied, and CAPRICORN missed its primary endpoint. The eplerenone wording differs within the document: “signs of HF or diabetes” in the table, “and diabetes” in the text; a patient with signs of HF is stage C, not B.",
+      "source": {
+        "doc": "esc-hf-2026",
+        "section": "4.2.1 · Rec Table 2"
+      }
+    },
+    {
+      "heading": "Vericiguat: the threshold comes from one trial, the second was neutral",
+      "body": "The recommendation covers LVEF <45%, taken from VICTORIA, which enrolled recently decompensated patients. The 2021 requirement for a recent worsening event has been dropped, yet VICTOR — stable, well-treated patients with LVEF ≤40% — missed its primary endpoint. The pooled all-cause mortality signal is from a secondary endpoint.",
+      "source": {
+        "doc": "esc-hf-2026",
+        "section": "6.1.5.2"
+      }
+    },
+    {
+      "heading": "NICE and ESC now agree on MRA in HFpEF — in direction, not strength",
+      "body": "NICE's 2025 update recommends considering an MRA for HFpEF. ESC 2026 now recommends one (I A), steroidal or non-steroidal, ending the disagreement this page used to record. The remaining difference is strength of wording.",
+      "source": {
+        "doc": "nice-hf-2025",
+        "section": "1.5.4"
+      }
     },
     {
       "heading": "NICE and ESC use different QRS floors for CRT",
-      "body": "NICE's 2014 technology appraisal offers CRT-D from a QRS of 120ms with LBBB, and offers no CRT at all — ICD only — for non-LBBB QRS 120–149ms outside NYHA IV. ESC's floor is 130ms throughout, and allows CRT (IIb B) for non-LBBB 130–149ms. The NICE document predates ESC's current pacing guideline by seven years; whether it reflects current UK practice is a separate question from what it says on paper.",
-      "source": { "doc": "nice-crt-2014", "section": "Table 1" }
+      "body": "NICE's 2014 technology appraisal offers CRT-D from a QRS of 120 ms with LBBB, and offers no CRT at all — ICD only — for non-LBBB QRS 120–149 ms outside NYHA IV. ESC's floor is still 130 ms, and ESC 2026 allows CRT for non-LBBB 130–149 ms at IIb C (previously IIb B in ESC 2021 Pacing). The NICE document predates both ESC documents by seven years or more; whether it reflects current UK practice is a separate question from what it says on paper.",
+      "source": {
+        "doc": "nice-crt-2014",
+        "section": "Table 1"
+      }
     }
   ]
 }

@@ -1,158 +1,512 @@
 {
   "id": "hf-comorbidity",
   "title": "Comorbidity and non-pharmacological",
-  "subtitle": "Applies across the EF spectrum unless stated",
+  "subtitle": "ESC 2026 HF, with ESC 2024 AF and ESC/EACTS 2025 Valve where they grade the same intervention",
   "axis": "ef",
   "rows": [
     {
       "therapy": "IV iron",
-      "criteria": ["Ferritin <100 µg/L, or 100-299 µg/L with TSAT <20%"],
-      "drugs": [{ "name": "Ferric carboxymaltose" }, { "name": "Ferric derisomaltose" }],
+      "criteria": [
+        "Trials enrolled: ferritin <100 ng/mL, or 100–299 ng/mL with TSAT <20%",
+        "ESC 2026 Task Force prefers TSAT <20% alone as the ID definition — not yet the trial entry criterion (§10.4)"
+      ],
+      "drugs": [
+        {
+          "name": "Ferric carboxymaltose"
+        },
+        {
+          "name": "Ferric derisomaltose"
+        }
+      ],
       "recommendations": {
         "hfref": {
-          "class": "I", "level": "A",
-          "qualifier": "symptoms and quality of life",
-          "verbatim": "Intravenous iron supplementation is recommended in symptomatic patients with HFrEF and HFmrEF, and iron deficiency, to alleviate HF symptoms and improve quality of life.",
-          "verbatim_refs": "12,41,47-49",
-          "notes": "Alleviates HF symptoms and improves quality of life.",
-          "alternatives": [
+          "class": "I",
+          "level": "B1",
+          "verbatim": "Intravenous iron supplementation is recommended in patients with symptomatic HFrEF and iron deficiency to alleviate HF symptoms and improve QoL.",
+          "verbatim_refs": "875–879",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "10.4 · Rec Table 19"
+          },
+          "verified": "2026-10-24",
+          "notes": "Symptoms and QoL.",
+          "trials": [],
+          "caveat": "Most outcome evidence comes from LVEF ≤45% (ESC 2023 footnote); the column now runs to <50%.",
+          "supersedes": [
             {
-              "class": "IIa", "level": "A",
-              "qualifier": "reduce hospitalisation (ferric carboxymaltose or ferric derisomaltose specifically)",
-              "verbatim": "Intravenous iron supplementation with ferric carboxymaltose or ferric derisomaltose should be considered in symptomatic patients with HFrEF and HFmrEF, and iron deficiency, to reduce the risk of HF hospitalization.",
-              "verbatim_refs": "12,41,43-46",
-              "trials": [{
-                "name": "AFFIRM-AHF / IRONMAN + meta-analyses",
-                "doi": "10.1016/S0140-6736(20)32339-4",
-                "population": "Iron deficiency, recent HF hospitalisation (AFFIRM-AHF) or chronic HFrEF (IRONMAN)",
-                "intervention": "Ferric carboxymaltose (AFFIRM-AHF) or ferric derisomaltose (IRONMAN)",
-                "control": "Placebo",
-                "outcome": "Recurrent HF hospitalisation and CV death",
-                "result": "Reduced — consistent across pooled meta-analyses of IV iron trials",
-                "direction": "improvement",
-                "quoted_in_guideline": false
-              }]
+              "doc": "esc-hf-2023-update",
+              "section": "Table 5",
+              "class": "I",
+              "level": "A",
+              "population": "HFrEF and HFmrEF"
             }
           ],
-          "source": { "doc": "esc-hf-2023-update", "section": "Table 5" }, "verified": "2026-08-26"
-        },
-        "hfmref": {
-          "class": "I", "level": "A",
-          "qualifier": "symptoms and quality of life",
-          "verbatim": "Intravenous iron supplementation is recommended in symptomatic patients with HFrEF and HFmrEF, and iron deficiency, to alleviate HF symptoms and improve quality of life.",
-          "verbatim_refs": "12,41,47-49",
-          "caveat": "Guideline footnote: most of the evidence refers to patients with LVEF ≤45%.",
           "alternatives": [
             {
-              "class": "IIa", "level": "A",
-              "qualifier": "reduce hospitalisation (ferric carboxymaltose or ferric derisomaltose specifically)",
-              "verbatim": "Intravenous iron supplementation with ferric carboxymaltose or ferric derisomaltose should be considered in symptomatic patients with HFrEF and HFmrEF, and iron deficiency, to reduce the risk of HF hospitalization.",
-              "verbatim_refs": "12,41,43-46",
-              "caveat": "Same LVEF ≤45% evidence caveat."
+              "class": "IIa",
+              "level": "B1",
+              "verbatim": "Intravenous iron supplementation should be considered in patients with symptomatic HFrEF and iron deficiency to reduce the risk of HFH.",
+              "verbatim_refs": "872–874,879,881,885,886,888",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "10.4 · Rec Table 19"
+              },
+              "verified": "2026-10-24",
+              "qualifier": "to reduce HFH",
+              "notes": "Agents are no longer named in the recommendation (2023 named FCM or FDI).",
+              "supersedes": [
+                {
+                  "doc": "esc-hf-2023-update",
+                  "section": "Table 5",
+                  "class": "IIa",
+                  "level": "A",
+                  "population": "HFrEF and HFmrEF"
+                }
+              ],
+              "trials": [
+                {
+                  "name": "AFFIRM-AHF",
+                  "trial_id": "affirm-ahf",
+                  "doi": "10.1016/S0140-6736(20)32339-4",
+                  "population": "Hospitalised for acute HF, LVEF <50%, iron deficiency (ferritin <100, or 100–299 with TSAT <20%)",
+                  "intervention": "IV ferric carboxymaltose",
+                  "control": "Placebo",
+                  "outcome": "Total HFH and CV death",
+                  "result": "RR 0.79 (0.62–1.01), P=0.059",
+                  "direction": "neutral",
+                  "endpoint_met": false,
+                  "quoted_in_guideline": false
+                },
+                {
+                  "name": "IRONMAN",
+                  "trial_id": "ironman",
+                  "doi": "10.1016/S0140-6736(22)02083-9",
+                  "population": "LVEF ≤45%, TSAT <20% or ferritin <100 µg/L",
+                  "intervention": "IV ferric derisomaltose",
+                  "control": "Usual care",
+                  "outcome": "Recurrent HFH and CV death",
+                  "result": "RR 0.82 (0.66–1.02), P=0.070",
+                  "direction": "neutral",
+                  "endpoint_met": false,
+                  "quoted_in_guideline": false
+                },
+                {
+                  "name": "HEART-FID",
+                  "trial_id": "heart-fid",
+                  "doi": "10.1056/NEJMoa2304968",
+                  "population": "Ambulatory HF, LVEF ≤40%, iron deficiency",
+                  "intervention": "IV ferric carboxymaltose, re-dosed 6-monthly as needed",
+                  "control": "Placebo",
+                  "outcome": "Hierarchical: death (12 mo), HFH (12 mo), 6MWD change (6 mo)",
+                  "result": "Win ratio 1.10 (99% CI 0.99–1.23), P=0.02 against a significance level of 0.01",
+                  "direction": "neutral",
+                  "endpoint_met": false,
+                  "quoted_in_guideline": false
+                }
+              ],
+              "caveat": "Each of the three largest outcome trials missed its primary endpoint; the recommendation also cites pooled analyses (refs 872–874)."
+            }
+          ]
+        },
+        "hfpef": {
+          "class": null,
+          "level": null,
+          "notes": "No recommendation — restricted to HFrEF.",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "10.4 · Rec Table 19"
+          },
+          "verified": "2026-10-24"
+        }
+      }
+    },
+    {
+      "therapy": "Obesity: GLP-1 RA / GIP–GLP-1 RA",
+      "therapy_note": "AMT",
+      "drugs": [
+        {
+          "name": "Semaglutide",
+          "target": "2.4 mg weekly sc"
+        },
+        {
+          "name": "Tirzepatide",
+          "target": "up to 15 mg weekly sc"
+        }
+      ],
+      "drug_note": "Trial doses (STEP-HFpEF, SUMMIT); not listed in ESC Table 11.",
+      "recommendations": {
+        "hfref": {
+          "class": "IIa",
+          "level": "B1",
+          "verbatim": "Semaglutide or tirzepatide should be considered for patients with symptomatic HF, LVEF ≥45%, and BMI ≥30 kg/m2, regardless of diabetes status, to reduce body weight, and improve exercise capacity and QoL.",
+          "verbatim_refs": "315–317,819,820,825",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "10.1 · Rec Table 18"
+          },
+          "verified": "2026-10-24",
+          "lvef": "≥45%",
+          "qualifier": "BMI ≥30, with or without diabetes",
+          "trials": [],
+          "notes": "Applies only to LVEF 45–49% within this column. Recommendation is for weight, exercise capacity and QoL — not HFH or mortality. Effect on morbidity and mortality is an evidence gap (§14).",
+          "alternatives": [
+            {
+              "class": "IIb",
+              "level": "C",
+              "verbatim": "Bariatric surgery may be considered in obese patients with HF and a BMI ≥35 kg/m2 to reduce body weight when repetitive and structured lifestyle changes combined with weight-reducing medications do not result in maintained weight loss.",
+              "verbatim_refs": "823,824",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "10.1 · Rec Table 18"
+              },
+              "verified": "2026-10-24",
+              "qualifier": "bariatric surgery, BMI ≥35, after lifestyle + drugs fail"
+            }
+          ]
+        },
+        "hfpef": {
+          "class": "IIa",
+          "level": "B1",
+          "verbatim": "Semaglutide or tirzepatide should be considered for patients with symptomatic HF, LVEF ≥45%, and BMI ≥30 kg/m2, regardless of diabetes status, to reduce body weight, and improve exercise capacity and QoL.",
+          "verbatim_refs": "315–317,819,820,825",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "10.1 · Rec Table 18"
+          },
+          "verified": "2026-10-24",
+          "lvef": "≥45%",
+          "qualifier": "BMI ≥30, with or without diabetes",
+          "trials": [
+            {
+              "name": "Pooled SELECT / FLOW / STEP-HFpEF / STEP-HFpEF DM",
+              "n": 3743,
+              "doi": "10.1016/S0140-6736(24)01643-X",
+              "population": "HFpEF with obesity (BMI ≥30)",
+              "intervention": "Semaglutide 2.4 mg weekly subcutaneous",
+              "control": "Placebo",
+              "outcome": "CV death or worsening HF over 52 weeks",
+              "result": "HR 0.69 (0.53-0.89, P=.0045) — 31% relative risk reduction",
+              "direction": "improvement",
+              "quoted_in_guideline": false
+            },
+            {
+              "name": "SUMMIT",
+              "doi": "10.1056/NEJMoa2410027",
+              "n": 731,
+              "population": "HFpEF with obesity (BMI ≥30)",
+              "intervention": "Tirzepatide up to 15 mg weekly subcutaneous",
+              "control": "Placebo",
+              "outcome": "CV death or worsening HF",
+              "result": "HR 0.62 (0.41-0.95, P=.026) — 38% relative risk reduction",
+              "direction": "improvement",
+              "trial_id": "summit",
+              "quoted_in_guideline": false,
+              "endpoint_met": true
             }
           ],
-          "source": { "doc": "esc-hf-2023-update", "section": "Table 5" }, "verified": "2026-08-26"
-        },
-        "hfpef": { "class": null, "level": null, "source": { "doc": "esc-hf-2023-update", "section": "Table 5" }, "verified": "2026-08-26" }
+          "notes": "Recommendation is for weight, exercise capacity and QoL — not HFH or mortality. Effect on morbidity and mortality is an evidence gap (§14).",
+          "alternatives": [
+            {
+              "class": "IIb",
+              "level": "C",
+              "verbatim": "Bariatric surgery may be considered in obese patients with HF and a BMI ≥35 kg/m2 to reduce body weight when repetitive and structured lifestyle changes combined with weight-reducing medications do not result in maintained weight loss.",
+              "verbatim_refs": "823,824",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "10.1 · Rec Table 18"
+              },
+              "verified": "2026-10-24",
+              "qualifier": "bariatric surgery, BMI ≥35, after lifestyle + drugs fail"
+            }
+          ]
+        }
       }
     },
     {
       "therapy": "Exercise",
-      "criteria": ["All patients able to adhere to a programme", "Supervised programme if frail, more severe disease, or comorbidities (Class IIa C)"],
+      "criteria": [
+        "All stable patients unless specific contraindication",
+        "Personalised prescription"
+      ],
       "recommendations": {
         "hfref": {
-          "class": "I", "level": "A",
-          "trials": [{
-            "name": "ExTraMATCH II / Cochrane",
-            "doi": "10.1002/ejhf.1311",
-            "population": "Chronic HFrEF, mixed NYHA class",
-            "intervention": "Structured exercise training programme",
-            "control": "Usual care, no structured exercise",
-            "outcome": "Exercise capacity, QoL, all-cause and HF hospitalisation",
-            "result": "Improved exercise capacity and QoL; reduced all-cause and HF hospitalisation; mortality effect uncertain",
-            "direction": "improvement",
-            "quoted_in_guideline": false
-          }],
-          "verbatim": "Exercise is recommended for all patients who are able in order to improve exercise capacity and QOL, and reduce HF hospitalization.",
-          "source": { "doc": "esc-hf-2021", "section": "9.4" }, "verified": "2026-08-26"
+          "class": "I",
+          "level": "B1",
+          "verbatim": "Personalized exercise training, in the context of multidisciplinary exercise-based cardiac rehabilitation, is recommended for all stable patients, unless there are specific contraindications, in order to improve exercise capacity and QoL, and reduce the risk of all-cause hospitalization.",
+          "verbatim_refs": "1021",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "11.4 · Rec Table 24"
+          },
+          "verified": "2026-10-24",
+          "qualifier": "within cardiac rehabilitation",
+          "trials": [
+            {
+              "name": "ExTraMATCH II / Cochrane",
+              "doi": "10.1002/ejhf.1311",
+              "population": "Chronic HFrEF, mixed NYHA class",
+              "intervention": "Structured exercise training programme",
+              "control": "Usual care, no structured exercise",
+              "outcome": "Exercise capacity, QoL, all-cause and HF hospitalisation",
+              "result": "Improved exercise capacity and QoL; reduced all-cause and HF hospitalisation; mortality effect uncertain",
+              "direction": "improvement",
+              "quoted_in_guideline": false
+            }
+          ],
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "9.4",
+              "class": "I",
+              "level": "A",
+              "population": "HFrEF and HFmrEF"
+            }
+          ],
+          "alternatives": [
+            {
+              "class": "I",
+              "level": "B2",
+              "verbatim": "Personalized exercise training outside exercise-based cardiac rehabilitation is recommended for all stable patients on a long-term basis, unless there are specific contraindications, in order to improve exercise capacity and QoL, and reduce the risk of all-cause hospitalization.",
+              "verbatim_refs": "1022",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "11.4 · Rec Table 24"
+              },
+              "verified": "2026-10-24",
+              "qualifier": "outside cardiac rehabilitation, long term"
+            },
+            {
+              "class": "IIa",
+              "level": "B1",
+              "verbatim": "Cardiac rehabilitation should be considered in patients with DHF, as soon as safely possible, to improve functional capacity and QoL.",
+              "verbatim_refs": "1002,1024–1026",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "11.4 · Rec Table 24"
+              },
+              "verified": "2026-10-24",
+              "qualifier": "after decompensation, as soon as safe"
+            }
+          ]
         },
-        "hfmref": {
-          "class": "I", "level": "A",
-          "quote": "No data on HFmrEF are available",
-          "notes": "ESC states benefits observed in other HF groups should apply to this group.",
-          "verbatim": "Exercise is recommended for all patients who are able in order to improve exercise capacity and QOL, and reduce HF hospitalization.",
-          "source": { "doc": "esc-hf-2021", "section": "9.4" }, "verified": "2026-08-26"
-        },
-        "hfpef": { "class": "I", "level": "A", "verbatim": "Exercise is recommended for all patients who are able in order to improve exercise capacity and QOL, and reduce HF hospitalization.", "trials": [{
-          "name": "Ex-DHF",
-          "doi": "10.1016/j.jacc.2011.06.054",
-          "population": "HFpEF",
-          "intervention": "Supervised exercise training",
-          "control": "Usual care",
-          "outcome": "Exercise capacity and diastolic function",
-          "result": "Improved",
-          "direction": "improvement",
-          "quoted_in_guideline": false
-        }], "source": { "doc": "esc-hf-2021", "section": "9.4" }, "verified": "2026-08-26" }
-      }
+        "hfpef": {
+          "class": "I",
+          "level": "B1",
+          "verbatim": "Personalized exercise training, in the context of multidisciplinary exercise-based cardiac rehabilitation, is recommended for all stable patients, unless there are specific contraindications, in order to improve exercise capacity and QoL, and reduce the risk of all-cause hospitalization.",
+          "verbatim_refs": "1021",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "11.4 · Rec Table 24"
+          },
+          "verified": "2026-10-24",
+          "qualifier": "within cardiac rehabilitation",
+          "trials": [
+            {
+              "name": "Ex-DHF",
+              "doi": "10.1016/j.jacc.2011.06.054",
+              "population": "HFpEF",
+              "intervention": "Supervised exercise training",
+              "control": "Usual care",
+              "outcome": "Exercise capacity and diastolic function",
+              "result": "Improved",
+              "direction": "improvement",
+              "quoted_in_guideline": false
+            }
+          ],
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "9.4",
+              "class": "I",
+              "level": "A",
+              "population": "HFpEF"
+            }
+          ],
+          "alternatives": [
+            {
+              "class": "I",
+              "level": "B2",
+              "verbatim": "Personalized exercise training outside exercise-based cardiac rehabilitation is recommended for all stable patients on a long-term basis, unless there are specific contraindications, in order to improve exercise capacity and QoL, and reduce the risk of all-cause hospitalization.",
+              "verbatim_refs": "1022",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "11.4 · Rec Table 24"
+              },
+              "verified": "2026-10-24",
+              "qualifier": "outside cardiac rehabilitation, long term"
+            },
+            {
+              "class": "IIa",
+              "level": "B1",
+              "verbatim": "Cardiac rehabilitation should be considered in patients with DHF, as soon as safely possible, to improve functional capacity and QoL.",
+              "verbatim_refs": "1002,1024–1026",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "11.4 · Rec Table 24"
+              },
+              "verified": "2026-10-24",
+              "qualifier": "after decompensation, as soon as safe"
+            }
+          ]
+        }
+      },
+      "therapy_note": "Exercise training and cardiac rehabilitation"
     },
     {
       "therapy": "HF management programme",
-      "criteria": ["Multidisciplinary, home- and/or clinic-based", "Structured self-management"],
+      "criteria": [
+        "Multidisciplinary, home- and/or clinic-based",
+        "Structured self-management"
+      ],
       "recommendations": {
-        "hfref": {
-          "class": "I", "level": "A",
-          "trials": [{
-            "name": "Network meta-analysis, 53 RCTs",
-            "doi": "10.1002/ejhf.765",
-            "population": "Chronic HF, mixed EF, 53 pooled RCTs",
-            "intervention": "Disease-management clinics or nurse home visits",
-            "control": "Usual care",
-            "outcome": "All-cause mortality",
-            "result": "Reduced by disease-management clinics and nurse home visits",
-            "direction": "improvement",
-            "quoted_in_guideline": false
-          }],
-          "verbatim": "It is recommended that HF patients are enrolled in a multidisciplinary HF management programme to reduce the risk of HF hospitalization and mortality.",
-          "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26"
-        },
-        "hfmref": { "class": "I", "level": "A", "verbatim": "It is recommended that HF patients are enrolled in a multidisciplinary HF management programme to reduce the risk of HF hospitalization and mortality.", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" },
-        "hfpef": { "class": "I", "level": "A", "verbatim": "It is recommended that HF patients are enrolled in a multidisciplinary HF management programme to reduce the risk of HF hospitalization and mortality.", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" }
-      }
+        "all": {
+          "class": "I",
+          "level": "B1",
+          "verbatim": "A multidisciplinary HF management programme is recommended in patients with HF to reduce the risk of HFH and death.",
+          "verbatim_refs": "964–967",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "11.1 · Rec Table 23"
+          },
+          "verified": "2026-10-24",
+          "trials": [
+            {
+              "name": "Network meta-analysis, 53 RCTs",
+              "doi": "10.1002/ejhf.765",
+              "population": "Chronic HF, mixed EF, 53 pooled RCTs",
+              "intervention": "Disease-management clinics or nurse home visits",
+              "control": "Usual care",
+              "outcome": "All-cause mortality",
+              "result": "Reduced by disease-management clinics and nurse home visits",
+              "direction": "improvement",
+              "quoted_in_guideline": false
+            }
+          ],
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "9.2",
+              "class": "I",
+              "level": "A",
+              "population": "all phenotypes"
+            }
+          ],
+          "alternatives": [
+            {
+              "class": "I",
+              "level": "A",
+              "verbatim": "HF education and self-management strategies in patients with HF are recommended to reduce the risk of HFH or death.",
+              "verbatim_refs": "977",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "11.2 · Rec Table 23"
+              },
+              "verified": "2026-10-24",
+              "qualifier": "education and self-management"
+            },
+            {
+              "class": "I",
+              "level": "B2",
+              "verbatim": "Multidisciplinary interventions to improve adherence, including assessment of health literacy and polypharmacy review, are recommended in patients with HF to reduce the risk of hospitalization and death.",
+              "verbatim_refs": "978–981",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "11.3 · Rec Table 23"
+              },
+              "verified": "2026-10-24",
+              "qualifier": "adherence: health literacy, polypharmacy review"
+            }
+          ]
+        }
+      },
+      "span_all": true
     },
     {
       "therapy": "Rapid up-titration",
-      "therapy_note": "After HF hospitalisation",
-      "criteria": ["Initiation and up-titration before discharge", "Frequent review over the first 6 weeks"],
+      "therapy_note": "After an HF hospitalisation",
+      "criteria": [
+        "Initiation and up-titration before discharge",
+        "Frequent review over the first 6 weeks"
+      ],
       "recommendations": {
-        "hfref": {
-          "class": "I", "level": "B",
-          "trials": [{
-            "name": "STRONG-HF",
-            "doi": "10.1016/S0140-6736(22)02076-1",
-            "population": "Recent acute HF hospitalisation, across HFrEF/HFmrEF/HFpEF",
-            "intervention": "High-intensity care — rapid up-titration of GDMT before discharge plus frequent follow-up",
-            "control": "Usual care (slower up-titration)",
-            "outcome": "All-cause death or HF readmission",
-            "result": "Reduced; trial stopped early for benefit",
-            "direction": "improvement",
-            "quoted_in_guideline": false
-          }],
-          "verbatim": "An intensive strategy of initiation and rapid up-titration of evidence-based treatment before discharge and during frequent and careful follow-up visits in the first 6 weeks following a HF hospitalization is recommended to reduce the risk of HF rehospitalization or death.",
-          "verbatim_refs": "16",
-          "source": { "doc": "esc-hf-2023-update", "section": "Table 3" }, "verified": "2026-08-26"
-        },
-        "hfmref": { "class": "I", "level": "B", "verbatim": "An intensive strategy of initiation and rapid up-titration of evidence-based treatment before discharge and during frequent and careful follow-up visits in the first 6 weeks following a HF hospitalization is recommended to reduce the risk of HF rehospitalization or death.", "verbatim_refs": "16", "source": { "doc": "esc-hf-2023-update", "section": "Table 3" }, "verified": "2026-08-26" },
-        "hfpef": { "class": "I", "level": "B", "verbatim": "An intensive strategy of initiation and rapid up-titration of evidence-based treatment before discharge and during frequent and careful follow-up visits in the first 6 weeks following a HF hospitalization is recommended to reduce the risk of HF rehospitalization or death.", "verbatim_refs": "16", "source": { "doc": "esc-hf-2023-update", "section": "Table 3" }, "verified": "2026-08-26" }
-      }
+        "all": {
+          "class": "I",
+          "level": "B2",
+          "verbatim": "An intensive strategy of rapid initiation and uptitration of FMT before discharge and during frequent follow-up visits in the first 6 weeks following an HFH is recommended to reduce the risk of HF rehospitalization or death.",
+          "verbatim_refs": "311",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "7.4.3 · Rec Table 8"
+          },
+          "verified": "2026-10-24",
+          "trials": [
+            {
+              "name": "STRONG-HF",
+              "doi": "10.1016/S0140-6736(22)02076-1",
+              "population": "Recent acute HF hospitalisation, across HFrEF/HFmrEF/HFpEF",
+              "intervention": "High-intensity care — rapid up-titration of GDMT before discharge plus frequent follow-up",
+              "control": "Usual care (slower up-titration)",
+              "outcome": "All-cause death or HF readmission",
+              "result": "Reduced; trial stopped early for benefit",
+              "direction": "improvement",
+              "quoted_in_guideline": false,
+              "trial_id": "strong-hf",
+              "endpoint_met": true
+            }
+          ],
+          "notes": "STRONG-HF enrolled patients across LVEF; the recommendation is not phenotype-restricted.",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2023-update",
+              "section": "Table 3",
+              "class": "I",
+              "level": "B",
+              "population": "all phenotypes"
+            }
+          ]
+        }
+      },
+      "span_all": true
     },
     {
-      "therapy": "Vaccination",
-      "criteria": ["Influenza", "Pneumococcal"],
+      "therapy": "Telemonitoring",
+      "span_all": true,
       "recommendations": {
-        "hfref": { "class": "IIa", "level": "B", "verbatim": "Influenza and pneumococcal vaccinations should be considered in order to prevent HF hospitalizations.", "verbatim_refs": "315,316", "notes": "To prevent HF hospitalisations.", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" },
-        "hfmref": { "class": "IIa", "level": "B", "verbatim": "Influenza and pneumococcal vaccinations should be considered in order to prevent HF hospitalizations.", "verbatim_refs": "315,316", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" },
-        "hfpef": { "class": "IIa", "level": "B", "verbatim": "Influenza and pneumococcal vaccinations should be considered in order to prevent HF hospitalizations.", "verbatim_refs": "315,316", "source": { "doc": "esc-hf-2021", "section": "9.2" }, "verified": "2026-08-26" }
+        "all": {
+          "class": "IIa",
+          "level": "B1",
+          "verbatim": "Remote haemodynamic monitoring of PA pressure should be considered in symptomatic patients with HF, NYHA class III, and an HFH in the past 12 months in order to reduce the risk of HFH.",
+          "verbatim_refs": "1029,1043,1045",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "11.5 · Rec Table 25"
+          },
+          "verified": "2026-10-24",
+          "qualifier": "implanted PA-pressure sensor: NYHA III + HFH in past 12 months",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "9.6",
+              "class": "IIb",
+              "level": "B",
+              "population": "wireless PA monitoring, symptomatic HF"
+            }
+          ],
+          "alternatives": [
+            {
+              "class": "IIb",
+              "level": "B1",
+              "verbatim": "Non-invasive telemonitoring modalities may be considered for patients with HF in order to reduce the risk of HFH.",
+              "verbatim_refs": "1027,1029,1053",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "11.5 · Rec Table 25"
+              },
+              "verified": "2026-10-24",
+              "qualifier": "non-invasive (weight, HR, BP)"
+            }
+          ]
+        }
       }
     },
     {
@@ -161,83 +515,261 @@
       "span_all": true,
       "recommendations": {
         "all": {
-          "class": null, "level": null,
-          "notes": "Trials produced conflicting results. ESC states current evidence does not support routine measurement of BNP or NT-proBNP to guide titration of therapy, at any EF. Natriuretic peptides remain strong prognostic markers.",
-          "source": { "doc": "esc-hf-2021", "section": "9.5.2" }, "verified": "2026-08-26"
+          "class": null,
+          "level": null,
+          "notes": "Trials of BNP/NT-proBNP-guided therapy gave inconsistent results; added value beyond strict FMT adherence unclear. Routine biomarker-guided diuretic dosing not supported (§11.6.1). NPs remain strong prognostic markers.",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "11.6.1"
+          },
+          "verified": "2026-10-24",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "9.5.2",
+              "class": null,
+              "level": null,
+              "population": "all phenotypes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "therapy": "Vaccination",
+      "criteria": [
+        "Influenza",
+        "Pneumococcal"
+      ],
+      "recommendations": {
+        "all": {
+          "class": "IIa",
+          "level": "C",
+          "verbatim": "Influenza and pneumococcal vaccination should be considered in patients with HF to reduce the risk of pneumonia complications, hospitalization, and death.",
+          "verbatim_refs": "931–934,936,953,954",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "10.9 · Rec Table 22"
+          },
+          "verified": "2026-10-24",
+          "notes": "Outcome now framed as pneumonia complications, hospitalisation and death (2021: HF hospitalisation).",
+          "supersedes": [
+            {
+              "doc": "esc-hf-2021",
+              "section": "9.2",
+              "class": "IIa",
+              "level": "B",
+              "population": "all phenotypes"
+            }
+          ]
+        }
+      },
+      "span_all": true
+    },
+    {
+      "therapy": "NSAIDs / COX-2 inhibitors",
+      "span_all": true,
+      "recommendations": {
+        "all": {
+          "class": "III",
+          "level": "B2",
+          "verbatim": "NSAIDs and COX-2 inhibitors are not recommended in patients with HF as they increase the risk of HF worsening and HFH.",
+          "verbatim_refs": "942,946–948",
+          "source": {
+            "doc": "esc-hf-2026",
+            "section": "10.9 · Rec Table 22"
+          },
+          "verified": "2026-10-24"
         }
       }
     },
     {
       "therapy": "AF catheter ablation",
       "therapy_note": "Concurrent atrial fibrillation",
-      "criteria": ["AF present, HFrEF"],
+      "criteria": [
+        "AF present, HFrEF"
+      ],
       "recommendations": {
         "hfref": {
-          "class": "I", "level": "B",
+          "class": "I",
+          "level": "B",
           "qualifier": "high probability of tachycardia-induced cardiomyopathy",
           "verbatim": "Atrial fibrillation catheter ablation is recommended in patients with AF and HFrEF with high probability of tachycardia-induced cardiomyopathy to reverse left ventricular dysfunction.",
           "verbatim_refs": "604,611",
-          "notes": "To reverse left ventricular dysfunction — a reversible-cause indication, distinct from ablation for prognostic benefit alone.",
+          "notes": "To reverse left ventricular dysfunction — a reversible-cause indication, distinct from ablation for prognostic benefit alone. The AF 2024 'HFrEF' rows predate the 2026 redefinition.",
           "alternatives": [
             {
-              "class": "IIa", "level": "B",
+              "class": "IIa",
+              "level": "B",
               "qualifier": "selected patients, without a tachycardia-induced component",
               "verbatim": "AF catheter ablation should be considered in selected AF patients with HFrEF to reduce HF hospitalization and prolong survival.",
               "verbatim_refs": "4,513,514,604,610,612",
-              "trials": [{
-                "name": "CASTLE-AF (and pooled analyses)",
-                "doi": "10.1056/NEJMoa1707855",
-                "population": "AF + HFrEF, without a tachycardia-induced component",
-                "intervention": "AF catheter ablation",
-                "control": "Medical rate/rhythm control",
-                "outcome": "HF hospitalisation and survival",
-                "result": "Reduced hospitalisation, prolonged survival",
-                "direction": "improvement",
-                "quoted_in_guideline": false
-              }]
+              "trials": [
+                {
+                  "name": "CASTLE-AF (and pooled analyses)",
+                  "doi": "10.1056/NEJMoa1707855",
+                  "population": "AF + HFrEF, without a tachycardia-induced component",
+                  "intervention": "AF catheter ablation",
+                  "control": "Medical rate/rhythm control",
+                  "outcome": "HF hospitalisation and survival",
+                  "result": "Reduced hospitalisation, prolonged survival",
+                  "direction": "improvement",
+                  "quoted_in_guideline": false
+                }
+              ],
+              "verified": "2026-08-26"
+            },
+            {
+              "class": "IIa",
+              "level": "C",
+              "verbatim": "Catheter ablation for AF should be considered in selected patients with symptomatic AF and HFrEF to improve QoL and reduce the risk of HFH or death.",
+              "verbatim_refs": "674–676,678,681,682,684,696",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "9.1.1.5 · Rec Table 15"
+              },
+              "verified": "2026-10-24",
+              "qualifier": "ESC 2026 HF: selected patients — high AF burden, <1 yr continuous persistent AF, clear AF→HF relationship (all required)",
+              "caveat": "ESC disagrees with itself: AF 2024 grades ablation I B / IIa B in HFrEF; HF 2026 IIa C. See Gaps.",
+              "supersedes": [
+                {
+                  "doc": "esc-hf-2021",
+                  "section": "12.1.1",
+                  "class": "IIa",
+                  "level": "B",
+                  "population": "AF clearly linked to worsening HF"
+                }
+              ]
             }
           ],
-          "source": { "doc": "esc-af-2024", "section": "\"Patients with heart failure\" recommendation table" },
-          "verified": "2026-08-26"
+          "source": {
+            "doc": "esc-af-2024",
+            "section": "\"Patients with heart failure\" recommendation table"
+          },
+          "verified": "2026-08-26",
+          "trials": []
         },
-        "hfmref": { "class": null, "level": null, "notes": "No dedicated recommendation; not addressed separately from HFrEF or HFpEF.", "source": { "doc": "esc-af-2024", "section": "\"Patients with heart failure\" recommendation table" }, "verified": "2026-08-26" },
-        "hfpef": { "class": null, "level": null, "notes": "ESC states the prognostic value of catheter ablation in HFpEF is less well established than in HFrEF.", "source": { "doc": "esc-af-2024", "section": "\"Patients with heart failure\" recommendation table" }, "verified": "2026-08-26" }
+        "hfpef": {
+          "class": null,
+          "level": null,
+          "notes": "ESC states the prognostic value of catheter ablation in HFpEF is less well established than in HFrEF. ESC 2026 HF lists selection of HFpEF patients for ablation as an evidence gap (§14).",
+          "source": {
+            "doc": "esc-af-2024",
+            "section": "\"Patients with heart failure\" recommendation table"
+          },
+          "verified": "2026-08-26"
+        }
       }
     },
     {
       "therapy": "TEER (transcatheter mitral edge-to-edge repair)",
       "therapy_note": "Severe ventricular secondary mitral regurgitation, no concomitant CAD",
       "criteria": [
-        "Persistent severe ventricular secondary MR despite optimised GDMT (and CRT, if indicated)",
-        "Meets guideline-specified clinical and echocardiographic eligibility criteria (ESC valve 2025, Table 7)"
+        "Optimised FMT and CRT if indicated; NYHA ≥II",
+        "≥1 HFH in last year, or BNP ≥300 / NT-proBNP ≥1000 pg/mL",
+        "LVEF 20–50%, LVESD ≤70 mm, sPAP ≤70 mmHg",
+        "No stage D HF, no CAD needing revascularisation, no HCM/restrictive/infiltrative CM",
+        "No severe RV dysfunction, no severe aortic or tricuspid disease; anatomy suitable (Table 19)"
       ],
       "recommendations": {
         "hfref": {
-          "class": "I", "level": "A",
-          "trials": [{
-            "name": "Pooled COAPT / MITRA-FR / RESHAPE-HF-2",
-            "doi": "10.1056/NEJMoa1806640",
-            "population": "Severe ventricular secondary MR, LVEF <50%, symptomatic despite optimised GDMT",
-            "intervention": "TEER (MitraClip)",
-            "control": "Optimised GDMT alone",
-            "outcome": "HF rehospitalisation at 24 months",
-            "result": "HR 0.63 (0.50-0.80)",
-            "direction": "improvement",
-            "quoted_in_guideline": true
-          }],
+          "class": "I",
+          "level": "A",
+          "trials": [
+            {
+              "name": "Pooled COAPT / MITRA-FR / RESHAPE-HF-2",
+              "doi": "10.1056/NEJMoa1806640",
+              "population": "Severe ventricular secondary MR, LVEF <50%, symptomatic despite optimised GDMT",
+              "intervention": "TEER (MitraClip)",
+              "control": "Optimised GDMT alone",
+              "outcome": "HF rehospitalisation at 24 months",
+              "result": "HR 0.63 (0.50-0.80)",
+              "direction": "improvement",
+              "quoted_in_guideline": true
+            }
+          ],
           "verbatim": "TEER is recommended to reduce HF hospitalizations and improve quality of life in haemodynamically stable, symptomatic patients with impaired LVEF (<50%) and persistent severe ventricular SMR, despite optimized GDMT and CRT (if indicated), fulfilling specific clinical and echocardiographic criteria.",
           "caveat": "The three trials pooled here were discordant individually: COAPT and RESHAPE-HF-2 were positive, MITRA-FR showed no difference in its combined primary endpoint. No significant reduction in all-cause or CV mortality at 24 months in the pooled analysis.",
-          "source": { "doc": "esc-valve-2025", "section": "9.2" },
-          "verified": "2026-08-26"
+          "source": {
+            "doc": "esc-valve-2025",
+            "section": "9.2"
+          },
+          "verified": "2026-08-26",
+          "alternatives": [
+            {
+              "class": "I",
+              "level": "B1",
+              "verbatim": "Mitral transcatheter edge-to-edge repair is recommended in haemodynamically stable, symptomatic patients with HFrEF and persistent severe secondary mitral regurgitation despite optimized FMT and CRT if indicated, who fulfil specific clinical and echocardiographic criteria, in order to reduce the risk of HFH and improve QoL.",
+              "verbatim_refs": "750–753",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "9.3.3.2 · Rec Table 17"
+              },
+              "verified": "2026-10-24",
+              "qualifier": "ESC 2026 HF: fulfils Table 19 criteria",
+              "caveat": "Same intervention graded I A by Valve 2025 and I B1 by HF 2026 — the difference may reflect the regraded evidence system rather than new data.",
+              "supersedes": [
+                {
+                  "doc": "esc-hf-2021",
+                  "section": "12.3.3",
+                  "class": "IIa",
+                  "level": "B",
+                  "population": "not eligible for surgery, fulfils criteria"
+                }
+              ],
+              "trials": [
+                {
+                  "name": "COAPT",
+                  "trial_id": "coapt",
+                  "doi": "10.1056/NEJMoa1806640",
+                  "population": "Moderate-to-severe or severe secondary MR, symptomatic despite maximal GDMT",
+                  "intervention": "Transcatheter mitral repair (MitraClip) + GDMT",
+                  "control": "GDMT alone",
+                  "outcome": "All HFH within 24 months",
+                  "result": "35.8% vs 67.9% per patient-year; HR 0.53 (0.40–0.70), P<0.001",
+                  "direction": "improvement",
+                  "endpoint_met": true,
+                  "quoted_in_guideline": false
+                },
+                {
+                  "name": "MITRA-FR",
+                  "trial_id": "mitra-fr",
+                  "doi": "10.1056/NEJMoa1805374",
+                  "population": "Severe secondary MR (EROA >20 mm² or RVol >30 ml), LVEF 15–40%",
+                  "intervention": "Percutaneous mitral repair + medical therapy",
+                  "control": "Medical therapy alone",
+                  "outcome": "Death or unplanned HFH at 12 months",
+                  "result": "54.6% vs 51.3%; OR 1.16 (0.73–1.84), P=0.53",
+                  "direction": "neutral",
+                  "endpoint_met": false,
+                  "quoted_in_guideline": false
+                }
+              ]
+            },
+            {
+              "class": "IIb",
+              "level": "C",
+              "verbatim": "Mitral transcatheter edge-to-edge repair may be considered in selected symptomatic patients with HFrEF and persistent severe secondary mitral regurgitation despite optimized FMT and CRT if indicated (after excluding the option of LVAD or heart transplantation) who do not fulfil the clinical and echocardiographic criteria for outcome improvement, in order to improve symptoms.",
+              "verbatim_refs": "766–769",
+              "source": {
+                "doc": "esc-hf-2026",
+                "section": "9.3.3.2 · Rec Table 17"
+              },
+              "verified": "2026-10-24",
+              "qualifier": "does not fulfil criteria; LVAD/transplant excluded — symptoms only"
+            }
+          ]
         },
-        "hfmref": {
-          "class": "I", "level": "A",
-          "verbatim": "TEER is recommended to reduce HF hospitalizations and improve quality of life in haemodynamically stable, symptomatic patients with impaired LVEF (<50%) and persistent severe ventricular SMR, despite optimized GDMT and CRT (if indicated), fulfilling specific clinical and echocardiographic criteria.",
-          "caveat": "Same evidence base and caveats as HFrEF; the guideline's LVEF <50% threshold spans both bands without a separate HFmrEF-specific statement.",
-          "source": { "doc": "esc-valve-2025", "section": "9.2" },
+        "hfpef": {
+          "class": null,
+          "level": null,
+          "notes": "Not applicable — both Valve 2025 and HF 2026 restrict TEER for ventricular SMR to LVEF <50%. Atrial SMR in HFpEF listed as an evidence gap (§14).",
+          "source": {
+            "doc": "esc-valve-2025",
+            "section": "9.2"
+          },
           "verified": "2026-08-26"
-        },
-        "hfpef": { "class": null, "level": null, "notes": "Not applicable — the recommendation is restricted to LVEF <50%.", "source": { "doc": "esc-valve-2025", "section": "9.2" }, "verified": "2026-08-26" }
+        }
       }
     }
   ]

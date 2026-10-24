@@ -1,146 +1,48 @@
 {
   "id": "hf-pipeline",
   "title": "Beyond the guidelines",
-  "subtitle": "Licensed or trial-supported, not yet in an ESC recommendation",
+  "subtitle": "Trial-supported or in development, without an ESC 2026 HF recommendation",
   "axis": "pipeline",
-  "disclaimer": "No entry on this page carries an ESC class or level. Each post-dates every current ESC document.",
+  "disclaimer": "No entry on this page carries an ESC class or level. Finerenone, semaglutide, tirzepatide and digitoxin were listed here until October 2026; ESC 2026 now grades them (MRA row, Comorbidity obesity row, Cardiac glycoside row).",
   "rows": [
     {
-      "therapy": "Non-steroidal MRA",
-      "drugs": [{ "name": "Finerenone", "start": "20 mg od", "target": "40 mg od" }],
-      "drug_note": "eGFR-dependent starting dose",
-      "target_population": "LVEF ≥40% (HFmrEF and HFpEF)",
-      "trials": [
-        {
-          "name": "FINEARTS-HF", "n": 6001,
-          "doi": "10.1056/NEJMoa2407107",
-          "population": "LVEF ≥40% (HFmrEF and HFpEF)",
-          "intervention": "Finerenone 20→40 mg od (eGFR-dependent starting dose)",
-          "control": "Placebo",
-          "outcome": "CV death and total worsening HF events",
-          "result": "RR 0.84 (0.74-0.95, P=.007) — 16% relative risk reduction; ARR 2.8 events per 100 patient-years",
-          "direction": "improvement"
-        },
-        {
-          "name": "FINEARTS-HF",
-          "doi": "10.1056/NEJMoa2407107",
-          "population": "LVEF ≥40% (HFmrEF and HFpEF)",
-          "intervention": "Finerenone 20→40 mg od",
-          "control": "Placebo",
-          "outcome": "Total HF events",
-          "result": "RR 0.82 (0.70-0.94, P=.006) — 18% relative risk reduction",
-          "direction": "improvement"
-        }
-      ],
-      "notes": "Benefit consistent across the whole EF range including EF ≥60%, where steroidal MRAs were attenuated or neutral. Effective on a background of SGLT2 inhibition. Hyperkalaemia >5.5 mmol/L more frequent than placebo.",
-      "status": "licensed",
-      "status_detail": "FDA approval July 2025 for LVEF ≥40%. Japanese guidelines Class IIa; steroidal MRAs remain IIb. ESC unchanged at IIb C. REDEFINE-HF and CONFIRMATION-HF ongoing.",
-      "watch": true,
-      "verified": "2026-08-26"
-    },
-    {
-      "therapy": "GLP-1 receptor agonist",
-      "drugs": [{ "name": "Semaglutide", "target": "2.4 mg weekly subcutaneous" }],
-      "target_population": "HFpEF with obesity (BMI ≥30)",
-      "trials": [
-        {
-          "name": "Pooled SELECT / FLOW / STEP-HFpEF / STEP-HFpEF DM", "n": 3743,
-          "doi": "10.1056/NEJMoa2307563",
-          "population": "HFpEF with obesity (BMI ≥30)",
-          "intervention": "Semaglutide 2.4 mg weekly subcutaneous",
-          "control": "Placebo",
-          "outcome": "CV death or worsening HF over 52 weeks",
-          "result": "HR 0.69 (0.53-0.89, P=.0045) — 31% relative risk reduction",
-          "direction": "improvement"
-        },
-        {
-          "name": "Pooled analysis",
-          "doi": "10.1056/NEJMoa2307563",
-          "population": "HFpEF with obesity (BMI ≥30)",
-          "intervention": "Semaglutide 2.4 mg weekly subcutaneous",
-          "control": "Placebo",
-          "outcome": "Worsening HF events",
-          "result": "HR 0.59 (0.41-0.82)",
-          "direction": "improvement"
-        },
-        {
-          "name": "Pooled analysis",
-          "doi": "10.1056/NEJMoa2307563",
-          "population": "HFpEF with obesity (BMI ≥30)",
-          "intervention": "Semaglutide 2.4 mg weekly subcutaneous",
-          "control": "Placebo",
-          "outcome": "CV death",
-          "result": "HR 0.82 (0.57-1.16), not significant",
-          "direction": "neutral"
-        }
-      ],
-      "notes": "Symptom burden, exercise capacity and quality of life improved. Evidence is anchored to the obesity phenotype rather than to an EF band, and does not extend cleanly to HFmrEF.",
-      "status": "obesity indication only",
-      "verified": "2026-08-26"
-    },
-    {
-      "therapy": "GIP / GLP-1 dual agonist",
-      "drugs": [{ "name": "Tirzepatide", "target": "up to 15 mg weekly subcutaneous" }],
-      "target_population": "HFpEF with obesity (BMI ≥30)",
-      "trials": [
-        {
-          "name": "SUMMIT",
-          "doi": "10.1056/NEJMoa2410027", "n": 731,
-          "population": "HFpEF with obesity (BMI ≥30)",
-          "intervention": "Tirzepatide up to 15 mg weekly subcutaneous",
-          "control": "Placebo",
-          "outcome": "CV death or worsening HF",
-          "result": "HR 0.62 (0.41-0.95, P=.026) — 38% relative risk reduction",
-          "direction": "improvement"
-        },
-        {
-          "name": "SUMMIT",
-          "doi": "10.1056/NEJMoa2410027",
-          "population": "HFpEF with obesity (BMI ≥30)",
-          "intervention": "Tirzepatide up to 15 mg weekly subcutaneous",
-          "control": "Placebo",
-          "outcome": "Worsening HF events",
-          "result": "-46%",
-          "direction": "improvement"
-        }
-      ],
-      "notes": "Sub-analyses report reduced LV mass and pericardial/epicardial adipose tissue at 52 weeks.",
-      "status": "no HF indication",
-      "verified": "2026-08-26"
-    },
-    {
-      "therapy": "Cardiac glycoside",
-      "drugs": [{ "name": "Digitoxin" }],
-      "target_population": "Advanced HFrEF",
-      "trials": [{
-        "name": "DIGIT-HF",
-        "doi": "10.1056/NEJMoa2415471",
-        "population": "Advanced HFrEF",
-        "intervention": "Digitoxin",
-        "control": "Placebo",
-        "outcome": "All-cause mortality or admission for worsening HF",
-        "result": "Significantly reduced on contemporary GDMT",
-        "direction": "improvement"
-      }],
-      "notes": "Wider therapeutic index than digoxin, addressing the toxicity problem rather than the efficacy question.",
-      "status": "not in guidelines",
-      "verified": "2026-08-26"
-    },
-    {
       "therapy": "Selective MR modulator",
-      "drugs": [{ "name": "Balcinrenone" }],
-      "target_population": "HFmrEF / HFpEF",
+      "drugs": [
+        {
+          "name": "Balcinrenone"
+        }
+      ],
+      "target_population": "LVEF above the HFrEF-trial range (enrolment criteria not re-verified; the ‘HFmrEF’ label no longer exists in ESC 2026)",
       "notes": "Designed to separate mineralocorticoid receptor blockade from hyperkalaemia risk.",
       "status": "phase III",
-      "verified": "2026-08-26"
+      "verified": "2026-10-24",
+      "status_detail": "Not mentioned in ESC 2026 HF."
     },
     {
       "therapy": "Aldosterone synthase inhibitor",
-      "drugs": [{ "name": "Vicadrostat" }],
-      "target_population": "HFmrEF / HFpEF",
+      "drugs": [
+        {
+          "name": "Vicadrostat"
+        }
+      ],
+      "target_population": "LVEF above the HFrEF-trial range (enrolment criteria not re-verified; the ‘HFmrEF’ label no longer exists in ESC 2026)",
       "notes": "Upstream aldosterone suppression rather than receptor blockade.",
       "status": "phase III",
-      "verified": "2026-08-26"
+      "verified": "2026-10-24",
+      "status_detail": "Not mentioned in ESC 2026 HF."
+    },
+    {
+      "therapy": "Cardiac myosin activator",
+      "drugs": [
+        {
+          "name": "Omecamtiv mecarbil"
+        }
+      ],
+      "target_population": "Symptomatic HFrEF (GALACTIC-HF)",
+      "notes": "Modest reduction in HF events in GALACTIC-HF, no significant mortality benefit (ESC 2026 §6.1.5.5).",
+      "status": "not approved",
+      "status_detail": "ESC 2026 discusses it but makes no recommendation; not currently approved for clinical use in HF.",
+      "verified": "2026-10-24"
     }
   ]
 }
